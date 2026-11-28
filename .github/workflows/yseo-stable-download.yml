@@ -2,6 +2,7 @@ name: Maintain stable Yablonsky SEO download
 
 on:
   push:
+    branches: [main]
     paths:
       - .github/workflows/yseo-stable-download.yml
   release:
@@ -9,7 +10,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: yseo-stable-release-download
@@ -17,28 +18,47 @@ concurrency:
 
 jobs:
   publish-stable-asset:
+    if: github.event_name == 'release' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
     steps:
-      - name: Mirror installable release asset to a stable filename
+      - name: Verify or create the stable download without replacing assets
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          EVENT_TAG: ${{ github.event.release.tag_name }}
         run: |
           set -euo pipefail
           tag="$(gh release view --repo "$GH_REPO" --json tagName --jq '.tagName')"
-          test -n "$tag"
+          [[ "$tag" =~ ^v[0-9]+\.[0-9]{1,2}\.[0-9]+$ ]]
+          if [[ -n "$EVENT_TAG" && "$EVENT_TAG" != "$tag" ]]; then
+            echo "Not the latest release; no changes."
+            exit 0
+          fi
           out="$(mktemp -d)"
-          gh release download "$tag" --repo "$GH_REPO" --pattern 'yablonsky-seo-*.zip' --dir "$out"
-          shopt -s nullglob
-          files=( "$out"/yablonsky-seo-[0-9]*.[0-9]*.[0-9]*.zip )
-          if [ "${#files[@]}" -ne 1 ]; then
-            echo "Expected exactly one versioned plugin ZIP, found ${#files[@]}" >&2
+          trap 'rm -rf -- "$out"' EXIT
+          versioned="yablonsky-seo-${tag#v}.zip"
+          gh release download "$tag" --repo "$GH_REPO" --pattern "$versioned" --dir "$out"
+          unzip -tq "$out/$versioned"
+          count="$(gh release view "$tag" --repo "$GH_REPO" --json assets --jq '[.assets[] | select(.name == "yablonsky-seo.zip")] | length')"
+          if [[ "$count" == 1 ]]; then
+            gh release download "$tag" --repo "$GH_REPO" --pattern 'yablonsky-seo.zip' --dir "$out"
+            if ! cmp -s "$out/$versioned" "$out/yablonsky-seo.zip"; then
+              echo "::error::Existing stable download differs from the versioned installer. No assets changed."
+              exit 1
+            fi
+            echo 'Stable download already verified; no upload or replacement needed.'
+          elif [[ "$count" == 0 ]]; then
+            cp "$out/$versioned" "$out/yablonsky-seo.zip"
+            gh release upload "$tag" "$out/yablonsky-seo.zip" --repo "$GH_REPO"
+            mkdir "$out/verify"
+            gh release download "$tag" --repo "$GH_REPO" --pattern 'yablonsky-seo.zip' --dir "$out/verify"
+            cmp "$out/$versioned" "$out/verify/yablonsky-seo.zip"
+          else
+            echo "::error::Unexpected asset inventory."
             exit 1
           fi
-          unzip -tq "${files[0]}" > /dev/null
-          cp "${files[0]}" "$out/yablonsky-seo.zip"
-          echo "Stable alias SHA256:"
-          sha256sum "${files[0]}" "$out/yablonsky-seo.zip"
-          gh release upload "$tag" "$out/yablonsky-seo.zip" --repo "$GH_REPO" --clobber
           echo "Stable latest URL: https://github.com/$GH_REPO/releases/latest/download/yablonsky-seo.zip"
