@@ -1,0 +1,97 @@
+name: Publish YSEO 5.87.4
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/yseo-publish-v5.87.4.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yseo-publish-v5.87.4
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      SOURCE_SHA: '02cba9928ca4ab1a3447b46ae425cc54fa2040ab'
+    steps:
+      - name: Checkout accepted source
+        uses: actions/checkout@v4
+        with:
+          ref: '02cba9928ca4ab1a3447b46ae425cc54fa2040ab'
+          persist-credentials: false
+      - name: Verify accepted manifest and build installer
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+          test "$(git hash-object SHA256SUMS.txt)" = '1019f8e1d5b76c5ae98c1c4b12a57c584fcc17c0'
+          stage="$(mktemp -d)"
+          mkdir "$stage/yablonsky-seo"
+          cp LICENSE readme.txt yablonsky-seo.php uninstall.php SHA256SUMS.txt "$stage/yablonsky-seo/"
+          cp -a src assets data languages "$stage/yablonsky-seo/"
+          (
+            cd "$stage/yablonsky-seo"
+            test "$(grep -cE '^[0-9a-f]{64}  ' SHA256SUMS.txt)" = 283
+            test "$(find . -type f | wc -l)" = 284
+            test -z "$(find . -type l -print)"
+            sha256sum --strict -c SHA256SUMS.txt
+            diff <(grep -E '^[0-9a-f]{64}  ' SHA256SUMS.txt | cut -c67- | LC_ALL=C sort) <(find . -type f ! -name SHA256SUMS.txt -printf '%P\n' | LC_ALL=C sort)
+            grep -Fx 'Stable tag: 5.87.4' readme.txt
+            grep -F "define( 'YSEO_VERSION', '5.87.4' );" yablonsky-seo.php
+            grep -Eq '^ \* Version: 5\.87\.4$' yablonsky-seo.php
+          )
+          (cd "$stage" && zip -qr "$GITHUB_WORKSPACE/yablonsky-seo-5.87.4.zip" yablonsky-seo)
+          unzip -tq yablonsky-seo-5.87.4.zip
+          cp yablonsky-seo-5.87.4.zip yablonsky-seo.zip
+          sha256sum yablonsky-seo-5.87.4.zip yablonsky-seo.zip
+      - name: Publish verified installer assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag=v5.87.4
+          if gh release view "$tag" --repo "$GH_REPO" >/dev/null 2>&1; then
+            echo 'Release already exists; refusing to overwrite its assets.'
+          else
+            if gh api "repos/$GH_REPO/git/ref/tags/$tag" >/dev/null 2>&1; then
+              echo 'Existing tag requires manual identity verification.'
+              exit 1
+            fi
+            cat > /tmp/yseo-release-notes.txt <<'NOTES'
+          Corrective WordPress.org review release.
+
+          - Improved request sanitization and validation.
+          - Resolved storage locations through WordPress uploads APIs.
+          - Added authenticated encryption for migration rollback artifacts.
+          - Preserved existing SEO functionality and localization.
+
+          Validation: Plugin Check reported no errors; package integrity, PHP 8.1 CLI syntax, isolated encryption regression tests and manual functional checks passed.
+          PHP 7.4 and WPCS were not independently rerun for this candidate.
+          The installer is rebuilt from the accepted source with all 283 file hashes verified against the original manifest. ZIP container metadata may differ from the submitted archive.
+          WordPress.org approval remains a separate decision.
+
+          Versioning reference: YABLONSKY_PRODUCT_VERSIONING_CANON_v1.0.0_2026-09-21.md.
+          NOTES
+            gh release create "$tag" yablonsky-seo-5.87.4.zip yablonsky-seo.zip --repo "$GH_REPO" --target "$SOURCE_SHA" --title 'Yablonsky SEO 5.87.4' --notes-file /tmp/yseo-release-notes.txt --latest
+          fi
+          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" = "$tag"
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/$tag" --jq .object.sha)" = "$SOURCE_SHA"
+          d="$(mktemp -d)"
+          gh release download "$tag" --repo "$GH_REPO" --pattern 'yablonsky-seo-5.87.4.zip' --pattern 'yablonsky-seo.zip' --dir "$d"
+          cmp "$d/yablonsky-seo-5.87.4.zip" "$d/yablonsky-seo.zip"
+          unzip -tq "$d/yablonsky-seo-5.87.4.zip"
+          unzip -q "$d/yablonsky-seo-5.87.4.zip" -d "$d"
+          (
+            cd "$d/yablonsky-seo"
+            test "$(git hash-object SHA256SUMS.txt)" = '1019f8e1d5b76c5ae98c1c4b12a57c584fcc17c0'
+            sha256sum --strict -c SHA256SUMS.txt
+            test "$(find . -type f | wc -l)" = 284
+          )
+          gh release view "$tag" --repo "$GH_REPO" --json url,tagName,assets --jq '{url:.url,tag:.tagName,assets:[.assets[].name]}'
