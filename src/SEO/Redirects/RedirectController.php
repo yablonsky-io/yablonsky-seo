@@ -104,8 +104,9 @@ final class RedirectController {
     }
 
     public function normalizeOrigin( string $origin ): string {
+        $origin = \Yablonsky\PerformanceSEO\Core\InputValidation::urlOrPattern( $origin );
+        if ( ! is_string( $origin ) || '' === trim( $origin ) ) { return ''; }
         $origin = trim( $origin );
-        if ( '' === $origin ) { return ''; }
         if ( preg_match( '#^https?://#i', $origin ) ) {
             $home = wp_parse_url( home_url( '/' ) );
             $parts = wp_parse_url( $origin );
@@ -113,7 +114,9 @@ final class RedirectController {
             $origin = (string) ( $parts['path'] ?? '/' );
         }
         $origin = '/' . trim( $origin, '/' );
-        return strlen( $origin ) <= 2048 ? $origin : '';
+        $clean = esc_url_raw( $origin, array( 'http', 'https' ) );
+        // Do not silently rewrite an exact-match key when unsafe bytes are removed.
+        return strlen( $origin ) <= 2048 && $clean === $origin ? $clean : '';
     }
 
     public function normalizeTarget( string $target ): string {
@@ -121,6 +124,15 @@ final class RedirectController {
         if ( '' === $target ) { return ''; }
         if ( 0 === strpos( $target, '/' ) ) { return esc_url_raw( home_url( $target ), array( 'http', 'https' ) ); }
         return esc_url_raw( $target, array( 'http', 'https' ) );
+    }
+
+    public function normalizeRegex( string $pattern ): string {
+        $bounded = \Yablonsky\PerformanceSEO\Core\InputValidation::urlOrPattern( $pattern );
+        if ( ! is_string( $bounded ) ) { return ''; }
+        $pattern = trim( wp_check_invalid_utf8( $bounded ) );
+        // A PCRE expression is structured data, not HTML or a URL. Reject invalid
+        // UTF-8/control bytes and invalid bounded expressions; preserve PCRE syntax.
+        return '' !== $pattern && $pattern === trim( $bounded ) && $this->validRegex( $pattern ) ? $pattern : '';
     }
 
     public function validRegex( string $pattern ): bool { return '' !== $this->compileRegex( $pattern ); }

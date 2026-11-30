@@ -89,7 +89,7 @@ final class CrawlOptimizationController {
         if ( $this->enabled( 'crawl_search_redirect_pretty' ) ) {
             // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Bounded request target is sanitized and parsed for search route matching.
             $requestUriRaw = \Yablonsky\PerformanceSEO\Core\InputValidation::requestTarget( isset( $_SERVER['REQUEST_URI'] ) && is_string( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : null );
-            $requestUri = is_string( $requestUriRaw ) ? sanitize_text_field( wp_unslash( $requestUriRaw ) ) : '';
+            $requestUri = is_string( $requestUriRaw ) ? esc_url_raw( $requestUriRaw, array( 'http', 'https' ) ) : '';
             $requestPath = trim( (string) wp_parse_url( $requestUri, PHP_URL_PATH ), '/' );
             if ( 0 === strpos( $requestPath . '/', 'search/' ) ) {
                 $target = add_query_arg( 's', $query, home_url( '/' ) );
@@ -145,13 +145,16 @@ final class CrawlOptimizationController {
         if ( ! $changed ) { return; }
         // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Bounded request target is parsed for a same-site safe redirect.
         $requestUriRaw = \Yablonsky\PerformanceSEO\Core\InputValidation::requestTarget( isset( $_SERVER['REQUEST_URI'] ) && is_string( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : null );
-        $requestUri = is_string( $requestUriRaw ) ? wp_unslash( $requestUriRaw ) : '/';
+        $requestUri = is_string( $requestUriRaw ) ? $requestUriRaw : '';
+        if ( '' === $requestUri ) { return; }
         $path = (string) wp_parse_url( $requestUri, PHP_URL_PATH );
         if ( '' === $path ) { $path = '/'; }
-        $target = home_url( $path );
+        $safePath = esc_url_raw( $path, array( 'http', 'https' ) );
+        if ( '' === $safePath || $safePath !== $path || '/' !== $safePath[0] || 0 === strpos( $safePath, '//' ) ) { return; }
+        $target = esc_url_raw( home_url( $safePath ), array( 'http', 'https' ) );
         if ( ! empty( $args ) ) { $target = add_query_arg( map_deep( $args, 'sanitize_text_field' ), $target ); }
-        wp_safe_redirect( $target, 301, 'Yablonsky SEO' );
-        exit;
+        $target = esc_url_raw( $target, array( 'http', 'https' ) );
+        if ( '' !== $target && wp_safe_redirect( $target, 301, 'Yablonsky SEO' ) ) { exit; }
     }
 
     private function feedShouldBeRemoved(): bool {

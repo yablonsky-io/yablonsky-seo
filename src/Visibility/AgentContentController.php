@@ -567,6 +567,9 @@ final class AgentContentController {
         if ( ! is_string( $request ) || '' === $request ) { return ''; }
         $path = wp_parse_url( $request, PHP_URL_PATH );
         $path = is_string( $path ) ? $path : '';
+        $safePath = esc_url_raw( $path, array( 'http', 'https' ) );
+        if ( '' === $safePath || $safePath !== $path ) { return ''; }
+        $path = $safePath;
         $homePath = wp_parse_url( home_url( '/' ), PHP_URL_PATH );
         $homePath = is_string( $homePath ) ? '/' . trim( $homePath, '/' ) : '';
         if ( '/' === $homePath ) { $homePath = ''; }

@@ -29,7 +29,10 @@ final class NotFoundMonitor {
         $uri = \Yablonsky\PerformanceSEO\Core\InputValidation::requestTarget( isset( $_SERVER['REQUEST_URI'] ) && is_string( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : null );
         $path = is_string( $uri ) ? (string) wp_parse_url( $uri, PHP_URL_PATH ) : '';
         if ( '' === $path || $this->ignored( $path ) ) { return; }
-        $language = apply_filters( 'yablonsky_seo_request_language_v1', '', $path );
+        // Language routing receives a URL-sanitized path. Preserve the bounded
+        // original evidence for the security classifier and its versioned bridge.
+        $safePath = esc_url_raw( $path, array( 'http', 'https' ) );
+        $language = '' !== $safePath && $safePath === $path ? apply_filters( 'yablonsky_seo_request_language_v1', '', $safePath ) : '';
         $language = is_scalar( $language ) ? (string) $language : '';
         $classification = NotFoundSignalClassifier::classifyDetailed( $path );
         $signal = (string) $classification['signal'];

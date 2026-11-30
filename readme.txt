@@ -131,7 +131,7 @@ Use the [Yablonsky SEO GitHub repository](https://github.com/yablonsky-io/yablon
 17. Redirect Manager and advanced rule filters.
 18. Configuration and site-wide SEO preferences.
 
-== External Services and Privacy ==
+== External services ==
 
 **Core local SEO:** No remote account is required; optional services are administrator-controlled.
 
@@ -176,7 +176,22 @@ Terms: https://policies.google.com/terms
 
 = Commerce platform reference links (no automatic external service calls) =
 
-The platform-directory `setup_url` and `docs_url` entries (such as Prisjakt and Skroutz) are documentation links presented to administrators who choose a marketplace. Merely opening an SEO or commerce page does not transmit site data to those documentation services. The administrator may follow a documentation link manually, at which point their browser communicates directly with that destination under its own policies. Commerce feeds and submissions require separately configured workflows.
+The Commerce Feeds platform directory contains administrator-clicked reference links. YSEO does not call the Prisjakt or Skroutz documentation APIs, send store data to them, or load their scripts when the admin screen opens. Public feed generation runs locally. Merchants may separately submit a feed URL using the marketplace's own interface. Following a documentation link sends normal browser request information to the destination, under its policies.
+
+* Prisjakt documentation: https://developer.prisjakt.nu/docs/sections/for-shops/offer-inventory/feeds/offer/formats/google_merchant_product_xml/
+* Prisjakt terms: https://www.prisjakt.nu/information/anvandarvillkor
+* Prisjakt privacy: https://www.prisjakt.nu/information/integritetspolicy
+* Skroutz documentation: https://developer.skroutz.gr/feedspec/
+* Skroutz merchant terms: https://merchants.skroutz.gr/merchants/terms?lang=en&store_lang=true
+* Skroutz privacy: https://corporate.skroutz.gr/en/privacy-policy/
+
+= Sitemap transport diagnostic (administrator-initiated) =
+
+The optional diagnostic makes bounded HTTP requests to the site's own public sitemap URLs, including a cache-bypass parameter and a diagnostic User-Agent. It stores response status, headers and bounded transport evidence locally; it does not transmit site data to a separate YSEO diagnostic service. A site's own hosting or CDN providers may process those requests normally.
+
+= Generated image download (optional Yablonsky AI workflow) =
+
+When an authorized user requests image generation and import, YSEO downloads the returned HTTPS image URL from the image host selected by Yablonsky AI, using the WordPress safe HTTP API. The host receives standard HTTP connection information and the returned image URL; no AI API key is attached to the download. The file is validated before it enters the Media Library. The Yablonsky AI service terms and privacy policy above describe the requested generation workflow.
 
 == Changelog ==
 

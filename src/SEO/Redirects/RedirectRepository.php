@@ -102,6 +102,9 @@ final class RedirectRepository {
     public function save( array $rule ): int {
         $origin = (string) ( $rule['origin'] ?? '' );
         $matchType = in_array( (string) ( $rule['match_type'] ?? '' ), array( 'plain', 'regex' ), true ) ? (string) $rule['match_type'] : 'plain';
+        $validator = new RedirectController( $this );
+        $origin = 'regex' === $matchType ? $validator->normalizeRegex( $origin ) : $validator->normalizeOrigin( $origin );
+        if ( '' === $origin || ( 'plain' === $matchType && RedirectSafetyPolicy::isProtectedPath( $origin ) ) ) { return 0; }
         $target = (string) ( $rule['target'] ?? '' );
         $status = in_array( (int) ( $rule['status_code'] ?? 301 ), array( 301, 302, 307, 410, 451 ), true ) ? (int) $rule['status_code'] : 301;
         $source = sanitize_key( (string) ( $rule['source'] ?? 'manual' ) );
