@@ -29,6 +29,7 @@ final class PrivateBackupPath {
         if ( is_link( $root ) || is_link( dirname( $root ) ) ) { throw new \RuntimeException( 'backup-directory-link' ); }
         @chmod( $root, 0700 );
         $this->assertOwnerDirectory( $root );
+        $this->ensureHttpDenyRule( $root );
         return $root;
     }
 
@@ -69,10 +70,34 @@ final class PrivateBackupPath {
 
     public function assertWritePath( string $path ): void {
         $this->assertWritableDirectory( dirname( $path ) );
+        $this->ensureHttpDenyRule( $this->currentRoot() );
         if ( ! in_array( basename( $path ), array( 'options.jsonl', 'postmeta.jsonl', 'usermeta.jsonl', 'primary-term.jsonl', 'manifest.json' ), true ) || is_link( $path ) ) {
             throw new \RuntimeException( 'backup-artifact-path-unsafe' );
         }
         if ( file_exists( $path ) ) { $this->assertPrivateFile( $path ); }
+    }
+
+    /** Apache protection for the whole private tree; encryption remains mandatory on every server. */
+    private function ensureHttpDenyRule( string $root ): void {
+        $this->assertOwnerDirectory( $root );
+        $path = $root . DIRECTORY_SEPARATOR . '.htaccess';
+        $rule = "# Yablonsky SEO private backup storage\n<IfModule mod_authz_core.c>\nRequire all denied\n</IfModule>\n<IfModule !mod_authz_core.c>\nOrder allow,deny\nDeny from all\n</IfModule>\n";
+        if ( is_link( $path ) ) { throw new \RuntimeException( 'backup-deny-rule-unsafe' ); }
+        if ( ! file_exists( $path ) ) {
+            // Exclusive creation: never overwrite an administrator's file or follow a link.
+            $handle = @fopen( $path, 'xb' );
+            if ( false !== $handle ) {
+                try {
+                    if ( strlen( $rule ) !== fwrite( $handle, $rule ) || ! fflush( $handle ) ) {
+                        throw new \RuntimeException( 'backup-deny-rule-write-failed' );
+                    }
+                } finally { fclose( $handle ); }
+            }
+        }
+        clearstatcache( true, $path );
+        if ( is_link( $path ) || ! is_file( $path ) || strlen( $rule ) !== filesize( $path ) || $rule !== file_get_contents( $path ) ) {
+            throw new \RuntimeException( 'backup-deny-rule-unverified' );
+        }
     }
 
     private function validAnchorId( string $id ): bool {
