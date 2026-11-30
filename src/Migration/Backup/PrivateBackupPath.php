@@ -29,6 +29,7 @@ final class PrivateBackupPath {
         if ( is_link( $root ) || is_link( dirname( $root ) ) ) { throw new \RuntimeException( 'backup-directory-link' ); }
         @chmod( $root, 0700 );
         $this->assertOwnerDirectory( $root );
+        $this->ensureHttpDenyRule( $root );
         return $root;
     }
 
@@ -40,6 +41,7 @@ final class PrivateBackupPath {
         if ( ! wp_mkdir_p( $path ) ) { throw new \RuntimeException( 'backup-anchor-directory-unavailable' ); }
         @chmod( $path, 0700 );
         $this->assertWritableDirectory( $path );
+        $this->ensureHttpDenyRule( $path );
         return $path;
     }
 
@@ -73,6 +75,27 @@ final class PrivateBackupPath {
             throw new \RuntimeException( 'backup-artifact-path-unsafe' );
         }
         if ( file_exists( $path ) ) { $this->assertPrivateFile( $path ); }
+    }
+
+    /** Apache defense in depth; authenticated encryption remains mandatory on all servers. */
+    private function ensureHttpDenyRule( string $directory ): void {
+        $this->assertOwnerDirectory( $directory );
+        $path = $directory . DIRECTORY_SEPARATOR . '.htaccess';
+        $rule = "<IfModule mod_authz_core.c>\nRequire all denied\n</IfModule>\n<IfModule !mod_authz_core.c>\nOrder allow,deny\nDeny from all\n</IfModule>\n";
+        if ( is_link( $path ) ) { throw new \RuntimeException( 'backup-deny-rule-unsafe' ); }
+        if ( file_exists( $path ) ) {
+            if ( ! is_file( $path ) || file_get_contents( $path ) !== $rule ) { throw new \RuntimeException( 'backup-deny-rule-unverified' ); }
+            return;
+        }
+        $handle = fopen( $path, 'xb' );
+        if ( false === $handle ) { throw new \RuntimeException( 'backup-deny-rule-unavailable' ); }
+        try {
+            if ( ! chmod( $path, 0600 ) || strlen( $rule ) !== fwrite( $handle, $rule ) || ! fflush( $handle ) ) {
+                throw new \RuntimeException( 'backup-deny-rule-write-failed' );
+            }
+        } finally {
+            fclose( $handle );
+        }
     }
 
     private function validAnchorId( string $id ): bool {
