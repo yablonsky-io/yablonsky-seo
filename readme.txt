@@ -131,7 +131,7 @@ Use the [Yablonsky SEO GitHub repository](https://github.com/yablonsky-io/yablon
 17. Redirect Manager and advanced rule filters.
 18. Configuration and site-wide SEO preferences.
 
-== External Services and Privacy ==
+== External services ==
 
 **Core local SEO:** No remote account is required; optional services are administrator-controlled.
 
@@ -175,6 +175,17 @@ Privacy: https://policies.google.com/privacy
 Terms: https://policies.google.com/terms
 
 = Commerce platform reference links (no automatic external service calls) =
+
+Prisjakt / PriceSpy and Skroutz are comparison and marketplace services. Their merchant setup and XML documentation URLs are displayed as ordinary administrator-clicked links in the Commerce Feeds platform directory. YSEO does not send requests to these URLs, register merchant accounts or upload feeds to these providers. A merchant may independently give a generated public feed URL to a marketplace; that marketplace can then retrieve the published product feed under its own terms. Opening an external link in the browser may disclose ordinary connection information to its destination.
+
+Prisjakt: https://www.prisjakt.nu/
+Terms: https://www.prisjakt.nu/information/anvandarvillkor
+Privacy: https://www.prisjakt.nu/information/integritetspolicy
+
+Skroutz: https://www.skroutz.gr/
+Merchant terms: https://merchants.skroutz.gr/merchants/terms?lang=en&store_lang=true
+Privacy: https://corporate.skroutz.gr/en/privacy-policy/
+
 
 The platform-directory `setup_url` and `docs_url` entries (such as Prisjakt and Skroutz) are documentation links presented to administrators who choose a marketplace. Merely opening an SEO or commerce page does not transmit site data to those documentation services. The administrator may follow a documentation link manually, at which point their browser communicates directly with that destination under its own policies. Commerce feeds and submissions require separately configured workflows.
 
