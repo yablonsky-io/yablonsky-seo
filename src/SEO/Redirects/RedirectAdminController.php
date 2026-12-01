@@ -129,8 +129,8 @@ final class RedirectAdminController {
             $row = str_getcsv( $line, ',', '"', '' );
             if ( 0 === $index && isset( $row[0] ) && 'origin' === strtolower( trim( (string) $row[0] ) ) ) { continue; }
             if ( count( $row ) < 4 ) { continue; }
-            $originRaw = trim( (string) $row[0] );
-            $targetRaw = trim( (string) $row[1] );
+            $originRaw = trim( (string) \Yablonsky\PerformanceSEO\Core\InputValidation::urlOrPattern( $row[0] ) );
+            $targetRaw = trim( (string) \Yablonsky\PerformanceSEO\Core\InputValidation::urlOrPattern( $row[1] ) );
             $status = (int) $row[2];
             $match = 'regex' === strtolower( trim( (string) $row[3] ) ) ? 'regex' : 'plain';
             $language = $this->sanitizeLanguage( isset( $row[4] ) ? (string) $row[4] : 'any', true );

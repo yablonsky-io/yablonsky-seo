@@ -75,6 +75,9 @@ final class PrivateBackupPath {
             throw new \RuntimeException( 'backup-artifact-path-unsafe' );
         }
         if ( file_exists( $path ) ) { $this->assertPrivateFile( $path ); }
+        // Also protect current-format anchors created by an earlier release before resuming writes.
+        $this->root();
+        $this->ensureHttpDenyRule( dirname( $path ) );
     }
 
     /** Apache defense in depth; authenticated encryption remains mandatory on all servers. */
@@ -87,15 +90,16 @@ final class PrivateBackupPath {
             if ( ! is_file( $path ) || file_get_contents( $path ) !== $rule ) { throw new \RuntimeException( 'backup-deny-rule-unverified' ); }
             return;
         }
-        $handle = fopen( $path, 'xb' );
+        $handle = @fopen( $path, 'xb' );
         if ( false === $handle ) { throw new \RuntimeException( 'backup-deny-rule-unavailable' ); }
+        $written = false;
         try {
-            if ( ! chmod( $path, 0600 ) || strlen( $rule ) !== fwrite( $handle, $rule ) || ! fflush( $handle ) ) {
-                throw new \RuntimeException( 'backup-deny-rule-write-failed' );
-            }
+            $written = chmod( $path, 0600 ) && strlen( $rule ) === fwrite( $handle, $rule ) && fflush( $handle );
         } finally {
             fclose( $handle );
+            if ( ! $written ) { @unlink( $path ); }
         }
+        if ( ! $written ) { throw new \RuntimeException( 'backup-deny-rule-write-failed' ); }
     }
 
     private function validAnchorId( string $id ): bool {

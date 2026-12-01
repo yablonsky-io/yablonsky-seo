@@ -113,7 +113,7 @@ final class RedirectController {
             $origin = (string) ( $parts['path'] ?? '/' );
         }
         $origin = '/' . trim( $origin, '/' );
-        return strlen( $origin ) <= 2048 ? $origin : '';
+        return strlen( $origin ) <= 2048 ? \Yablonsky\PerformanceSEO\Core\InputValidation::urlPath( $origin ) : '';
     }
 
     public function normalizeTarget( string $target ): string {
@@ -148,7 +148,7 @@ final class RedirectController {
 
     private function compileRegex( string $pattern ): string {
         $pattern = trim( $pattern );
-        if ( '' === $pattern || strlen( $pattern ) > 512 ) { return ''; }
+        if ( '' === $pattern || strlen( $pattern ) > 512 || null === \Yablonsky\PerformanceSEO\Core\InputValidation::urlOrPattern( $pattern ) || 1 !== preg_match( '//u', $pattern ) ) { return ''; }
         foreach ( array( '~', '#', '%' ) as $delimiter ) {
             if ( false !== strpos( $pattern, $delimiter ) ) { continue; }
             // Admin-defined regex redirects run on public requests. Inline PCRE limits keep a

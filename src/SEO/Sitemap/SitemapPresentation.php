@@ -38,11 +38,7 @@ final class SitemapPresentation {
     public static function isXmlRequest(): bool {
         if ( defined( 'YSEO_SITEMAP_MISSING_REQUEST' ) && YSEO_SITEMAP_MISSING_REQUEST ) { return false; }
         // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Bounded request target preserves encoded bytes; parsed path is compared to known XML routes.
-        $requestUri = \Yablonsky\PerformanceSEO\Core\InputValidation::requestTarget( isset( $_SERVER['REQUEST_URI'] ) && is_string( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : null );
-        if ( ! is_string( $requestUri ) || '' === $requestUri ) {
-            $requestUri = isset( $_SERVER['REQUEST_URI'] ) ? sanitize_text_field( wp_unslash( (string) $_SERVER['REQUEST_URI'] ) ) : '';
-        }
-        $path = trim( (string) wp_parse_url( $requestUri, PHP_URL_PATH ), '/' );
+        $path = trim( \Yablonsky\PerformanceSEO\Core\InputValidation::requestPath( isset( $_SERVER['REQUEST_URI'] ) && is_string( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : null ), '/' );
         if ( in_array( $path, array( 'sitemap_index.xml', 'sitemap.xml', 'wp-sitemap.xml', 'schemamap.xml', 'news-sitemap.xml', 'video-sitemap.xml', 'geo-sitemap.xml' ), true ) ) { return true; }
         return 1 === preg_match( '/^[a-z0-9_-]+-sitemap[0-9]*\.xml$/', $path );
     }

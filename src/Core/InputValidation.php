@@ -38,6 +38,34 @@ final class InputValidation {
     }
 
     /**
+     * Sanitize a URL path without removing legitimate percent escapes or Unicode.
+     * Reject malformed or non-path request targets rather than rewriting them.
+     * @param mixed $value
+     */
+    public static function urlPath( $value ): string {
+        $value = self::requestTarget( $value );
+        if ( ! is_string( $value ) || '' === $value || '/' !== $value[0] || 0 === strpos( $value, '//' ) ) { return ''; }
+        if ( 1 !== preg_match( '//u', $value ) || preg_match( '/[\x00-\x20\x7F<>"`\\\\]|%(?:0[ad]|00)|%(?![0-9a-f]{2})/i', $value ) ) { return ''; }
+        return $value;
+    }
+
+    /** @param mixed $value */
+    public static function requestPath( $value ): string {
+        $value = self::requestTarget( $value );
+        if ( ! is_string( $value ) || '' === $value || '/' !== $value[0] || 0 === strpos( $value, '//' ) ) { return ''; }
+        $path = wp_parse_url( $value, PHP_URL_PATH );
+        return self::urlPath( $path );
+    }
+
+    /** @param mixed $value */
+    public static function queryString( $value ): ?string {
+        $value = self::requestTarget( $value );
+        if ( ! is_string( $value ) || 1 !== preg_match( '//u', $value ) ) { return null; }
+        // The serialized query is not HTML; callers parse it and sanitize individual retained values.
+        return $value;
+    }
+
+    /**
      * Preserve meaningful newlines, HTML and percent-encoded bytes for values
      * whose field-specific sanitizer runs at the call site. Reject unexpected
      * control characters and unbounded request payloads before processing.

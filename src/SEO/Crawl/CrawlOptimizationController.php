@@ -88,9 +88,7 @@ final class CrawlOptimizationController {
         if ( $this->enabled( 'crawl_search_filter_special' ) && '' !== $query && ! preg_match( '/[\p{L}\p{N}]/u', $query ) ) { $this->rejectSearch(); }
         if ( $this->enabled( 'crawl_search_redirect_pretty' ) ) {
             // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Bounded request target is sanitized and parsed for search route matching.
-            $requestUriRaw = \Yablonsky\PerformanceSEO\Core\InputValidation::requestTarget( isset( $_SERVER['REQUEST_URI'] ) && is_string( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : null );
-            $requestUri = is_string( $requestUriRaw ) ? sanitize_text_field( wp_unslash( $requestUriRaw ) ) : '';
-            $requestPath = trim( (string) wp_parse_url( $requestUri, PHP_URL_PATH ), '/' );
+            $requestPath = trim( \Yablonsky\PerformanceSEO\Core\InputValidation::requestPath( isset( $_SERVER['REQUEST_URI'] ) && is_string( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : null ), '/' );
             if ( 0 === strpos( $requestPath . '/', 'search/' ) ) {
                 $target = add_query_arg( 's', $query, home_url( '/' ) );
                 wp_safe_redirect( $target, 301, 'Yablonsky SEO' );
@@ -129,7 +127,7 @@ final class CrawlOptimizationController {
         $method = is_string( $methodRaw ) ? strtoupper( sanitize_key( $methodRaw ) ) : 'GET';
         if ( ! in_array( $method, array( 'GET', 'HEAD' ), true ) || is_feed() ) { return; }
         // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Bounded query string is parsed; tracking keys are removed and remaining values sanitized before safe redirect.
-        $queryRaw = \Yablonsky\PerformanceSEO\Core\InputValidation::requestTarget( isset( $_SERVER['QUERY_STRING'] ) && is_string( $_SERVER['QUERY_STRING'] ) ? wp_unslash( $_SERVER['QUERY_STRING'] ) : null );
+        $queryRaw = \Yablonsky\PerformanceSEO\Core\InputValidation::queryString( isset( $_SERVER['QUERY_STRING'] ) && is_string( $_SERVER['QUERY_STRING'] ) ? wp_unslash( $_SERVER['QUERY_STRING'] ) : null );
         if ( ! is_string( $queryRaw ) || '' === $queryRaw ) { return; }
         $args = array();
         parse_str( $queryRaw, $args );
@@ -144,12 +142,12 @@ final class CrawlOptimizationController {
         }
         if ( ! $changed ) { return; }
         // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Bounded request target is parsed for a same-site safe redirect.
-        $requestUriRaw = \Yablonsky\PerformanceSEO\Core\InputValidation::requestTarget( isset( $_SERVER['REQUEST_URI'] ) && is_string( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : null );
-        $requestUri = is_string( $requestUriRaw ) ? wp_unslash( $requestUriRaw ) : '/';
-        $path = (string) wp_parse_url( $requestUri, PHP_URL_PATH );
-        if ( '' === $path ) { $path = '/'; }
+        $path = \Yablonsky\PerformanceSEO\Core\InputValidation::requestPath( isset( $_SERVER['REQUEST_URI'] ) && is_string( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : null );
+        if ( '' === $path ) { return; }
         $target = home_url( $path );
-        if ( ! empty( $args ) ) { $target = add_query_arg( map_deep( $args, 'sanitize_text_field' ), $target ); }
+        if ( ! empty( $args ) ) { $target .= '?' . http_build_query( map_deep( $args, 'sanitize_text_field' ), '', '&', PHP_QUERY_RFC3986 ); }
+        $target = esc_url_raw( $target, array( 'http', 'https' ) );
+        if ( '' === $target ) { return; }
         wp_safe_redirect( $target, 301, 'Yablonsky SEO' );
         exit;
     }
