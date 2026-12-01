@@ -1,10 +1,10 @@
 {
   "schema": "yablonsky.product-translation-progress.v1",
-  "version": "2026-10-12",
-  "catalog": "5.82.0-positive-2385",
-  "source_catalog_sha256": "9b8a9135d976487e8962be57497a316fd8b71ee542a537fd55d8f41316c10362",
-  "source_messages": 2385,
-  "policy": "YSEO 5.82.0 reconciliation review candidate: all 36 product languages have full 2385-key technical coverage. PO/MO hashes unchanged from final v1.18 localization. Editorial, WordPress integration, security and performance gates pending.",
+  "version": "2026-12-01",
+  "catalog": "5.87.5-2387",
+  "source_catalog_sha256": "dae83b95a3bd97464ed4fc4e634b66ab17f1399505140ed9404f5e67a98f2917",
+  "source_messages": 2387,
+  "policy": "5.87.5 catalog reconciliation: English source and 35 bundled PO/MO packs; technical key coverage only, not community approval or native-speaker review.",
   "waves": [
     {
       "id": "A",
@@ -25,22 +25,22 @@
         "fi",
         "et"
       ],
-      "source_messages": 2385,
+      "source_messages": 2387,
       "translated_messages_by_locale": {
-        "lt": 2385,
-        "uk": 2385,
-        "de": 2385,
-        "pl": 2385,
-        "fr": 2385,
-        "es": 2385,
-        "ru": 2385,
-        "it": 2385,
-        "pt": 2385,
-        "nl": 2385,
-        "sv": 2385,
-        "da": 2385,
-        "fi": 2385,
-        "et": 2385
+        "lt": 2387,
+        "uk": 2387,
+        "de": 2387,
+        "pl": 2387,
+        "fr": 2387,
+        "es": 2387,
+        "ru": 2387,
+        "it": 2387,
+        "pt": 2387,
+        "nl": 2387,
+        "sv": 2387,
+        "da": 2387,
+        "fi": 2387,
+        "et": 2387
       },
       "complete_locales": [
         "lt",
@@ -87,29 +87,29 @@
         "zh-Hant",
         "ko"
       ],
-      "source_messages": 2385,
+      "source_messages": 2387,
       "translated_messages_by_locale": {
-        "zh-Hans": 2385,
-        "hi": 2385,
-        "ar": 2385,
-        "bn": 2385,
-        "ur": 2385,
-        "id": 2385,
-        "ja": 2385,
-        "bg": 2385,
-        "hr": 2385,
-        "cs": 2385,
-        "el": 2385,
-        "hu": 2385,
-        "ga": 2385,
-        "lv": 2385,
-        "mt": 2385,
-        "ro": 2385,
-        "sk": 2385,
-        "sl": 2385,
-        "tr": 2385,
-        "zh-Hant": 2385,
-        "ko": 2385
+        "zh-Hans": 2387,
+        "hi": 2387,
+        "ar": 2387,
+        "bn": 2387,
+        "ur": 2387,
+        "id": 2387,
+        "ja": 2387,
+        "bg": 2387,
+        "hr": 2387,
+        "cs": 2387,
+        "el": 2387,
+        "hu": 2387,
+        "ga": 2387,
+        "lv": 2387,
+        "mt": 2387,
+        "ro": 2387,
+        "sk": 2387,
+        "sl": 2387,
+        "tr": 2387,
+        "zh-Hant": 2387,
+        "ko": 2387
       },
       "complete_locales": [
         "zh-Hans",
@@ -142,214 +142,214 @@
     {
       "code": "lt",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "uk",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "de",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "pl",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "fr",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "es",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "ru",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "it",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "pt",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "nl",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "sv",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "da",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "fi",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "et",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "zh-Hans",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "hi",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "ar",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385,
+      "translated_messages": 2387,
+      "source_messages": 2387,
       "rtl": true
     },
     {
       "code": "bn",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "ur",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385,
+      "translated_messages": 2387,
+      "source_messages": 2387,
       "rtl": true
     },
     {
       "code": "id",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "ja",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "bg",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "hr",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "cs",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "el",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "hu",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "ga",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "lv",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "mt",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "ro",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "sk",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "sl",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "tr",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "zh-Hant",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     },
     {
       "code": "ko",
       "state": "bundled-complete",
-      "translated_messages": 2385,
-      "source_messages": 2385
+      "translated_messages": 2387,
+      "source_messages": 2387
     }
   ]
 }

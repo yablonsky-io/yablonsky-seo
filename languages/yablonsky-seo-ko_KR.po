@@ -5,7 +5,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Yablonsky SEO 5.80.2\n"
+"Project-Id-Version: Yablonsky SEO 5.87.5\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-10-09 14:20+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
@@ -42,8 +42,9 @@ msgstr "%1$d개 핵심 제품 언어 중 %2$d개에 완전한 UI 번역 패키�
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:535
 msgid ""
-"%1$d of %2$d detected custom ARIA interactive roles use checkbox/radio/switch"
-" semantics without a valid aria-checked state in saved markup."
+"%1$d of %2$d detected custom ARIA interactive roles use "
+"checkbox/radio/switch semantics without a valid aria-checked state in saved "
+"markup."
 msgstr ""
 "저장된 마크업에서 탐지된 %1$d개 사용자 정의 ARIA 상호작용 역할 중 %2$d개가 올바른 aria-checked 상태 없이 "
 "checkbox/radio/switch 의미 체계를 사용합니다."
@@ -54,13 +55,13 @@ msgstr "탐지된 %1$d개 문단 중 %2$d개가 화면에서 읽기에 지나치
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:522
 msgid ""
-"%1$d of %2$d detected saved-content interactive elements lack visible text or"
-" a local naming signal in saved markup. Review links, buttons and form fields"
-" for visible labels, aria-label/aria-labelledby, associated label elements, "
-"title text or other native naming."
+"%1$d of %2$d detected saved-content interactive elements lack visible text "
+"or a local naming signal in saved markup. Review links, buttons and form "
+"fields for visible labels, aria-label/aria-labelledby, associated label "
+"elements, title text or other native naming."
 msgstr ""
-"저장된 콘텐츠의 상호작용 요소 %1$d개 중 %2$d개에 표시 텍스트나 접근성 이름을 지정하는 신호가 없습니다. 링크, 버튼, 양식 필드의"
-" 표시 레이블, aria-label/aria-labelledby, 연결된 label 요소, title 텍스트를 확인하세요."
+"저장된 콘텐츠의 상호작용 요소 %1$d개 중 %2$d개에 표시 텍스트나 접근성 이름을 지정하는 신호가 없습니다. 링크, 버튼, 양식 "
+"필드의 표시 레이블, aria-label/aria-labelledby, 연결된 label 요소, title 텍스트를 확인하세요."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:331
 msgid "%1$d of %2$d images have non-empty alt text."
@@ -80,14 +81,14 @@ msgstr "관련 핵심 구문 %1$d개 중 %2$d개가 현재 콘텐츠에 나타�
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:498
 msgid ""
-"%1$d of %2$d saved content images have empty alt text. Decorative images may "
-"intentionally be empty."
+"%1$d of %2$d saved content images have empty alt text. Decorative images may"
+" intentionally be empty."
 msgstr "저장된 콘텐츠 이미지 %1$d개 중 %2$d개에 빈 대체 텍스트가 있습니다. 장식용 이미지는 비어 있어도 됩니다."
 
 #: src/Analysis/SentenceFlowAnalyzer.php:68
 msgid ""
-"%1$d of %2$d sentences contain a conservative local transition marker. Treat "
-"this as optional flow evidence and keep connector wording natural."
+"%1$d of %2$d sentences contain a conservative local transition marker. Treat"
+" this as optional flow evidence and keep connector wording natural."
 msgstr "문장 %1$d개 중 %2$d개에 보수적인 로컬 연결 표현이 있습니다. 이는 선택적 흐름 지표이며 자연스러운 연결 표현을 유지하세요."
 
 #: src/Analysis/ReadabilityAnalyzer.php:80
@@ -96,8 +97,8 @@ msgstr "문장 %1$d개 중 %2$d개가 로컬 긴 문장 기준인 %3$d단어를 
 
 #: src/Visibility/ReadinessAudit.php:134
 msgid ""
-"%1$d of %3$d recent products expose price, currency and availability through "
-"the local WooCommerce truth adapter; %2$d of %3$d expose at least one SKU, "
+"%1$d of %3$d recent products expose price, currency and availability through"
+" the local WooCommerce truth adapter; %2$d of %3$d expose at least one SKU, "
 "WooCommerce global unique ID or MPN."
 msgstr ""
 "최근 제품 %3$d개 중 %1$d개는 로컬 WooCommerce 어댑터를 통해 가격, 통화 및 재고 정보를 제공하며, %3$d개 중 "
@@ -128,7 +129,9 @@ msgid "%1$d text · %2$d image models"
 msgstr "%1$d개 텍스트 모델 · %2$d개 이미지 모델"
 
 #: src/Admin/SeoEditorController.php:1490
-msgid "%1$d values copied, %2$d already matched, %3$d existing YSEO values preserved."
+msgid ""
+"%1$d values copied, %2$d already matched, %3$d existing YSEO values "
+"preserved."
 msgstr "값 %1$d개 복사됨, %2$d개는 이미 일치, 기존 YSEO 값 %3$d개 유지됨."
 
 #: src/Analysis/InclusiveLanguageAnalyzer.php:97
@@ -142,8 +145,8 @@ msgstr "%1$s / %2$s 백그라운드에서 색인 생성됨"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:634
 msgid ""
-"%1$s impressions · %2$s CTR · position %3$s. Review snippet relevance before "
-"changing metadata."
+"%1$s impressions · %2$s CTR · position %3$s. Review snippet relevance before"
+" changing metadata."
 msgstr "노출수 %1$s회 · 클릭률 %2$s · 순위 %3$s. 메타데이터를 변경하기 전에 검색 결과 요약의 관련성을 확인하세요."
 
 #: src/Admin/AdminController.php:370
@@ -188,8 +191,8 @@ msgstr "탐지된 사용자 정의 ARIA 상호작용 역할 %d개는 YSEO가 로
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:114
 #, python-format
 msgid ""
-"%d eligible resources remain. Saved content is indexed in bounded background "
-"batches and on every future update."
+"%d eligible resources remain. Saved content is indexed in bounded background"
+" batches and on every future update."
 msgstr "대상 리소스 %d개가 남았습니다. 저장된 콘텐츠는 제한된 백그라운드 작업과 이후 모든 업데이트에서 색인됩니다."
 
 #: src/Admin/AdminController.php:438
@@ -226,8 +229,8 @@ msgstr "제목 %d개가 직접적인 질문 형태로 작성되어 있습니다.
 #: src/Analysis/ContentOptimizationAnalyzer.php:269
 #, python-format
 msgid ""
-"%d image alt text(s) contain the focus keyphrase. Only use the phrase when it"
-" genuinely describes the image."
+"%d image alt text(s) contain the focus keyphrase. Only use the phrase when "
+"it genuinely describes the image."
 msgstr "이미지 대체 텍스트 %d개에 핵심 키워드가 포함되어 있습니다. 이미지 내용을 정확히 설명할 때만 사용하세요."
 
 #: src/Admin/SeoEditorController.php:1791
@@ -271,7 +274,9 @@ msgstr[0] "공개 유형 %d개"
 
 #: src/Diagnostics/SeoTaskList.php:39
 #, python-format
-msgid "%d published resource currently has no observed inbound link in saved content."
+msgid ""
+"%d published resource currently has no observed inbound link in saved "
+"content."
 msgid_plural ""
 "%d published resources currently have no observed inbound links in saved "
 "content."
@@ -318,8 +323,8 @@ msgstr "평균 %d일"
 #: src/Admin/AdminController.php:1041
 #, python-format
 msgid ""
-"%s currently owns the live SEO surface. Yablonsky SEO is observing in Shadow "
-"mode."
+"%s currently owns the live SEO surface. Yablonsky SEO is observing in Shadow"
+" mode."
 msgstr "%s가 현재 공개 SEO 기능을 관리합니다. Yablonsky SEO는 섀도 모드에서 관찰 중입니다."
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:202
@@ -451,13 +456,13 @@ msgstr "90일"
 
 #: src/SEO/Local/LocalSeoController.php:95
 msgid ""
-"A Location is a public page for a shop, office, restaurant, clinic, branch or"
-" other physical place. YSEO turns the saved address, contact details, "
+"A Location is a public page for a shop, office, restaurant, clinic, branch "
+"or other physical place. YSEO turns the saved address, contact details, "
 "coordinates and opening hours into LocalBusiness Schema and local discovery "
 "files."
 msgstr ""
-"위치(Location)는 매장, 사무실, 식당, 병원, 지점 등 실제 장소를 나타내는 공개 페이지입니다. YSEO는 저장된 주소, 연락처,"
-" 좌표 및 영업시간을 LocalBusiness 구조화 데이터와 지역 검색 파일로 변환합니다."
+"위치(Location)는 매장, 사무실, 식당, 병원, 지점 등 실제 장소를 나타내는 공개 페이지입니다. YSEO는 저장된 주소, "
+"연락처, 좌표 및 영업시간을 LocalBusiness 구조화 데이터와 지역 검색 파일로 변환합니다."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:540
 msgid "A WordPress modified timestamp is available for this resource."
@@ -469,8 +474,8 @@ msgid ""
 "guidance profile behaves on real saved content. Treat it as local "
 "optimization-readiness evidence."
 msgstr ""
-"최근에 수정된 공개 리소스의 제한된 표본을 통해 실제 저장 콘텐츠에서 활성 지침 프로필이 어떻게 동작하는지 볼 수 있습니다. 로컬 최적화 "
-"준비도 판단 자료로 사용하세요."
+"최근에 수정된 공개 리소스의 제한된 표본을 통해 실제 저장 콘텐츠에서 활성 지침 프로필이 어떻게 동작하는지 볼 수 있습니다. 로컬 최적화"
+" 준비도 판단 자료로 사용하세요."
 
 #: src/Admin/AdminController.php:1102
 msgid ""
@@ -480,8 +485,8 @@ msgstr "캐시 우회 사이트맵은 올바르지만 정규 URL이 오래되었
 
 #: src/Admin/AdminController.php:685 src/Admin/SeoEditorController.php:785
 msgid ""
-"A cacheable XML discovery map points machines to bounded JSON-LD aggregation "
-"endpoints for each public post type. Canonical HTML remains the page-level "
+"A cacheable XML discovery map points machines to bounded JSON-LD aggregation"
+" endpoints for each public post type. Canonical HTML remains the page-level "
 "authority."
 msgstr ""
 "캐시 가능한 XML 검색 지도가 각 공개 게시물 유형에 대해 제한된 JSON-LD 집계 엔드포인트를 안내합니다. 정규 HTML 페이지가 "
@@ -524,7 +529,8 @@ msgstr "일치 결과는 검토를 위한 단서일 뿐입니다. 문맥, 인용
 #: src/Visibility/ReadinessAudit.php:35
 msgid ""
 "A physical robots.txt file can bypass WordPress filters. Filesystem "
-"robots.txt policy remains administrator-managed; review that file separately."
+"robots.txt policy remains administrator-managed; review that file "
+"separately."
 msgstr ""
 "실제 robots.txt 파일이 있으면 WordPress 필터를 우회할 수 있습니다. 파일시스템의 robots.txt 정책은 관리자가 "
 "담당하므로 별도로 확인하세요."
@@ -536,7 +542,9 @@ msgid ""
 msgstr "Open Graph 및 구조화 데이터의 이미지 신호에 사용할 검색/소셜 이미지를 지정했습니다."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:397
-msgid "A product brand is available from the WooCommerce brand taxonomy or attribute."
+msgid ""
+"A product brand is available from the WooCommerce brand taxonomy or "
+"attribute."
 msgstr "WooCommerce 브랜드 분류 또는 속성에서 제품 브랜드를 확인할 수 있습니다."
 
 #: src/AI/Content/ContentAssistService.php:44
@@ -549,16 +557,16 @@ msgid ""
 "structured data. Google chooses thumbnails automatically; treat this as a "
 "preferred signal while Google retains final thumbnail selection."
 msgstr ""
-"홈페이지를 대표하는 이미지로 Google 검색/Discover와 구조화 데이터에 활용됩니다. Google이 썸네일을 자동 선택하므로 이는 "
-"선호 신호로 취급하고 최종 선택은 Google에 맡깁니다."
+"홈페이지를 대표하는 이미지로 Google 검색/Discover와 구조화 데이터에 활용됩니다. Google이 썸네일을 자동 선택하므로 이는"
+" 선호 신호로 취급하고 최종 선택은 Google에 맡깁니다."
 
 #: src/Visibility/ReadinessAudit.php:119
 msgid ""
 "A return-policy URL is configured. Add the Organization owner name so an "
 "Organization entity can carry MerchantReturnPolicy."
 msgstr ""
-"반품 정책 URL이 설정되어 있습니다. Organization 엔터티에 MerchantReturnPolicy를 지정할 수 있도록 소유 조직"
-" 이름을 추가하세요."
+"반품 정책 URL이 설정되어 있습니다. Organization 엔터티에 MerchantReturnPolicy를 지정할 수 있도록 소유 "
+"조직 이름을 추가하세요."
 
 #: src/Admin/SeoEditorController.php:761
 msgid "A rollback snapshot is available from the most recent settings import."
@@ -632,8 +640,8 @@ msgstr "AEO 프로필"
 #: src/Admin/AdminController.php:632
 msgid ""
 "AEO remains content-first, while global Settings hold transparent analysis "
-"defaults and guardrails. The goal is to make useful answers easy to identify "
-"and extract while keeping page formats natural."
+"defaults and guardrails. The goal is to make useful answers easy to identify"
+" and extract while keeping page formats natural."
 msgstr ""
 "AEO는 콘텐츠를 우선하며, 전역 설정에는 분석의 기본값과 보호 규칙을 투명하게 표시합니다. 자연스러운 페이지 형식을 유지하면서 유용한 "
 "답변을 쉽게 찾고 추출할 수 있게 하는 것이 목표입니다."
@@ -831,12 +839,12 @@ msgstr "API 키가 저장되었습니다. 계정 접근 권한을 확인하려�
 
 #: src/Admin/SeoEditorController.php:744
 msgid ""
-"API keys, output authority, migration state, content metadata, redirects, 404"
-" evidence, account/workspace bindings and background jobs stay local and are "
-"excluded from exports."
+"API keys, output authority, migration state, content metadata, redirects, "
+"404 evidence, account/workspace bindings and background jobs stay local and "
+"are excluded from exports."
 msgstr ""
-"API 키, 출력 관리 권한, 마이그레이션 상태, 콘텐츠 메타데이터, 리디렉션, 404 근거, 계정 및 작업 공간 연결 정보, 백그라운드 "
-"작업은 로컬에 유지되고 내보내기에서 제외됩니다."
+"API 키, 출력 관리 권한, 마이그레이션 상태, 콘텐츠 메타데이터, 리디렉션, 404 근거, 계정 및 작업 공간 연결 정보, 백그라운드"
+" 작업은 로컬에 유지되고 내보내기에서 제외됩니다."
 
 #: src/Admin/AdminController.php:1107
 msgid "ATTENTION"
@@ -965,8 +973,8 @@ msgstr "첫 위치 추가"
 
 #: src/Visibility/ReadinessAudit.php:103
 msgid ""
-"Add independently maintained profile URLs for useful corroboration beyond the"
-" primary website."
+"Add independently maintained profile URLs for useful corroboration beyond "
+"the primary website."
 msgstr "기본 웹사이트 이외의 교차 확인에 도움이 되는 독립적으로 관리되는 프로필 URL을 추가하세요."
 
 #: src/SEO/Local/LocalSeoController.php:49
@@ -991,18 +999,18 @@ msgstr "Schema 및 GEO가 안정적인 소유자를 인식할 수 있도록 사�
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:483
 msgid ""
-"Add useful author description, role or external profile data when authorship "
-"matters."
+"Add useful author description, role or external profile data when authorship"
+" matters."
 msgstr "저자 정보가 중요한 경우 유용한 저자 소개, 역할 또는 외부 프로필 데이터를 추가하세요."
 
 #: src/Admin/AdminController.php:617
 msgid ""
-"Add your account-scoped User API key in SEO Settings to enable on-demand and "
-"bounded remote metadata generation. Local analysis remains available "
+"Add your account-scoped User API key in SEO Settings to enable on-demand and"
+" bounded remote metadata generation. Local analysis remains available "
 "independently."
 msgstr ""
-"요청 시 제한된 원격 메타데이터 생성을 사용하려면 SEO 설정에 계정 범위 사용자 API 키를 추가하세요. 로컬 분석은 이와 별개로 사용할"
-" 수 있습니다."
+"요청 시 제한된 원격 메타데이터 생성을 사용하려면 SEO 설정에 계정 범위 사용자 API 키를 추가하세요. 로컬 분석은 이와 별개로 "
+"사용할 수 있습니다."
 
 #: src/Discovery/DiscoveryAdminController.php:165
 msgid "Additional images"
@@ -1014,8 +1022,8 @@ msgstr "WordPress 내부 검색 결과 URL에 noindex와 robots.txt 힌트를 �
 
 #: src/Admin/SeoEditorController.php:651
 msgid ""
-"Adds path-level orientation such as /product/llms.txt, /services/llms.txt or "
-"/category/example/llms.txt where YSEO can resolve a real public scope."
+"Adds path-level orientation such as /product/llms.txt, /services/llms.txt or"
+" /category/example/llms.txt where YSEO can resolve a real public scope."
 msgstr ""
 "YSEO가 실제 공개 영역을 확인할 수 있을 때 /product/llms.txt, /services/llms.txt 또는 "
 "/category/example/llms.txt 같은 경로별 안내를 추가합니다."
@@ -1065,8 +1073,8 @@ msgid ""
 "After verified parity, deactivate Yoast manually in Plugins. YSEO activates "
 "public authority only after detecting that administrator action."
 msgstr ""
-"데이터 일치가 검증되면 플러그인 메뉴에서 Yoast를 수동으로 비활성화하세요. YSEO는 관리자가 이 작업을 했다는 사실을 감지한 후에만 "
-"공개 기능을 활성화합니다."
+"데이터 일치가 검증되면 플러그인 메뉴에서 Yoast를 수동으로 비활성화하세요. YSEO는 관리자가 이 작업을 했다는 사실을 감지한 후에만"
+" 공개 기능을 활성화합니다."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:524
 msgid "Agent interaction semantics"
@@ -1144,8 +1152,8 @@ msgstr "모든 콘텐츠 유형"
 
 #: src/Admin/SeoEditorController.php:467
 msgid ""
-"All controls are opt-in. Apply them to surfaces your site can safely retire; "
-"the WordPress REST API remains available."
+"All controls are opt-in. Apply them to surfaces your site can safely retire;"
+" the WordPress REST API remains available."
 msgstr ""
 "모든 제어 기능은 선택적으로 활성화합니다. 사이트에서 안전하게 중단할 수 있는 영역에만 적용하세요. WordPress REST API는 "
 "계속 사용할 수 있습니다."
@@ -1235,12 +1243,12 @@ msgstr "명시적인 메타 설명이 설정되었습니다."
 
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:155
 msgid ""
-"An orphan is a published, indexable resource with zero observed inbound links"
-" in saved post content. Menus, widgets and runtime-generated links remain "
-"outside this inference."
+"An orphan is a published, indexable resource with zero observed inbound "
+"links in saved post content. Menus, widgets and runtime-generated links "
+"remain outside this inference."
 msgstr ""
-"고립 콘텐츠는 저장된 게시물 콘텐츠에서 수신 링크가 관찰되지 않는 게시된 색인 가능 리소스입니다. 메뉴, 위젯 및 실행 중 생성되는 링크는"
-" 이 판단에 포함되지 않습니다."
+"고립 콘텐츠는 저장된 게시물 콘텐츠에서 수신 링크가 관찰되지 않는 게시된 색인 가능 리소스입니다. 메뉴, 위젯 및 실행 중 생성되는 "
+"링크는 이 판단에 포함되지 않습니다."
 
 #: src/Admin/SeoEditorController.php:576
 msgid "Analysis guidance profile"
@@ -1254,7 +1262,9 @@ msgstr "분석 정책"
 msgid ""
 "Analytics rows will appear here when data is available for this reporting "
 "window. Search Console evidence remains available independently."
-msgstr "이 보고 기간의 데이터를 사용할 수 있으면 분석 행이 여기에 표시됩니다. Search Console 근거는 별도로 계속 사용할 수 있습니다."
+msgstr ""
+"이 보고 기간의 데이터를 사용할 수 있으면 분석 행이 여기에 표시됩니다. Search Console 근거는 별도로 계속 사용할 수 "
+"있습니다."
 
 #: src/Admin/AdminController.php:1820
 msgid "Anchor:"
@@ -1347,8 +1357,8 @@ msgstr "첫 번째 전체 스냅샷이 게시된 후 표시됩니다."
 
 #: src/Admin/SeoEditorController.php:1164
 msgid ""
-"Apple AI answer opt-out emits an Applebot-specific nosnippet directive while "
-"preserving page indexability unless separate robots settings change it. "
+"Apple AI answer opt-out emits an Applebot-specific nosnippet directive while"
+" preserving page indexability unless separate robots settings change it. "
 "Redirect targets are restricted to the same site. Indexability changes also "
 "affect sitemap membership when Yablonsky SEO owns authority."
 msgstr ""
@@ -1372,18 +1382,19 @@ msgid ""
 "access-restricted resources with page-level structured data."
 msgstr ""
 "Apple 검색, AI 답변 문맥 및 기반 모델 학습은 별도 제어 항목입니다. 범위가 제한된 로컬 감사는 각 정책별로 최근 공개 리소스 "
-"최대 100개를 검사했으며, Apple AI 답변 문맥 제외 %1$d개와 페이지 수준 구조화 데이터를 가진 접근 제한 리소스 %2$d개를 "
-"발견했습니다."
+"최대 100개를 검사했으며, Apple AI 답변 문맥 제외 %1$d개와 페이지 수준 구조화 데이터를 가진 접근 제한 리소스 %2$d개를"
+" 발견했습니다."
 
 #: src/Admin/SeoEditorController.php:647
 msgid ""
 "Applebot follows the Search policy. Applebot-Extended follows the training "
-"policy and controls foundation-model data use while Apple Search eligibility "
-"remains unchanged. A page-level Apple AI answer-context opt-out is available "
-"in each content editor and emits an Applebot-specific nosnippet directive."
+"policy and controls foundation-model data use while Apple Search eligibility"
+" remains unchanged. A page-level Apple AI answer-context opt-out is "
+"available in each content editor and emits an Applebot-specific nosnippet "
+"directive."
 msgstr ""
-"Applebot은 검색 정책을 따릅니다. Applebot-Extended는 학습 정책을 따르며 Apple 검색 자격을 변경하지 않고 기반 "
-"모델 데이터 사용을 제어합니다. 각 콘텐츠 편집기에서 페이지별 Apple AI 답변 문맥 제외를 설정하면 Applebot 전용 "
+"Applebot은 검색 정책을 따릅니다. Applebot-Extended는 학습 정책을 따르며 Apple 검색 자격을 변경하지 않고 기반"
+" 모델 데이터 사용을 제어합니다. 각 콘텐츠 편집기에서 페이지별 Apple AI 답변 문맥 제외를 설정하면 Applebot 전용 "
 "nosnippet 지시문이 출력됩니다."
 
 #: src/Admin/SeoEditorController.php:1676
@@ -1456,8 +1467,8 @@ msgid ""
 "while the critical prerequisite below remains open; the cap acts as a gate "
 "while field point values remain separate."
 msgstr ""
-"평가 준비도는 %1$d/100입니다. 아래의 중요한 선행 조건이 해결되지 않은 동안 표시 점수는 %2$d/100으로 제한됩니다. 이 상한은"
-" 준비도 관문이며 필드별 점수는 별도로 유지됩니다."
+"평가 준비도는 %1$d/100입니다. 아래의 중요한 선행 조건이 해결되지 않은 동안 표시 점수는 %2$d/100으로 제한됩니다. 이 "
+"상한은 준비도 관문이며 필드별 점수는 별도로 유지됩니다."
 
 #: src/Analysis/ReadabilityAnalyzer.php:152
 msgid "At least about 80 words are needed before YSEO shows a reading-ease estimate."
@@ -1547,12 +1558,12 @@ msgstr "자동"
 #: src/SEO/Sitemap/SitemapsAdminController.php:129
 msgid ""
 "Auto follows the YSEO recommendation shown in the previous column. Always "
-"include / Always exclude are explicit overrides. A family can be effectively "
-"included but absent from the published list until it has at least one public "
-"URL."
+"include / Always exclude are explicit overrides. A family can be effectively"
+" included but absent from the published list until it has at least one "
+"public URL."
 msgstr ""
-"자동은 이전 열의 YSEO 권장 사항을 따릅니다. 항상 포함/항상 제외는 명시적인 재정의입니다. 실제로 포함되는 그룹이라도 공개 URL이 "
-"하나 이상 나오기 전까지 게시 목록에서 빠질 수 있습니다."
+"자동은 이전 열의 YSEO 권장 사항을 따릅니다. 항상 포함/항상 제외는 명시적인 재정의입니다. 실제로 포함되는 그룹이라도 공개 URL이"
+" 하나 이상 나오기 전까지 게시 목록에서 빠질 수 있습니다."
 
 #: src/Admin/SeoEditorController.php:712
 msgid ""
@@ -1589,7 +1600,9 @@ msgid "Automatic protection ON"
 msgstr "자동 보호 켬"
 
 #: src/Admin/SeoEditorController.php:708
-msgid "Availability depends on the selected text model. Auto lets the service choose."
+msgid ""
+"Availability depends on the selected text model. Auto lets the service "
+"choose."
 msgstr "사용 가능 여부는 선택한 텍스트 모델에 따라 다릅니다. 자동으로 설정하면 서비스가 선택합니다."
 
 #: src/Admin/AdminController.php:290 src/Admin/AdminController.php:958
@@ -1697,7 +1710,9 @@ msgid "Benelux marketplace; partner catalog/API rules apply."
 msgstr "베네룩스 마켓플레이스; 파트너 카탈로그/API 규칙이 적용됩니다."
 
 #: data/commerce-platforms.php:287
-msgid "Benelux technology price comparison; shop data integration uses its own rules."
+msgid ""
+"Benelux technology price comparison; shop data integration uses its own "
+"rules."
 msgstr "베네룩스 기술 제품 가격 비교 서비스; 매장 데이터 통합에 자체 규칙이 적용됩니다."
 
 #: src/Admin/SeoEditorController.php:373
@@ -1743,8 +1758,8 @@ msgid ""
 "Browse the local saved-content graph with bounded pagination. Inbound and "
 "outbound counts help identify isolated or over-linked resources."
 msgstr ""
-"페이지당 로딩을 제한하며 로컬 저장 콘텐츠 그래프를 탐색합니다. 수신 및 발신 링크 수를 통해 고립되었거나 과도하게 연결된 리소스를 파악할"
-" 수 있습니다."
+"페이지당 로딩을 제한하며 로컬 저장 콘텐츠 그래프를 탐색합니다. 수신 및 발신 링크 수를 통해 고립되었거나 과도하게 연결된 리소스를 "
+"파악할 수 있습니다."
 
 #: src/Admin/AdminController.php:337
 msgid "Building a bounded content plan…"
@@ -1814,8 +1829,8 @@ msgstr "패키지 포함 및 완료"
 
 #: src/Admin/SeoEditorController.php:787
 msgid ""
-"Bundled developer docs cover REST, PHP Surfaces, metadata projection, schema,"
-" social templates, language, analysis adapters and sitemap examples."
+"Bundled developer docs cover REST, PHP Surfaces, metadata projection, "
+"schema, social templates, language, analysis adapters and sitemap examples."
 msgstr "포함된 개발자 문서는 REST, PHP 영역, 메타데이터 구성, 스키마, 소셜 템플릿, 언어, 분석 어댑터 및 사이트맵 예제를 다룹니다."
 
 #: src/Admin/SeoEditorController.php:623
@@ -1824,8 +1839,8 @@ msgid ""
 "retrieval and model-training/data-use identities remain separate even when "
 "they belong to the same operator."
 msgstr ""
-"포함된 근거는 로컬에 저장되고 버전이 지정됩니다. 검색 색인, 사용자 지정 정보 검색 및 모델 학습/데이터 사용 식별 정보는 같은 운영자에"
-" 속하더라도 별개로 유지됩니다."
+"포함된 근거는 로컬에 저장되고 버전이 지정됩니다. 검색 색인, 사용자 지정 정보 검색 및 모델 학습/데이터 사용 식별 정보는 같은 "
+"운영자에 속하더라도 별개로 유지됩니다."
 
 #: src/SEO/Local/LocalSeoController.php:366
 msgid "Business / location name"
@@ -1900,8 +1915,8 @@ msgstr "정규 공개 페이지"
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:40
 msgid ""
-"Canonical runtime is yablonsky-seo; an old inactive folder is only a cleanup "
-"item."
+"Canonical runtime is yablonsky-seo; an old inactive folder is only a cleanup"
+" item."
 msgstr "기준 실행 폴더는 yablonsky-seo입니다. 사용하지 않는 이전 폴더는 정리 대상일 뿐입니다."
 
 #: src/Visibility/ReadinessAudit.php:169
@@ -1912,8 +1927,8 @@ msgstr "정규 사이트맵 URL은 실험적 사용자 정의 XML 네임스페�
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:512
 msgid ""
-"Canonical sitemap entries can advertise their Markdown alternate and covering"
-" llms.txt through the experimental namespaced agent extension."
+"Canonical sitemap entries can advertise their Markdown alternate and "
+"covering llms.txt through the experimental namespaced agent extension."
 msgstr ""
 "정규 사이트맵 항목은 실험적 네임스페이스 에이전트 확장을 통해 Markdown 대체 형식과 이를 포괄하는 llms.txt를 알릴 수 "
 "있습니다."
@@ -2036,17 +2051,6 @@ msgstr "SEO 검사기 닫기"
 msgid "Cloudflare crawler interoperability"
 msgstr "Cloudflare 크롤러 상호운용성"
 
-#: src/Admin/SeoEditorController.php:616
-msgid ""
-"Cloudflare edge evidence is visible on this admin request. When Search is "
-"allowed and Training is disallowed, use Cloudflare Disallow AI Training. On "
-"pages with ads, Training=Block or Block can also block mixed-use Googlebot, "
-"Bingbot and Applebot and affect ordinary search crawling."
-msgstr ""
-"이 관리자 요청에서 Cloudflare의 에지 설정 근거가 보입니다. 검색을 허용하고 학습을 거부하려면 Cloudflare의 "
-"'Disallow AI Training'을 사용하세요. 광고가 있는 페이지에서 Training=Block 또는 Block을 설정하면 "
-"Googlebot, Bingbot, Applebot 같은 다목적 크롤러도 차단해 일반 검색 크롤링에 영향을 줄 수 있습니다."
-
 #: src/Visibility/ReadinessAudit.php:215
 msgid ""
 "Cloudflare is visible on this request. YSEO can audit local intent, but "
@@ -2107,16 +2111,16 @@ msgstr "간결한 구조 지침"
 #: src/Integrations/SiteKit/SearchPerformanceController.php:737
 msgid ""
 "Compact visual ranking from the same bounded Search Console sample shown "
-"below. Bars are relative inside each card, and each card keeps its metric on "
-"a separate scale."
+"below. Bars are relative inside each card, and each card keeps its metric on"
+" a separate scale."
 msgstr ""
-"아래에 표시된 동일한 제한된 Search Console 표본에서 만든 간결한 시각적 순위입니다. 막대는 각 카드 내에서 상대값으로 표시되며"
-" 카드별 지표는 별도 척도를 사용합니다."
+"아래에 표시된 동일한 제한된 Search Console 표본에서 만든 간결한 시각적 순위입니다. 막대는 각 카드 내에서 상대값으로 "
+"표시되며 카드별 지표는 별도 척도를 사용합니다."
 
 #: data/commerce-platforms.php:224
 msgid ""
-"Comparison channel in the UK and Nordics; validate its current merchant feed "
-"contract."
+"Comparison channel in the UK and Nordics; validate its current merchant feed"
+" contract."
 msgstr "영국 및 북유럽 가격 비교 채널; 현재 판매자 피드 계약을 검증하세요."
 
 #: src/Admin/AdminController.php:787
@@ -2304,8 +2308,8 @@ msgstr "Connexity 판매자 Feed 2.0 문서에는 Google 제품 피드가 그대
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:221
 msgid ""
-"Consider using the focus keyphrase naturally in the meta description when it "
-"accurately reflects the page."
+"Consider using the focus keyphrase naturally in the meta description when it"
+" accurately reflects the page."
 msgstr "페이지 내용을 정확히 반영한다면 메타 설명에 핵심 키워드를 자연스럽게 사용해 보세요."
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:200
@@ -2380,14 +2384,14 @@ msgstr "게시물별 메타데이터와 별도로 WordPress의 저수준 SEO 기
 
 #: src/Admin/SeoEditorController.php:529
 msgid ""
-"Control the title, description and image used when the homepage is shared on "
-"Facebook, X and other Open Graph consumers."
+"Control the title, description and image used when the homepage is shared on"
+" Facebook, X and other Open Graph consumers."
 msgstr "Facebook, X 및 다른 Open Graph 서비스에서 홈페이지를 공유할 때 사용되는 제목, 설명, 이미지를 설정합니다."
 
 #: src/Admin/SeoEditorController.php:512
 msgid ""
-"Controls the human-visible title for WordPress post-format archives when the "
-"theme exposes them."
+"Controls the human-visible title for WordPress post-format archives when the"
+" theme exposes them."
 msgstr "테마가 표시할 때 WordPress 게시물 형식 보관함에 보이는 제목을 제어합니다."
 
 #: src/Discovery/DiscoveryAdminController.php:45
@@ -2458,8 +2462,8 @@ msgstr "핵심 대체 방식 · 분류 포함"
 
 #: src/Discovery/DiscoveryAdminController.php:163
 msgid ""
-"Core fields required by the canonical preset stay locked. Optional fields can"
-" be removed to keep the feed smaller."
+"Core fields required by the canonical preset stay locked. Optional fields "
+"can be removed to keep the feed smaller."
 msgstr "기본 프리셋에 필요한 핵심 필드는 잠긴 상태로 유지됩니다. 피드 크기를 줄이려면 선택 필드를 제거할 수 있습니다."
 
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:121
@@ -2504,8 +2508,8 @@ msgid ""
 "access and orientation. Search engines retain authority over sitemap "
 "namespace support, citations, rankings and model inclusion."
 msgstr ""
-"크롤러 제어, Markdown 대체 형식 및 사이트맵 검색은 기계 접근성과 안내를 개선합니다. 사이트맵 네임스페이스 지원, 인용, 순위 및"
-" 모델 포함 여부의 최종 결정은 검색 엔진에 있습니다."
+"크롤러 제어, Markdown 대체 형식 및 사이트맵 검색은 기계 접근성과 안내를 개선합니다. 사이트맵 네임스페이스 지원, 인용, 순위 "
+"및 모델 포함 여부의 최종 결정은 검색 엔진에 있습니다."
 
 #: src/Admin/SeoEditorController.php:606
 msgid "Crawler permissions & machine-readable web"
@@ -2521,12 +2525,12 @@ msgstr "검증된 복구 앵커를 만든 다음 Yoast가 활성인 상태에서
 
 #: src/Admin/AdminController.php:757
 msgid ""
-"Create plain or REGEX redirects, choose 301/302/307/410/451, import or export"
-" Yoast-compatible CSV, and keep automatically created move redirects in one "
-"indexed inventory."
+"Create plain or REGEX redirects, choose 301/302/307/410/451, import or "
+"export Yoast-compatible CSV, and keep automatically created move redirects "
+"in one indexed inventory."
 msgstr ""
-"일반 또는 정규식 리디렉션을 만들고 301/302/307/410/451 중에서 선택하세요. Yoast 호환 CSV를 가져오거나 내보낼 수 "
-"있으며 자동으로 만들어진 이동 리디렉션도 하나의 색인된 목록에서 관리합니다."
+"일반 또는 정규식 리디렉션을 만들고 301/302/307/410/451 중에서 선택하세요. Yoast 호환 CSV를 가져오거나 내보낼 수"
+" 있으며 자동으로 만들어진 이동 리디렉션도 하나의 색인된 목록에서 관리합니다."
 
 #: src/SEO/NotFound/NotFoundAdminController.php:217
 msgid "Create redirect"
@@ -2612,8 +2616,8 @@ msgstr "현재 단계: 섀도 저장소로 가져오기. 공개 SEO는 계속 Yo
 
 #: src/Admin/AdminController.php:1223
 msgid ""
-"Current step: review the result, then choose whether to take over public SEO "
-"authority."
+"Current step: review the result, then choose whether to take over public SEO"
+" authority."
 msgstr "현재 단계: 결과를 검토하고 공개 SEO 관리 권한을 인수할지 선택하세요."
 
 #: src/Admin/AdminController.php:314 src/Admin/AdminController.php:1174
@@ -2689,8 +2693,8 @@ msgstr "선언됨"
 
 #: src/Admin/AdminController.php:587
 msgid ""
-"Dedicated titles, descriptions and image URLs are available per resource with"
-" safe fallbacks."
+"Dedicated titles, descriptions and image URLs are available per resource "
+"with safe fallbacks."
 msgstr "리소스별 제목, 설명 및 이미지 URL을 안전한 대체값과 함께 사용할 수 있습니다."
 
 #: src/Admin/SeoEditorController.php:1097
@@ -2744,8 +2748,8 @@ msgid ""
 "as a human review queue; ranking outcomes and rewrites remain outside this "
 "signal."
 msgstr ""
-"표시된 Search Console 상위 검색어 표본에서 계산한 지표입니다. 충분한 노출수, 평균 순위 1–20, 사이트 전체 요약보다 낮은"
-" CTR을 기준으로 합니다. 사람의 검토 대기열로 사용하세요. 순위 결과와 검색 결과 재작성은 이 신호의 범위 밖입니다."
+"표시된 Search Console 상위 검색어 표본에서 계산한 지표입니다. 충분한 노출수, 평균 순위 1–20, 사이트 전체 요약보다 "
+"낮은 CTR을 기준으로 합니다. 사람의 검토 대기열로 사용하세요. 순위 결과와 검색 결과 재작성은 이 신호의 범위 밖입니다."
 
 #: src/Admin/SeoEditorController.php:455
 msgid "Detected"
@@ -2831,8 +2835,8 @@ msgstr "대기"
 
 #: src/Admin/SeoEditorController.php:609
 msgid ""
-"Starts inactive. Existing named robots.txt blocks retain priority; Yablonsky "
-"SEO preserves them and leaves external provider/CDN settings under their "
+"Starts inactive. Existing named robots.txt blocks retain priority; Yablonsky"
+" SEO preserves them and leaves external provider/CDN settings under their "
 "existing authority."
 msgstr ""
 "기본적으로 비활성화됩니다. 기존에 이름이 지정된 robots.txt 차단이 우선하며 Yablonsky SEO는 이를 유지하고 외부 "
@@ -2893,8 +2897,8 @@ msgstr "Yablonsky AI로 SEO 제목 초안 작성"
 
 #: src/Admin/SeoEditorController.php:351
 msgid ""
-"Draft identity fields that are ready for completion from saved site evidence."
-" Suggestions stay in this form until you review and save them."
+"Draft identity fields that are ready for completion from saved site "
+"evidence. Suggestions stay in this form until you review and save them."
 msgstr "저장된 사이트 근거를 통해 채울 준비가 된 식별 정보 필드의 초안을 작성합니다. 제안은 검토하고 저장하기 전까지 이 양식에만 유지됩니다."
 
 #: src/Admin/SeoEditorController.php:119
@@ -2915,8 +2919,8 @@ msgstr "Yablonsky AI로 메타 설명 초안 작성"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:158
 msgid ""
-"Draft metadata for fields ready for completion on the visible page in bounded"
-" batches of five. Saving remains editor-controlled."
+"Draft metadata for fields ready for completion on the visible page in "
+"bounded batches of five. Saving remains editor-controlled."
 msgstr "현재 표시된 페이지에서 채울 수 있는 메타데이터 필드를 한 번에 최대 다섯 개씩 초안 작성합니다. 저장 여부는 편집자가 결정합니다."
 
 #: src/Admin/SeoEditorController.php:1957
@@ -3065,8 +3069,8 @@ msgid ""
 "fallbacks when available. The previews are editorial simulations; social "
 "networks retain final presentation control."
 msgstr ""
-"소셜 필드는 가능한 경우 검색 제목/설명과 리소스 이미지를 대체값으로 사용합니다. 미리보기는 편집용 시뮬레이션이며 최종 표시 방식은 소셜 "
-"네트워크가 결정합니다."
+"소셜 필드는 가능한 경우 검색 제목/설명과 리소스 이미지를 대체값으로 사용합니다. 미리보기는 편집용 시뮬레이션이며 최종 표시 방식은 소셜"
+" 네트워크가 결정합니다."
 
 #: src/SEO/Redirects/RedirectAdminController.php:240
 msgid "Enable"
@@ -3127,8 +3131,8 @@ msgid ""
 "llms.txt orientation, clean Markdown alternates and sitemap discovery for "
 "agent retrieval."
 msgstr ""
-"에이전트 검색을 위한 엔터티, 근거, 스키마, 크롤러 정책, 선호 이미지, 루트/범위별 llms.txt 안내, 깔끔한 Markdown 대체"
-" 형식 및 사이트맵 검색 기능입니다."
+"에이전트 검색을 위한 엔터티, 근거, 스키마, 크롤러 정책, 선호 이미지, 루트/범위별 llms.txt 안내, 깔끔한 Markdown "
+"대체 형식 및 사이트맵 검색 기능입니다."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:481
 #: src/Visibility/ReadinessAudit.php:90
@@ -3204,12 +3208,12 @@ msgstr "근거 보기 · 리디렉션은 별도 관리"
 #: src/Analysis/ContentOptimizationAnalyzer.php:246
 #, python-format
 msgid ""
-"Exact keyphrase evidence: %1$d occurrence(s), about %2$s%% of content words. "
-"Treat this as a topical and repetition guardrail; ranking outcomes remain "
+"Exact keyphrase evidence: %1$d occurrence(s), about %2$s%% of content words."
+" Treat this as a topical and repetition guardrail; ranking outcomes remain "
 "external."
 msgstr ""
-"정확한 핵심 키워드 근거: %1$d회 출현, 콘텐츠 단어의 약 %2$s%%. 주제 일치와 반복을 점검하는 참고 기준으로 사용하세요. 순위 "
-"결과는 외부 시스템이 결정합니다."
+"정확한 핵심 키워드 근거: %1$d회 출현, 콘텐츠 단어의 약 %2$s%%. 주제 일치와 반복을 점검하는 참고 기준으로 사용하세요. 순위"
+" 결과는 외부 시스템이 결정합니다."
 
 #: src/Admin/AdminController.php:265
 msgid "Exact values copied"
@@ -3233,8 +3237,8 @@ msgstr "Google 뉴스 사이트맵에서 제외"
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:128
 msgid ""
-"Exclude low-value archives while robots indexability stays unchanged. System "
-"and service routes remain hard-excluded before this layer."
+"Exclude low-value archives while robots indexability stays unchanged. System"
+" and service routes remain hard-excluded before this layer."
 msgstr "robots 색인 설정은 바꾸지 않고 가치가 낮은 보관함을 제외합니다. 시스템 및 서비스 경로는 이 계층 이전에 필수 제외됩니다."
 
 #: src/Admin/SeoEditorController.php:1681
@@ -3392,8 +3396,8 @@ msgid ""
 "semantic accuracy; Google Search rich-result visibility is limited to "
 "eligible authoritative government and health sites."
 msgstr ""
-"FAQPage가 명시적으로 선택되었고 표시된 FAQ 콘텐츠와 일치합니다. 의미의 정확성을 위해 유지하세요. Google 검색의 리치 결과는"
-" 요건을 충족하는 권위 있는 정부 및 의료 사이트로 제한됩니다."
+"FAQPage가 명시적으로 선택되었고 표시된 FAQ 콘텐츠와 일치합니다. 의미의 정확성을 위해 유지하세요. Google 검색의 리치 "
+"결과는 요건을 충족하는 권위 있는 정부 및 의료 사이트로 제한됩니다."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:460
 msgid ""
@@ -3548,20 +3552,20 @@ msgstr "평균 순위는 숫자가 낮을수록 좋습니다. 개선 시 위쪽�
 
 #: src/Analysis/ReadabilityAnalyzer.php:143
 msgid ""
-"For longer content, consider headings and lists where they genuinely improve "
-"scanning. Keep them purposeful and reader-led."
+"For longer content, consider headings and lists where they genuinely improve"
+" scanning. Keep them purposeful and reader-led."
 msgstr "긴 콘텐츠에는 실제로 탐색을 돕는 제목과 목록을 고려하세요. 독자에게 유용한 목적이 있는 구성으로 유지하세요."
 
 #: src/SEO/Redirects/RedirectAdminController.php:184
 msgid ""
 "Format: Origin,Target,Type,Format,Language. Language is optional on import "
-"and defaults to any for backward compatibility. Compatible status codes: 301,"
-" 302, 307, 410, 451. Import is bounded to 1000 rows per operation; export "
-"includes the complete redirect inventory."
+"and defaults to any for backward compatibility. Compatible status codes: "
+"301, 302, 307, 410, 451. Import is bounded to 1000 rows per operation; "
+"export includes the complete redirect inventory."
 msgstr ""
-"형식: Origin,Target,Type,Format,Language. 가져오기에서 Language는 선택 사항이며 이전 버전과 호환되도록"
-" 기본값은 모든 언어입니다. 지원 상태 코드: 301, 302, 307, 410, 451. 가져오기는 한 번에 1,000행으로 제한되고 "
-"내보내기에는 전체 리디렉션 목록이 포함됩니다."
+"형식: Origin,Target,Type,Format,Language. 가져오기에서 Language는 선택 사항이며 이전 버전과 "
+"호환되도록 기본값은 모든 언어입니다. 지원 상태 코드: 301, 302, 307, 410, 451. 가져오기는 한 번에 1,000행으로 "
+"제한되고 내보내기에는 전체 리디렉션 목록이 포함됩니다."
 
 #: src/Admin/SeoEditorController.php:614
 msgid ""
@@ -3626,11 +3630,11 @@ msgstr "GEO"
 #: src/Admin/SeoEditorController.php:1085
 msgid ""
 "GEO checks identity, structured context, evidence paths, image semantics, "
-"machine-readable alternates and discoverability. Citation and indexing status"
-" remain external evidence."
+"machine-readable alternates and discoverability. Citation and indexing "
+"status remain external evidence."
 msgstr ""
-"GEO는 식별 정보, 구조화된 문맥, 근거 경로, 이미지 의미, 기계 판독용 대체 형식과 검색 가능성을 확인합니다. 인용 및 색인 상태는 "
-"외부 근거로 남습니다."
+"GEO는 식별 정보, 구조화된 문맥, 근거 경로, 이미지 의미, 기계 판독용 대체 형식과 검색 가능성을 확인합니다. 인용 및 색인 상태는"
+" 외부 근거로 남습니다."
 
 #: src/Discovery/DiscoveryAdminController.php:173
 msgid "GEO compatibility"
@@ -3647,11 +3651,11 @@ msgstr "생성"
 #: src/Admin/SeoEditorController.php:1074
 msgid ""
 "Generate a concise summary or practical optimization guidance in the proven "
-"resource language. Results remain review-only; WordPress content changes only"
-" after editor action."
+"resource language. Results remain review-only; WordPress content changes "
+"only after editor action."
 msgstr ""
-"확인된 리소스 언어로 간결한 요약 또는 실용적인 최적화 안내를 생성합니다. 결과는 검토 전용이며 WordPress 콘텐츠는 편집자의 작업 "
-"후에만 변경됩니다."
+"확인된 리소스 언어로 간결한 요약 또는 실용적인 최적화 안내를 생성합니다. 결과는 검토 전용이며 WordPress 콘텐츠는 편집자의 작업"
+" 후에만 변경됩니다."
 
 #: src/Admin/SeoEditorController.php:1094
 msgid "Generate a page image with Yablonsky AI"
@@ -3774,8 +3778,8 @@ msgstr "Google 선호 소스"
 
 #: src/Admin/SeoEditorController.php:1134
 msgid ""
-"Google Search rich results are limited to eligible well-known government and "
-"health sites."
+"Google Search rich results are limited to eligible well-known government and"
+" health sites."
 msgstr "Google 검색 리치 결과는 요건을 충족하는 유명한 정부 및 의료 사이트로 제한됩니다."
 
 #: src/Admin/SeoEditorController.php:1133
@@ -3796,8 +3800,8 @@ msgstr "헤더 재작성"
 
 #: src/Visibility/ReadinessAudit.php:165
 msgid ""
-"HTML remains the canonical machine-readable page. Enable Markdown alternates "
-"only if you want an additional agent-oriented representation."
+"HTML remains the canonical machine-readable page. Enable Markdown alternates"
+" only if you want an additional agent-oriented representation."
 msgstr "HTML은 계속 정규 기계 판독용 페이지입니다. 에이전트용 추가 표현이 필요할 때만 Markdown 대체 형식을 활성화하세요."
 
 #: src/Admin/AdminController.php:1091
@@ -3826,8 +3830,8 @@ msgstr "제목 구조"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:539
 msgid ""
-"Headings, short paragraphs, lists and tables can make visible content easier "
-"to parse without changing its meaning."
+"Headings, short paragraphs, lists and tables can make visible content easier"
+" to parse without changing its meaning."
 msgstr "제목, 짧은 문단, 목록 및 표를 사용하면 의미를 바꾸지 않고 표시 콘텐츠를 더 쉽게 분석할 수 있습니다."
 
 #: src/Admin/AdminController.php:689
@@ -3968,8 +3972,8 @@ msgstr "식별 정보"
 
 #: src/SEO/Local/LocalSeoController.php:96
 msgid ""
-"Customer-facing physical locations use this section. Other sites can leave it"
-" empty while ordinary site SEO remains complete."
+"Customer-facing physical locations use this section. Other sites can leave "
+"it empty while ordinary site SEO remains complete."
 msgstr ""
 "고객이 방문하는 실제 사업장 위치가 있는 경우 이 섹션을 사용하세요. 다른 사이트는 비워 두어도 일반 사이트 SEO가 완성된 상태로 "
 "유지됩니다."
@@ -3992,8 +3996,8 @@ msgstr "이미지 생성 요청서"
 
 #: src/Admin/SeoEditorController.php:1375
 msgid ""
-"Image generated and copied into the WordPress Media Library. Review it, then "
-"Update the post to save it as the preferred image."
+"Image generated and copied into the WordPress Media Library. Review it, then"
+" Update the post to save it as the preferred image."
 msgstr "이미지를 생성하여 WordPress 미디어 라이브러리에 복사했습니다. 검토한 다음 게시물을 업데이트해 선호 이미지로 저장하세요."
 
 #: src/Admin/SeoEditorController.php:147
@@ -4100,8 +4104,8 @@ msgstr "포함"
 
 #: src/Admin/SeoEditorController.php:580
 msgid ""
-"Include direct-question headings as an optional positive AEO signal when they"
-" fit the content naturally."
+"Include direct-question headings as an optional positive AEO signal when "
+"they fit the content naturally."
 msgstr "콘텐츠에 자연스럽게 맞는 경우 직접 질문 형태의 제목을 선택적인 긍정 AEO 신호로 포함하세요."
 
 #: src/Admin/SeoEditorController.php:1688
@@ -4283,12 +4287,13 @@ msgstr "모든 자동화된 사용을 하나의 스위치로 묶지 말고 검�
 #: src/Admin/AdminController.php:879
 msgid ""
 "Keep Yoast active through metadata mirror, dry-run, rollback backup and "
-"shadow import. After the safety gates pass, WordPress.org policy requires the"
-" administrator to deactivate Yoast manually in Plugins before YSEO can become"
-" public authority."
+"shadow import. After the safety gates pass, WordPress.org policy requires "
+"the administrator to deactivate Yoast manually in Plugins before YSEO can "
+"become public authority."
 msgstr ""
-"메타데이터 미러링, 모의 실행, 복구용 백업 및 섀도 가져오기 동안 Yoast를 활성 상태로 유지하세요. 안전 검증을 모두 통과한 후에도 "
-"WordPress.org 정책에 따라 관리자가 플러그인에서 Yoast를 수동 비활성화해야 YSEO가 공개 관리 권한을 가질 수 있습니다."
+"메타데이터 미러링, 모의 실행, 복구용 백업 및 섀도 가져오기 동안 Yoast를 활성 상태로 유지하세요. 안전 검증을 모두 통과한 후에도"
+" WordPress.org 정책에 따라 관리자가 플러그인에서 Yoast를 수동 비활성화해야 YSEO가 공개 관리 권한을 가질 수 "
+"있습니다."
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:147
 msgid "Keep crawler output lean"
@@ -4296,8 +4301,8 @@ msgstr "크롤러 출력 간결하게 유지"
 
 #: src/Admin/SeoEditorController.php:382
 msgid ""
-"Keep stable store-level policies attached to the Organization entity instead "
-"of repeating them across every product."
+"Keep stable store-level policies attached to the Organization entity instead"
+" of repeating them across every product."
 msgstr "안정적인 매장 수준 정책은 모든 제품에 반복하지 말고 Organization 엔터티에 연결해 유지하세요."
 
 #: src/Admin/AdminController.php:1187
@@ -4308,8 +4313,8 @@ msgstr "이 페이지를 열어 두세요. 작업은 서버의 작은 단계로 
 
 #: src/Admin/AdminController.php:1156
 msgid ""
-"Keep this page open. YSEO is exporting and independently verifying a private "
-"rollback anchor."
+"Keep this page open. YSEO is exporting and independently verifying a private"
+" rollback anchor."
 msgstr "이 페이지를 열어 두세요. YSEO가 비공개 복구용 백업을 내보내고 독립적으로 검증하고 있습니다."
 
 #: src/Admin/AdminController.php:725
@@ -4408,8 +4413,8 @@ msgstr "언어를 고려한 편집 검토"
 #: src/SEO/Redirects/RedirectAdminController.php:179
 msgid ""
 "Language-specific rules are used only when a multilingual request-language "
-"authority proves the current request language. Otherwise YSEO fails closed to"
-" Any language rules."
+"authority proves the current request language. Otherwise YSEO fails closed "
+"to Any language rules."
 msgstr ""
 "다국어 요청의 언어를 판별하는 신뢰 가능한 기준이 현재 요청 언어를 증명할 때만 언어별 규칙을 사용합니다. 그렇지 않으면 YSEO는 "
 "안전하게 모든 언어 규칙으로 대체합니다."
@@ -4420,14 +4425,14 @@ msgstr "언어"
 
 #: data/commerce-platforms.php:779
 msgid ""
-"Large marketplace with a separate listings/catalog integration contract; use "
-"its dedicated integration instead of this Google XML URL."
+"Large marketplace with a separate listings/catalog integration contract; use"
+" its dedicated integration instead of this Google XML URL."
 msgstr "상품 목록/카탈로그 통합 계약이 별도로 있는 대형 마켓플레이스입니다. 이 Google XML URL 대신 전용 통합을 사용하세요."
 
 #: data/commerce-platforms.php:328
 msgid ""
-"Large regional marketplace; listing/catalog APIs and integrators are separate"
-" from Google XML."
+"Large regional marketplace; listing/catalog APIs and integrators are "
+"separate from Google XML."
 msgstr "대형 지역 마켓플레이스; 상품 목록/카탈로그 API와 통합업체는 Google XML과 별개입니다."
 
 #: src/Admin/AdminController.php:862
@@ -4504,8 +4509,8 @@ msgid ""
 "preferred image is distinct from the organization logo and favicon; Social "
 "can override Open Graph and X images."
 msgstr ""
-"제목 또는 설명 필드가 비어 있으면 안전한 WordPress/사이트 대체값을 사용합니다. 선호 이미지는 조직 로고 및 파비콘과 다르며 소셜"
-" 설정에서 Open Graph 및 X 이미지를 재정의할 수 있습니다."
+"제목 또는 설명 필드가 비어 있으면 안전한 WordPress/사이트 대체값을 사용합니다. 선호 이미지는 조직 로고 및 파비콘과 다르며 "
+"소셜 설정에서 Open Graph 및 X 이미지를 재정의할 수 있습니다."
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:40
 msgid "Legacy plugin folder"
@@ -4611,8 +4616,8 @@ msgstr "로컬 답변 검사"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:152
 msgid ""
-"Local daily aggregates are retained for up to 180 days. Choose a preset or an"
-" exact date range above; raw visitor logs stay outside this storage model."
+"Local daily aggregates are retained for up to 180 days. Choose a preset or "
+"an exact date range above; raw visitor logs stay outside this storage model."
 msgstr ""
 "로컬 일별 집계는 최대 180일 동안 유지됩니다. 위에서 기본 기간 또는 정확한 날짜 범위를 선택하세요. 원본 방문자 로그는 이 저장 "
 "구조에 포함되지 않습니다."
@@ -4650,8 +4655,8 @@ msgstr "사이트 내부 분석을 활용한 로컬 링크 근거, 수신/발신
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:90
 msgid ""
-"Local organic trends first; external search-engine metrics when an authorized"
-" connector is available."
+"Local organic trends first; external search-engine metrics when an "
+"authorized connector is available."
 msgstr "로컬 자연 검색 추세를 우선하고, 승인된 커넥터가 있으면 외부 검색 엔진 지표를 추가합니다."
 
 #: src/Admin/AdminController.php:518
@@ -4680,8 +4685,8 @@ msgstr "LocalBusiness 계열 스키마가 YSEO 공유 Schema 그래프를 통해
 
 #: src/Admin/AdminController.php:864
 msgid ""
-"Locally sampled at most once every five minutes to avoid a database write on "
-"every crawler request."
+"Locally sampled at most once every five minutes to avoid a database write on"
+" every crawler request."
 msgstr "크롤러 요청마다 데이터베이스에 쓰지 않도록 로컬 표본은 최대 5분에 한 번 수집됩니다."
 
 #: src/SEO/Local/LocalSeoController.php:48
@@ -4734,10 +4739,10 @@ msgstr "가치 낮음"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:158
 msgid ""
-"Low-value scanner churn expires automatically. If non-SEO storage crosses the"
-" soft cap, YSEO trims old low-value rows. A separate hard ceiling runs during"
-" live scanner traffic even when WP-Cron is delayed. SEO candidates remain "
-"protected by both guards."
+"Low-value scanner churn expires automatically. If non-SEO storage crosses "
+"the soft cap, YSEO trims old low-value rows. A separate hard ceiling runs "
+"during live scanner traffic even when WP-Cron is delayed. SEO candidates "
+"remain protected by both guards."
 msgstr ""
 "가치가 낮은 스캐너 트래픽은 자동 만료됩니다. 비SEO 저장 공간이 권장 상한을 넘으면 YSEO가 오래된 저가치 행을 정리합니다. WP-"
 "Cron이 지연되어도 실제 스캐너 트래픽 중 별도의 최대 한도가 적용됩니다. 두 보호 장치 모두 SEO 후보를 보존합니다."
@@ -4821,8 +4826,8 @@ msgid ""
 "useful when a GTIN is unavailable or when a platform uses brand + MPN for "
 "product matching."
 msgstr ""
-"제조사 부품 번호(MPN): 제조사가 지정한 제품 식별자입니다. GTIN이 없거나 플랫폼에서 브랜드와 MPN을 조합해 제품을 일치시킬 때 "
-"유용합니다."
+"제조사 부품 번호(MPN): 제조사가 지정한 제품 식별자입니다. GTIN이 없거나 플랫폼에서 브랜드와 MPN을 조합해 제품을 일치시킬 때"
+" 유용합니다."
 
 #: src/Discovery/DiscoveryAdminController.php:176
 msgid "Map zoom"
@@ -4879,8 +4884,8 @@ msgid ""
 "Material changes queue locally first and are sent later in bounded batches. "
 "Sitemap lastmod remains the durable pull-based freshness authority."
 msgstr ""
-"중요한 변경은 먼저 로컬 대기열에 추가되고 이후 범위가 제한된 배치로 전송됩니다. 사이트맵의 lastmod는 가져오기 기반 최신성에 대한 "
-"지속적인 기준입니다."
+"중요한 변경은 먼저 로컬 대기열에 추가되고 이후 범위가 제한된 배치로 전송됩니다. 사이트맵의 lastmod는 가져오기 기반 최신성에 대한"
+" 지속적인 기준입니다."
 
 #: src/Admin/AdminController.php:788
 msgid "Materialized membership ledger"
@@ -4947,8 +4952,8 @@ msgstr "메타 설명 표시 적합도"
 #: src/Analysis/ContentOptimizationAnalyzer.php:204
 #, python-format
 msgid ""
-"Meta description is %d characters. Google adapts snippet length to the device"
-" and may truncate the displayed text."
+"Meta description is %d characters. Google adapts snippet length to the "
+"device and may truncate the displayed text."
 msgstr "메타 설명 길이는 %d자입니다. Google은 기기에 맞춰 검색 결과 요약 길이를 조정하며 표시된 텍스트를 자를 수 있습니다."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:200
@@ -5150,8 +5155,8 @@ msgstr "기본 자연 검색 랜딩 신호"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:137
 msgid ""
-"Native organic landing signals above continue to work independently of Google"
-" Site Kit. Connect an authorized provider to add search-engine-side "
+"Native organic landing signals above continue to work independently of "
+"Google Site Kit. Connect an authorized provider to add search-engine-side "
 "impressions, queries, CTR and average position. Site Kit is supported today "
 "as a convenience bridge; the Search Performance architecture is provider-"
 "independent."
@@ -5163,11 +5168,11 @@ msgstr ""
 #: src/Integrations/SiteKit/SearchPerformanceController.php:348
 msgid ""
 "Native search signals start accumulating after this release observes real "
-"organic landing entrances. Historical Search Console evidence remains in its "
-"existing source and the local counter starts from observed traffic."
+"organic landing entrances. Historical Search Console evidence remains in its"
+" existing source and the local counter starts from observed traffic."
 msgstr ""
-"이번 릴리스에서 실제 자연 검색 랜딩 유입을 관찰한 후 기본 검색 신호가 축적되기 시작합니다. 과거 Search Console 근거는 기존"
-" 소스에 유지되고 로컬 카운터는 관찰된 트래픽부터 시작합니다."
+"이번 릴리스에서 실제 자연 검색 랜딩 유입을 관찰한 후 기본 검색 신호가 축적되기 시작합니다. 과거 Search Console 근거는 "
+"기존 소스에 유지되고 로컬 카운터는 관찰된 트래픽부터 시작합니다."
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:143
 msgid "Native signals"
@@ -5246,8 +5251,8 @@ msgstr "제한된 백그라운드 재구성을 기다리는 동안 하위 사이
 
 #: src/Analysis/InclusiveLanguageAnalyzer.php:76
 msgid ""
-"Inclusive-language analysis supports the bundled resource-language lexicons. "
-"This resource language currently reports its unsupported state explicitly."
+"Inclusive-language analysis supports the bundled resource-language lexicons."
+" This resource language currently reports its unsupported state explicitly."
 msgstr "포용적 언어 분석은 포함된 리소스 언어별 어휘집을 지원합니다. 현재 리소스 언어에 대해서는 지원되지 않는 상태가 명시적으로 표시됩니다."
 
 #: src/Discovery/DiscoveryAdminController.php:176
@@ -5301,8 +5306,8 @@ msgstr "권위 있는 프로필을 사용할 수 있으면 소유자 또는 작�
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:435
 msgid ""
-"Native local search signals remain active independently. Connect an external "
-"search provider when additional search-engine evidence is useful."
+"Native local search signals remain active independently. Connect an external"
+" search provider when additional search-engine evidence is useful."
 msgstr "기본 로컬 검색 신호는 별도로 계속 활성화됩니다. 추가 검색 엔진 근거가 필요하면 외부 검색 공급자를 연결하세요."
 
 #: src/Discovery/DiscoveryAdminController.php:181
@@ -5311,8 +5316,8 @@ msgstr "최초 게시 이벤트 이후 피드 게시 이벤트가 여기에 표�
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:434
 msgid ""
-"A direct-question heading is optional. Use one for answer-oriented resources "
-"when it reads naturally."
+"A direct-question heading is optional. Use one for answer-oriented resources"
+" when it reads naturally."
 msgstr "직접 질문 형태의 제목은 선택 사항입니다. 자연스럽게 읽히는 답변 중심 리소스에 사용하세요."
 
 #: src/Admin/AdminController.php:653
@@ -5327,12 +5332,14 @@ msgstr "범위가 제한된 로컬 후보 목록에서 신뢰도 높은 미사�
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:502
 msgid ""
-"Inline content images are optional. Add them where they genuinely improve the"
-" page."
+"Inline content images are optional. Add them where they genuinely improve "
+"the page."
 msgstr "본문에 삽입하는 이미지는 선택 사항입니다. 페이지에 실제로 도움이 될 때 추가하세요."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:316
-msgid "Add internal links where they genuinely help readers navigate related content."
+msgid ""
+"Add internal links where they genuinely help readers navigate related "
+"content."
 msgstr "독자가 관련 콘텐츠를 탐색하는 데 실제로 도움이 되는 곳에 내부 링크를 추가하세요."
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:71
@@ -5452,8 +5459,8 @@ msgstr "현재 작업은 로컬에서만 진행됩니다."
 
 #: src/Admin/SeoEditorController.php:677
 msgid ""
-"Activation, dashboard load, frontend rendering, sitemap generation, migration"
-" mirror and local content analysis stay local."
+"Activation, dashboard load, frontend rendering, sitemap generation, "
+"migration mirror and local content analysis stay local."
 msgstr "활성화, 대시보드 로딩, 프런트엔드 렌더링, 사이트맵 생성, 마이그레이션 미러링 및 로컬 콘텐츠 분석은 로컬에서 실행됩니다."
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:768
@@ -5511,8 +5518,8 @@ msgid ""
 "The conservative local review lexicon found a clear result. Treat this as a "
 "bounded wording check; broader inclusive-language review remains human-led."
 msgstr ""
-"보수적인 로컬 검토 어휘집에서 명확한 결과를 찾았습니다. 범위가 제한된 문구 점검으로 취급하세요. 더 광범위한 포용적 언어 검토는 사람이 "
-"수행해야 합니다."
+"보수적인 로컬 검토 어휘집에서 명확한 결과를 찾았습니다. 범위가 제한된 문구 점검으로 취급하세요. 더 광범위한 포용적 언어 검토는 사람이"
+" 수행해야 합니다."
 
 #: src/SEO/NotFound/NotFoundAdminController.php:211
 msgid "Current filters are clear of unresolved 404 paths."
@@ -5649,7 +5656,8 @@ msgstr "현재 공급자 구성에서는 마이그레이션할 항목이 없습�
 msgid "Notify IndexNow when public resources materially change"
 msgstr "공개 리소스에 중요한 변경이 생기면 IndexNow에 알림"
 
-#: src/Admin/AdminController.php:718 src/Discovery/DiscoveryAdminController.php:145
+#: src/Admin/AdminController.php:718
+#: src/Discovery/DiscoveryAdminController.php:145
 msgid "OFF"
 msgstr "끔"
 
@@ -5716,12 +5724,12 @@ msgstr "공식 소스"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:181
 msgid ""
-"Older stored paths are being reclassified in bounded background batches. New "
-"requests already use the current policy. Continue normal operation while the "
-"background pass completes."
+"Older stored paths are being reclassified in bounded background batches. New"
+" requests already use the current policy. Continue normal operation while "
+"the background pass completes."
 msgstr ""
-"오래 저장된 경로는 범위가 제한된 백그라운드 배치에서 재분류 중입니다. 새 요청에는 이미 현재 정책이 적용됩니다. 백그라운드 처리가 끝날 "
-"때까지 평소대로 운영하세요."
+"오래 저장된 경로는 범위가 제한된 백그라운드 배치에서 재분류 중입니다. 새 요청에는 이미 현재 정책이 적용됩니다. 백그라운드 처리가 끝날"
+" 때까지 평소대로 운영하세요."
 
 #: src/SEO/NotFound/NotFoundAdminController.php:203
 msgid "Oldest"
@@ -5734,8 +5742,8 @@ msgstr "가장 오래전에 수정됨"
 #: src/Admin/AdminController.php:622
 msgid ""
 "On explicit request, YSEO sends a bounded sample of recent titles/excerpts "
-"plus site identity to Yablonsky AI. It returns up to eight ideas for review; "
-"draft creation and publishing remain editor-controlled."
+"plus site identity to Yablonsky AI. It returns up to eight ideas for review;"
+" draft creation and publishing remain editor-controlled."
 msgstr ""
 "명시적인 요청이 있을 때 YSEO는 최근 제목/발췌문의 제한된 표본과 사이트 식별 정보를 Yablonsky AI에 전송합니다. 검토할 "
 "아이디어를 최대 8개 반환하며 초안 작성과 게시 여부는 편집자가 결정합니다."
@@ -5758,8 +5766,8 @@ msgstr "하나의 의도 모델, 공급자별 어댑터"
 
 #: src/Migration/Diagnostics/MigrationConflictInspector.php:53
 msgid ""
-"One or more bounded migration conflicts have field-level evidence. Review the"
-" listed locators before retrying shadow import."
+"One or more bounded migration conflicts have field-level evidence. Review "
+"the listed locators before retrying shadow import."
 msgstr "범위가 제한된 하나 이상의 마이그레이션 충돌에 필드 수준의 근거가 있습니다. 섀도 가져오기를 다시 시도하기 전에 나열된 위치를 검토하세요."
 
 #: src/Admin/SeoEditorController.php:1956
@@ -5780,8 +5788,8 @@ msgstr "루트 llms.txt 안내 파일만 설정되어 있습니다."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:511
 msgid ""
-"Only the root llms.txt orientation is configured. Scoped indexes are optional"
-" for larger or strongly segmented sites."
+"Only the root llms.txt orientation is configured. Scoped indexes are "
+"optional for larger or strongly segmented sites."
 msgstr ""
 "루트 llms.txt 안내만 설정되어 있습니다. 규모가 크거나 영역이 명확히 구분된 사이트에서는 범위별 색인을 선택적으로 사용할 수 "
 "있습니다."
@@ -5905,8 +5913,8 @@ msgid ""
 "Open any family to review or override its Open Graph and X defaults. AI "
 "drafts remain unsaved until you review and save this Settings form."
 msgstr ""
-"각 그룹을 열어 Open Graph 및 X 기본값을 검토하거나 재정의할 수 있습니다. AI 초안은 이 설정 양식을 검토하고 저장하기 전까지"
-" 저장되지 않습니다."
+"각 그룹을 열어 Open Graph 및 X 기본값을 검토하거나 재정의할 수 있습니다. AI 초안은 이 설정 양식을 검토하고 저장하기 "
+"전까지 저장되지 않습니다."
 
 #: src/Admin/AdminController.php:743
 msgid ""
@@ -5965,8 +5973,9 @@ msgstr "답변 시작 영역"
 
 #: src/Admin/AdminController.php:503
 msgid ""
-"Opening clarity, answerable sections, question structure, concise paragraphs,"
-" lists and tables. AEO works primarily inside each piece of content."
+"Opening clarity, answerable sections, question structure, concise "
+"paragraphs, lists and tables. AEO works primarily inside each piece of "
+"content."
 msgstr "명확한 도입부, 답변 가능한 섹션, 질문 구조, 간결한 문단, 목록 및 표. AEO는 주로 개별 콘텐츠 내에서 작동합니다."
 
 #: src/SEO/Local/LocalSeoController.php:379
@@ -5999,16 +6008,16 @@ msgstr "선택 사항"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:510
 msgid ""
-"Optional Markdown alternates are inactive. HTML remains fully usable; enable "
-"them when you want a dedicated agent-readable representation."
+"Optional Markdown alternates are inactive. HTML remains fully usable; enable"
+" them when you want a dedicated agent-readable representation."
 msgstr ""
 "선택적인 Markdown 대체 형식은 비활성 상태입니다. HTML은 계속 완전히 사용할 수 있으며 전용 에이전트 판독용 표현이 필요하면 "
 "활성화하세요."
 
 #: src/Admin/SeoEditorController.php:524
 msgid ""
-"Optional attributes: label for custom link text and class for one additional "
-"CSS class. Selection is completed by the reader on Google; ranking, Top "
+"Optional attributes: label for custom link text and class for one additional"
+" CSS class. Selection is completed by the reader on Google; ranking, Top "
 "Stories inclusion and AI visibility remain under external platform control."
 msgstr ""
 "선택적 속성: 사용자 지정 링크 텍스트용 label과 추가 CSS 클래스 하나를 위한 class. 독자는 Google에서 직접 선택을 "
@@ -6017,8 +6026,8 @@ msgstr ""
 #: src/Admin/SeoEditorController.php:517
 #, python-format
 msgid ""
-"Optional attribution. Supported: %%POSTLINK%%, %%BLOGLINK%%, %%AUTHORLINK%%, "
-"%%BLOGDESCLINK%%."
+"Optional attribution. Supported: %%POSTLINK%%, %%BLOGLINK%%, %%AUTHORLINK%%,"
+" %%BLOGDESCLINK%%."
 msgstr "선택적 출처 표기. 지원: %%POSTLINK%%, %%BLOGLINK%%, %%AUTHORLINK%%, %%BLOGDESCLINK%%."
 
 #: src/Discovery/DiscoveryAdminController.php:162
@@ -6056,8 +6065,8 @@ msgstr "자연 검색 유입"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:102
 msgid ""
-"Organic entrances, search-engine mix and landing-page demand for the selected"
-" period."
+"Organic entrances, search-engine mix and landing-page demand for the "
+"selected period."
 msgstr "선택 기간의 자연 검색 유입, 검색 엔진별 구성 및 랜딩 페이지 수요입니다."
 
 #: src/Admin/SeoEditorController.php:357
@@ -6278,8 +6287,8 @@ msgstr "경로"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:511
 msgid ""
-"Path-level llms.txt indexes can guide agents into resolvable site sections in"
-" addition to the root orientation file."
+"Path-level llms.txt indexes can guide agents into resolvable site sections "
+"in addition to the root orientation file."
 msgstr "경로별 llms.txt 색인은 루트 안내 파일과 함께 에이전트가 실제로 접근할 수 있는 사이트 섹션을 찾도록 도울 수 있습니다."
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:111
@@ -6344,8 +6353,8 @@ msgstr "Person · Organization · Service · SoftwareApplication"
 msgid ""
 "Person, Service and SoftwareApplication primary entities are optional. Mark "
 "access restricted only when the whole page is genuinely behind a paywall, "
-"meter or subscription; YSEO then emits page-level isAccessibleForFree=false. "
-"Entity data should match visible page content."
+"meter or subscription; YSEO then emits page-level isAccessibleForFree=false."
+" Entity data should match visible page content."
 msgstr ""
 "Person, Service 및 SoftwareApplication 기본 엔터티는 선택 사항입니다. 전체 페이지가 실제로 유료 장벽, "
 "이용량 제한 또는 구독 뒤에 있는 경우에만 접근 제한으로 표시하세요. 그러면 YSEO가 페이지 수준의 "
@@ -6416,8 +6425,8 @@ msgid ""
 "side controls; YSEO keeps those provider controls authoritative alongside "
 "robots.txt."
 msgstr ""
-"AI 생성 검색 답변에 대한 정책 의도입니다. 일부 공급자는 자체 콘솔에서 제어하며 YSEO는 해당 공급자의 설정을 robots.txt와 "
-"함께 권위 있는 것으로 유지합니다."
+"AI 생성 검색 답변에 대한 정책 의도입니다. 일부 공급자는 자체 콘솔에서 제어하며 YSEO는 해당 공급자의 설정을 robots.txt와"
+" 함께 권위 있는 것으로 유지합니다."
 
 #: src/Admin/AdminController.php:1791
 msgid "Policy:"
@@ -6460,8 +6469,8 @@ msgstr "이식 가능한 설정을 가져왔습니다. 값 %d개가 변경되었
 
 #: data/commerce-platforms.php:444
 msgid ""
-"Portuguese comparison/marketplace channel; merchant integration uses its own "
-"contract."
+"Portuguese comparison/marketplace channel; merchant integration uses its own"
+" contract."
 msgstr "포르투갈 가격 비교/마켓플레이스 채널; 판매자 통합에 자체 계약이 적용됩니다."
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:769
@@ -6531,13 +6540,13 @@ msgstr "스캔한 게시물:"
 
 #: src/Admin/AdminController.php:597
 msgid ""
-"Posts, pages and products get a familiar Search Preview plus Search, Answer, "
-"AI, Social, Schema and Advanced workspaces. Search/AEO/GEO readiness uses "
+"Posts, pages and products get a familiar Search Preview plus Search, Answer,"
+" AI, Social, Schema and Advanced workspaces. Search/AEO/GEO readiness uses "
 "local red/amber/green checks with explicit reasons; taxonomies and author "
 "archives retain dedicated SEO controls."
 msgstr ""
-"게시물, 페이지 및 제품은 익숙한 검색 미리보기와 검색, 답변, AI, 소셜, 스키마, 고급 작업 공간을 제공합니다. 검색/AEO/GEO "
-"준비도는 이유가 명시된 로컬 빨강/노랑/초록 검사로 표시되며 분류와 작성자 보관함은 전용 SEO 제어를 유지합니다."
+"게시물, 페이지 및 제품은 익숙한 검색 미리보기와 검색, 답변, AI, 소셜, 스키마, 고급 작업 공간을 제공합니다. 검색/AEO/GEO"
+" 준비도는 이유가 명시된 로컬 빨강/노랑/초록 검사로 표시되며 분류와 작성자 보관함은 전용 SEO 제어를 유지합니다."
 
 #: src/Admin/AdminController.php:719
 msgid ""
@@ -6584,8 +6593,8 @@ msgid ""
 "the current domain while normal page views stay free of Google JavaScript."
 msgstr ""
 "Preferred Sources는 사용자가 직접 제어하는 Google 기능입니다. YSEO는 개인정보 수집이 적은 정적 링크 도우미를 "
-"제공하여 게시자가 독자에게 현재 도메인을 선택하도록 초대할 수 있습니다. 일반 페이지 조회에는 Google JavaScript가 필요하지 "
-"않습니다."
+"제공하여 게시자가 독자에게 현재 도메인을 선택하도록 초대할 수 있습니다. 일반 페이지 조회에는 Google JavaScript가 필요하지"
+" 않습니다."
 
 #: src/Admin/SeoEditorController.php:454
 msgid "Preferred homepage image"
@@ -6605,8 +6614,8 @@ msgstr "선호 검색 이미지"
 
 #: src/Admin/AdminController.php:259
 msgid ""
-"Prepare the verified handoff? WordPress.org requires you to deactivate Yoast "
-"SEO manually on the Plugins screen."
+"Prepare the verified handoff? WordPress.org requires you to deactivate Yoast"
+" SEO manually on the Plugins screen."
 msgstr "검증된 인계 준비를 진행할까요? WordPress.org 정책에 따라 플러그인 화면에서 Yoast SEO를 수동 비활성화해야 합니다."
 
 #: src/Admin/AdminController.php:941
@@ -6641,8 +6650,8 @@ msgstr "보기 좋은 고유주소"
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:35
 msgid ""
-"Pretty permalinks provide the expected canonical route surface for production"
-" SEO."
+"Pretty permalinks provide the expected canonical route surface for "
+"production SEO."
 msgstr "보기 좋은 고유주소는 운영 환경 SEO에 필요한 정규 경로 구조를 제공합니다."
 
 #: src/Admin/SeoEditorController.php:488
@@ -6679,11 +6688,11 @@ msgstr "WooCommerce에서 검색 및 스키마용 가격, 통화 및 재고 정�
 
 #: src/Discovery/DiscoveryAdminController.php:159
 msgid ""
-"Price, stock and product changes are queued automatically; this schedule only"
-" catches changes made by importers that bypass normal WooCommerce hooks."
+"Price, stock and product changes are queued automatically; this schedule "
+"only catches changes made by importers that bypass normal WooCommerce hooks."
 msgstr ""
-"가격, 재고 및 제품 변경은 자동으로 대기열에 추가됩니다. 이 일정은 일반적인 WooCommerce 훅을 우회하는 가져오기 도구의 변경만 "
-"보완합니다."
+"가격, 재고 및 제품 변경은 자동으로 대기열에 추가됩니다. 이 일정은 일반적인 WooCommerce 훅을 우회하는 가져오기 도구의 변경만"
+" 보완합니다."
 
 #: src/Admin/SeoEditorController.php:1667
 msgid "Primary entity"
@@ -6698,8 +6707,8 @@ msgstr "기본 엔터티만(권장)"
 #: src/Admin/SeoEditorController.php:1514
 #, python-format
 msgid ""
-"Primary provider billing was unavailable, so YSEO used the enabled alternate "
-"model %s for this draft."
+"Primary provider billing was unavailable, so YSEO used the enabled alternate"
+" model %s for this draft."
 msgstr "기본 공급자의 결제 기능을 사용할 수 없어 YSEO가 활성화된 대체 모델 %s를 이 초안에 사용했습니다."
 
 #: src/Admin/SeoEditorController.php:1682
@@ -6708,8 +6717,8 @@ msgstr "기본 동영상 URL"
 
 #: src/Admin/AdminController.php:524
 msgid ""
-"Prioritized from local YSEO evidence only. Remote ranking, Search Console and"
-" citation data stay outside this inference."
+"Prioritized from local YSEO evidence only. Remote ranking, Search Console "
+"and citation data stay outside this inference."
 msgstr "로컬 YSEO 근거만으로 우선순위를 정했습니다. 원격 순위, Search Console 및 인용 데이터는 이 추론에 포함되지 않습니다."
 
 #: src/Admin/AdminController.php:1809
@@ -6844,11 +6853,11 @@ msgstr "공급자가 관리함"
 #: src/SEO/NotFound/NotFoundAdminController.php:167
 #, python-format
 msgid ""
-"Provider: %s. Live observations and bounded history can be consumed while IP,"
-" user-agent, referrer and query-string data stay private."
+"Provider: %s. Live observations and bounded history can be consumed while "
+"IP, user-agent, referrer and query-string data stay private."
 msgstr ""
-"공급자: %s. IP, 사용자 에이전트, 참조 페이지 및 검색 문자열을 비공개로 유지하면서 실시간 관찰과 제한된 과거 데이터를 사용할 수 "
-"있습니다."
+"공급자: %s. IP, 사용자 에이전트, 참조 페이지 및 검색 문자열을 비공개로 유지하면서 실시간 관찰과 제한된 과거 데이터를 사용할 수"
+" 있습니다."
 
 #: src/Visibility/ReadinessAudit.php:24
 msgid "Public"
@@ -6908,8 +6917,8 @@ msgstr "공개 기능 인수 가능"
 
 #: src/Admin/AdminController.php:691
 msgid ""
-"Public, read-only SEO projection exposes canonical metadata and the same YSEO"
-" schema graph for decoupled WordPress frontends using direct internal "
+"Public, read-only SEO projection exposes canonical metadata and the same "
+"YSEO schema graph for decoupled WordPress frontends using direct internal "
 "projection instead of self-HTTP rendering."
 msgstr ""
 "공개 읽기 전용 SEO 구성은 정규 메타데이터와 동일한 YSEO 스키마 그래프를 제공합니다. 분리형 WordPress 프런트엔드는 자체 "
@@ -6933,8 +6942,8 @@ msgstr "가벼운 제품 피드 하나를 게시하고 가격과 재고를 백�
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:88
 msgid ""
-"Publish only intentional search inventory, keep XML lean, and copy or inspect"
-" every live sitemap from one workspace."
+"Publish only intentional search inventory, keep XML lean, and copy or "
+"inspect every live sitemap from one workspace."
 msgstr "의도한 검색 목록만 게시하고 XML을 간결하게 유지하며 하나의 작업 공간에서 모든 실제 사이트맵을 복사하거나 검사하세요."
 
 #: src/Admin/SeoEditorController.php:651
@@ -6947,8 +6956,8 @@ msgstr "게시된 URL"
 
 #: src/Discovery/DiscoveryAdminController.php:142
 msgid ""
-"Published commerce XML validation failed. Regenerate the feed and review the "
-"activity journal."
+"Published commerce XML validation failed. Regenerate the feed and review the"
+" activity journal."
 msgstr "게시된 커머스 XML 검증에 실패했습니다. 피드를 다시 생성하고 활동 기록을 검토하세요."
 
 #: src/Discovery/DiscoveryAdminController.php:142
@@ -6991,8 +7000,9 @@ msgstr "질문 중심 섹션"
 
 #: src/Admin/AdminController.php:644
 msgid ""
-"Question-oriented headings, useful sections and compact list/table structures"
-" make individual facts and procedures easier to retrieve as answers."
+"Question-oriented headings, useful sections and compact list/table "
+"structures make individual facts and procedures easier to retrieve as "
+"answers."
 msgstr "질문 중심 제목, 유용한 섹션 및 간결한 목록/표 구조는 개별 사실과 절차를 답변으로 더 쉽게 검색하도록 도와줍니다."
 
 #: src/Admin/AdminController.php:643
@@ -7048,15 +7058,15 @@ msgstr "실행 중"
 
 #: src/Admin/AdminController.php:899
 msgid ""
-"Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO and SureRank"
-" can expose a verified preserve-only portability surface. YSEO reads "
-"documented or runtime-verified storage, copies values into available YSEO "
+"Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO and "
+"SureRank can expose a verified preserve-only portability surface. YSEO reads"
+" documented or runtime-verified storage, copies values into available YSEO "
 "shadow fields, preserves the source provider and keeps public authority "
-"unchanged. Full automatic takeover activates only after a separate parity and"
-" rollback contract is verified."
+"unchanged. Full automatic takeover activates only after a separate parity "
+"and rollback contract is verified."
 msgstr ""
-"Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO 및 SureRank는 "
-"검증된 보존 전용 이식 영역을 제공할 수 있습니다. YSEO는 문서화되었거나 실행 중 검증된 저장소를 읽고 사용 가능한 YSEO 섀도 "
+"Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO 및 SureRank는"
+" 검증된 보존 전용 이식 영역을 제공할 수 있습니다. YSEO는 문서화되었거나 실행 중 검증된 저장소를 읽고 사용 가능한 YSEO 섀도 "
 "필드로 값을 복사하며 기존 공급자와 공개 관리 권한을 변경하지 않습니다. 별도 일치 및 복구 계약이 검증된 후에만 완전한 자동 인수가 "
 "활성화됩니다."
 
@@ -7066,8 +7076,9 @@ msgstr "Yoast SEO를 다시 활성화하고 Yablonsky SEO를 섀도 모드로 �
 
 #: src/Admin/SeoEditorController.php:775
 msgid ""
-"Read SEO metadata headlessly through public read-only REST, PHP Surfaces and "
-"versioned extension hooks. Public metadata reads use credential-free access."
+"Read SEO metadata headlessly through public read-only REST, PHP Surfaces and"
+" versioned extension hooks. Public metadata reads use credential-free "
+"access."
 msgstr ""
 "공개 읽기 전용 REST, PHP 영역 및 버전이 지정된 확장 훅으로 SEO 메타데이터를 헤드리스 방식으로 읽습니다. 공개 메타데이터 "
 "읽기에는 인증 정보가 필요하지 않습니다."
@@ -7289,8 +7300,8 @@ msgid ""
 "candidates remain preserved. Security evidence already exported or consumed "
 "by another plugin remains intact."
 msgstr ""
-"현재 접근 요청 유사, 기술적 요청 및 탐색 요청 유사 집계를 모두 제거할까요? SEO 후보는 보존됩니다. 이미 내보냈거나 다른 플러그인이"
-" 사용한 보안 근거는 그대로 유지됩니다."
+"현재 접근 요청 유사, 기술적 요청 및 탐색 요청 유사 집계를 모두 제거할까요? SEO 후보는 보존됩니다. 이미 내보냈거나 다른 "
+"플러그인이 사용한 보안 근거는 그대로 유지됩니다."
 
 #: src/Admin/SeoEditorController.php:497
 msgid "Remove common tracking parameters"
@@ -7350,17 +7361,17 @@ msgstr "사용하지 않는 작성자별 피드 엔드포인트를 제거합니�
 
 #: src/Admin/SeoEditorController.php:476
 msgid ""
-"Removes the PHP technology disclosure header when the server allows WordPress"
-" to remove it."
+"Removes the PHP technology disclosure header when the server allows "
+"WordPress to remove it."
 msgstr "서버가 WordPress의 제거를 허용하는 경우 PHP 기술 정보 노출 헤더를 제거합니다."
 
 #: src/Admin/AdminController.php:336
 msgid ""
-"Generate site-wide AI values for existing YSEO Search metadata? Yoast source "
-"data remains unchanged; active YSEO output may change."
+"Generate site-wide AI values for existing YSEO Search metadata? Yoast source"
+" data remains unchanged; active YSEO output may change."
 msgstr ""
-"기존 YSEO 검색 메타데이터에 사이트 전체 AI 값을 생성할까요? Yoast 원본 데이터는 변경되지 않지만 활성 YSEO 출력은 변경될 "
-"수 있습니다."
+"기존 YSEO 검색 메타데이터에 사이트 전체 AI 값을 생성할까요? Yoast 원본 데이터는 변경되지 않지만 활성 YSEO 출력은 변경될"
+" 수 있습니다."
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:222
 msgid "Reporting period"
@@ -7416,8 +7427,8 @@ msgstr "초기화: %s"
 
 #: src/Visibility/ReadinessAudit.php:168
 msgid ""
-"Resolvable sections can publish their own llms.txt orientation files, and the"
-" most specific scope can describe pages beneath it."
+"Resolvable sections can publish their own llms.txt orientation files, and "
+"the most specific scope can describe pages beneath it."
 msgstr "접근 가능한 섹션은 고유한 llms.txt 안내 파일을 게시할 수 있으며 가장 구체적인 범위에서 하위 페이지를 설명할 수 있습니다."
 
 #: src/Diagnostics/SeoTaskList.php:25
@@ -7477,8 +7488,8 @@ msgstr "이식 작업 재개"
 
 #: data/commerce-platforms.php:70
 msgid ""
-"Retail catalogs support XML RSS 2.0 / Atom data sources with Google-like core"
-" fields."
+"Retail catalogs support XML RSS 2.0 / Atom data sources with Google-like "
+"core fields."
 msgstr "소매 카탈로그는 Google과 유사한 핵심 필드가 있는 XML RSS 2.0/Atom 데이터 소스를 지원합니다."
 
 #: src/Admin/SeoEditorController.php:485
@@ -7669,8 +7680,8 @@ msgstr "작은 Writer 연산 시험 실행 중…"
 
 #: src/Admin/AdminController.php:942
 msgid ""
-"Runs fresh dry-run → verified rollback backup → shadow import. Yoast remains "
-"live. Public takeover requires explicit approval."
+"Runs fresh dry-run → verified rollback backup → shadow import. Yoast remains"
+" live. Public takeover requires explicit approval."
 msgstr ""
 "새 모의 실행 → 검증된 복구용 백업 → 섀도 가져오기를 실행합니다. Yoast는 계속 활성 상태입니다. 공개 기능 인수에는 명시적인 "
 "승인이 필요합니다."
@@ -7695,7 +7706,8 @@ msgstr "SEO"
 msgid "SEO AEO GEO visibility model"
 msgstr "SEO/AEO/GEO 노출 모델"
 
-#: src/Admin/AdminController.php:453 src/Admin/ContentListSignalsController.php:142
+#: src/Admin/AdminController.php:453
+#: src/Admin/ContentListSignalsController.php:142
 msgid "SEO Settings"
 msgstr "SEO 설정"
 
@@ -7725,12 +7737,12 @@ msgstr "SEO 후보"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:148
 msgid ""
-"SEO candidates are work for you. Scanner and infrastructure noise is work for"
-" YSEO and the security layer. Automatic protection stays active independently"
-" of this screen."
+"SEO candidates are work for you. Scanner and infrastructure noise is work "
+"for YSEO and the security layer. Automatic protection stays active "
+"independently of this screen."
 msgstr ""
-"SEO 후보는 사용자가 검토할 작업입니다. 스캐너와 인프라 잡음은 YSEO와 보안 계층이 처리합니다. 자동 보호는 이 화면과 무관하게 계속"
-" 활성화됩니다."
+"SEO 후보는 사용자가 검토할 작업입니다. 스캐너와 인프라 잡음은 YSEO와 보안 계층이 처리합니다. 자동 보호는 이 화면과 무관하게 "
+"계속 활성화됩니다."
 
 #: src/Admin/AdminController.php:599
 msgid "SEO editor active"
@@ -7786,8 +7798,8 @@ msgid ""
 "technical requests and probe-like noise while retaining privacy-light "
 "aggregate evidence only."
 msgstr ""
-"SEO 중심의 미해결 URL 분류입니다. YSEO는 콘텐츠 관련 가능성이 높은 404와 기술적 요청 및 탐색성 잡음을 구별하고 개인정보를 "
-"최소화한 집계 근거만 유지합니다."
+"SEO 중심의 미해결 URL 분류입니다. YSEO는 콘텐츠 관련 가능성이 높은 404와 기술적 요청 및 탐색성 잡음을 구별하고 개인정보를"
+" 최소화한 집계 근거만 유지합니다."
 
 #: src/Admin/AdminController.php:498 src/Admin/AdminController.php:800
 #: src/Admin/AdminController.php:975 src/Admin/AdminController.php:1078
@@ -7895,20 +7907,21 @@ msgstr "저장된 콘텐츠에 약 %1$d단어가 있습니다. 현재 AEO 지침
 
 #: src/Admin/SeoEditorController.php:463
 msgid ""
-"Saves only local canonical URLs to a deduplicated queue. A later WP-Cron job "
-"sends bounded URL-only batches to the official IndexNow endpoint; opening or "
-"saving Settings remains local."
+"Saves only local canonical URLs to a deduplicated queue. A later WP-Cron job"
+" sends bounded URL-only batches to the official IndexNow endpoint; opening "
+"or saving Settings remains local."
 msgstr ""
 "중복 제거된 대기열에는 로컬 정규 URL만 저장합니다. 이후 WP-Cron 작업이 공식 IndexNow 엔드포인트로 제한된 URL 전용 "
 "배치를 전송합니다. 설정을 열거나 저장하는 동안은 로컬에서만 처리됩니다."
 
 #: src/Admin/SeoEditorController.php:723
 msgid ""
-"Saving is local. IndexNow runs later only after content changes when enabled;"
-" remote AI requests still require an explicit test or generation action."
+"Saving is local. IndexNow runs later only after content changes when "
+"enabled; remote AI requests still require an explicit test or generation "
+"action."
 msgstr ""
-"저장은 로컬에서 처리합니다. IndexNow를 활성화해도 이후 콘텐츠 변경 시에만 실행됩니다. 원격 AI 요청에는 여전히 명시적인 테스트 "
-"또는 생성 작업이 필요합니다."
+"저장은 로컬에서 처리합니다. IndexNow를 활성화해도 이후 콘텐츠 변경 시에만 실행됩니다. 원격 AI 요청에는 여전히 명시적인 테스트"
+" 또는 생성 작업이 필요합니다."
 
 #: src/SEO/NotFound/NotFoundAdminController.php:159
 msgid "Scheduled"
@@ -7942,7 +7955,9 @@ msgstr "스키마 유효성과 검색 표시 방식은 별개입니다"
 msgid ""
 "Schema.org-valid semantics remain usable. Google Search presentation "
 "currently excludes How-to rich results."
-msgstr "Schema.org에서 유효한 의미 정보는 계속 사용할 수 있습니다. 현재 Google 검색 표시에서는 How-to 리치 결과가 제외됩니다."
+msgstr ""
+"Schema.org에서 유효한 의미 정보는 계속 사용할 수 있습니다. 현재 Google 검색 표시에서는 How-to 리치 결과가 "
+"제외됩니다."
 
 #: src/Admin/AdminController.php:320 src/Admin/AdminController.php:1275
 msgid "Scope"
@@ -8082,7 +8097,8 @@ msgid ""
 "participation can also require provider-side controls."
 msgstr ""
 "검색 노출, AI 답변, 사용자 지정 에이전트 및 모델 학습은 별도의 정책 의도입니다. 현재 포함된 레지스트리는 검색 식별 정보 "
-"%1$d개, 에이전트/검색 %2$d개, 학습/데이터 사용 %3$d개를 매핑합니다. AI 답변 참여에는 공급자별 제어도 필요할 수 있습니다."
+"%1$d개, 에이전트/검색 %2$d개, 학습/데이터 사용 %3$d개를 매핑합니다. AI 답변 참여에는 공급자별 제어도 필요할 수 "
+"있습니다."
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:358
 msgid "Search engine mix"
@@ -8176,9 +8192,11 @@ msgstr "검색, 보관함, 미디어 및 RSS 제어"
 
 #: src/Admin/AdminController.php:732
 msgid ""
-"Search, user-directed retrieval and training are purpose-separated. Existing "
-"named robots.txt rules take precedence over generated directives."
-msgstr "검색, 사용자 지정 정보 검색 및 학습은 목적별로 분리됩니다. 기존에 이름이 지정된 robots.txt 규칙이 생성된 지시문보다 우선합니다."
+"Search, user-directed retrieval and training are purpose-separated. Existing"
+" named robots.txt rules take precedence over generated directives."
+msgstr ""
+"검색, 사용자 지정 정보 검색 및 학습은 목적별로 분리됩니다. 기존에 이름이 지정된 robots.txt 규칙이 생성된 지시문보다 "
+"우선합니다."
 
 #: src/SEO/Breadcrumbs/BreadcrumbsController.php:92
 #, python-format
@@ -8238,9 +8256,9 @@ msgstr "이미지 선택"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:165
 msgid ""
-"Select one, several or all resource languages. YSEO inventories the scope in "
-"bounded batches, checkpoints every step and can resume after browser closure,"
-" PHP timeout or a transient provider error."
+"Select one, several or all resource languages. YSEO inventories the scope in"
+" bounded batches, checkpoints every step and can resume after browser "
+"closure, PHP timeout or a transient provider error."
 msgstr ""
 "리소스 언어를 하나, 여러 개 또는 모두 선택하세요. YSEO는 범위가 제한된 배치로 목록을 작성하고 각 단계를 체크포인트로 저장하므로 "
 "브라우저 종료, PHP 시간 초과 또는 일시적인 공급자 오류 후에도 재개할 수 있습니다."
@@ -8331,10 +8349,10 @@ msgstr "이곳에서는 사이트 전체 분석 기본값만 설정하세요. �
 #: src/Admin/SeoEditorController.php:564
 #, python-format
 msgid ""
-"Set reusable Open Graph and X defaults for public content types and archives."
-" Per-resource Social fields still win. Template variables such as %%title%%, "
-"%%sitename%% and taxonomy variables use the same local resolver as Search "
-"metadata."
+"Set reusable Open Graph and X defaults for public content types and "
+"archives. Per-resource Social fields still win. Template variables such as "
+"%%title%%, %%sitename%% and taxonomy variables use the same local resolver "
+"as Search metadata."
 msgstr ""
 "공개 콘텐츠 유형과 보관함에 재사용할 Open Graph 및 X 기본값을 지정합니다. 리소스별 소셜 필드가 여전히 우선합니다. "
 "%%title%%, %%sitename%% 및 분류 변수와 같은 템플릿 변수는 검색 메타데이터와 같은 로컬 변환기를 사용합니다."
@@ -8397,8 +8415,8 @@ msgstr "섀도 가져오기 차단 요인:"
 
 #: src/Admin/AdminController.php:1475
 msgid ""
-"Shadow import is locked until the provider adapter is verified, a successful "
-"lossless dry-run exists, and a durable backup/export anchor is ready."
+"Shadow import is locked until the provider adapter is verified, a successful"
+" lossless dry-run exists, and a durable backup/export anchor is ready."
 msgstr ""
 "공급자 어댑터가 검증되고, 성공적인 무손실 모의 실행이 있으며, 지속적인 백업/내보내기 앵커가 준비되기 전까지 섀도 가져오기는 잠겨 "
 "있습니다."
@@ -8449,8 +8467,8 @@ msgstr "개별 콘텐츠"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:461
 msgid ""
-"Site Kit Analytics: setup required. Search Console evidence remains available"
-" independently."
+"Site Kit Analytics: setup required. Search Console evidence remains "
+"available independently."
 msgstr "Site Kit Analytics: 설정이 필요합니다. Search Console 근거는 별도로 사용할 수 있습니다."
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:443
@@ -8569,7 +8587,8 @@ msgstr "사이트맵 생성"
 msgid "Sitemap settings saved. Membership rebuild is queued when required."
 msgstr "사이트맵 설정이 저장되었습니다. 필요하면 포함 관계 재구성이 대기열에 추가됩니다."
 
-#: src/Admin/AdminController.php:205 src/SEO/Sitemap/SitemapsAdminController.php:30
+#: src/Admin/AdminController.php:205
+#: src/SEO/Sitemap/SitemapsAdminController.php:30
 #: src/SEO/Sitemap/SitemapsAdminController.php:31
 #: src/SEO/Sitemap/SitemapsAdminController.php:88
 msgid "Sitemaps"
@@ -8648,8 +8667,8 @@ msgstr "남아프리카공화국 가격 비교 서비스; 판매자 피드 요�
 
 #: data/commerce-platforms.php:579
 msgid ""
-"Southeast Asian price-comparison network; merchant feed integration should be"
-" validated."
+"Southeast Asian price-comparison network; merchant feed integration should "
+"be validated."
 msgstr "동남아시아 가격 비교 네트워크; 판매자 피드 통합을 검증해야 합니다."
 
 #: src/Admin/SeoEditorController.php:2147
@@ -8702,7 +8721,8 @@ msgstr "사이트 전체 캠페인 시작"
 msgid "State"
 msgstr "상태"
 
-#: src/Admin/AdminController.php:235 src/Admin/Bulk/BulkSeoEditorController.php:147
+#: src/Admin/AdminController.php:235
+#: src/Admin/Bulk/BulkSeoEditorController.php:147
 #: src/SEO/Redirects/RedirectAdminController.php:178
 #: src/SEO/Redirects/RedirectAdminController.php:204
 msgid "Status"
@@ -8781,7 +8801,9 @@ msgid ""
 "Suggestions are local relevance hints based on shared taxonomy context and "
 "title terms. Review them editorially; link insertion remains editor-"
 "controlled."
-msgstr "제안은 공통 분류 문맥과 제목 용어를 기반으로 한 로컬 관련성 힌트입니다. 편집 관점에서 검토하세요. 링크 삽입 여부는 편집자가 결정합니다."
+msgstr ""
+"제안은 공통 분류 문맥과 제목 용어를 기반으로 한 로컬 관련성 힌트입니다. 편집 관점에서 검토하세요. 링크 삽입 여부는 편집자가 "
+"결정합니다."
 
 #: src/Admin/SeoEditorController.php:1074
 msgid "Summarize or optimize this saved content"
@@ -8798,7 +8820,9 @@ msgstr "지원: %%archive%%, %%sitename%%, %%sitedesc%%, %%sep%% 및 %%page%%."
 
 #: src/Admin/SeoEditorController.php:508
 #, python-format
-msgid "Supported: %%searchphrase%%, %%sitename%%, %%sitedesc%%, %%sep%% and %%page%%."
+msgid ""
+"Supported: %%searchphrase%%, %%sitename%%, %%sitedesc%%, %%sep%% and "
+"%%page%%."
 msgstr "지원: %%searchphrase%%, %%sitename%%, %%sitedesc%%, %%sep%% 및 %%page%%."
 
 #: data/commerce-platforms.php:58
@@ -8919,11 +8943,11 @@ msgstr "텍스트 모델"
 
 #: src/Admin/SeoEditorController.php:672
 msgid ""
-"The API key authenticates optional paid remote compute. Local SEO, AEO, GEO, "
-"schema and migration features remain available independently."
+"The API key authenticates optional paid remote compute. Local SEO, AEO, GEO,"
+" schema and migration features remain available independently."
 msgstr ""
-"API 키는 선택적인 유료 원격 연산을 인증합니다. 로컬 SEO, AEO, GEO, 스키마 및 마이그레이션 기능은 독립적으로 계속 사용할 "
-"수 있습니다."
+"API 키는 선택적인 유료 원격 연산을 인증합니다. 로컬 SEO, AEO, GEO, 스키마 및 마이그레이션 기능은 독립적으로 계속 사용할"
+" 수 있습니다."
 
 #: src/Admin/SeoEditorController.php:617
 msgid ""
@@ -8936,32 +8960,32 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:743
 msgid ""
-"The JSON contains global SEO, AEO, GEO and crawl settings, the native Search "
-"Performance signal toggle, and non-secret AI generation preferences."
+"The JSON contains global SEO, AEO, GEO and crawl settings, the native Search"
+" Performance signal toggle, and non-secret AI generation preferences."
 msgstr ""
-"JSON에는 전역 SEO, AEO, GEO 및 크롤링 설정, 기본 Search Performance 신호 토글 및 비밀 정보가 아닌 AI "
-"생성 설정이 포함됩니다."
+"JSON에는 전역 SEO, AEO, GEO 및 크롤링 설정, 기본 Search Performance 신호 토글 및 비밀 정보가 아닌 AI"
+" 생성 설정이 포함됩니다."
 
 #: src/Visibility/ReadinessAudit.php:121
 msgid ""
-"The Organization graph can reference the standard return-policy page through "
-"MerchantReturnPolicy. Product-specific exceptions and Merchant Center remain "
-"separate authorities."
+"The Organization graph can reference the standard return-policy page through"
+" MerchantReturnPolicy. Product-specific exceptions and Merchant Center "
+"remain separate authorities."
 msgstr ""
-"Organization 그래프는 MerchantReturnPolicy를 통해 표준 반품 정책 페이지를 참조할 수 있습니다. 제품별 예외 및"
-" Merchant Center는 별도 관리 대상입니다."
+"Organization 그래프는 MerchantReturnPolicy를 통해 표준 반품 정책 페이지를 참조할 수 있습니다. 제품별 예외 "
+"및 Merchant Center는 별도 관리 대상입니다."
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:148
 msgid ""
-"The URL is mandatory. Last-modified and image discovery are optional machine "
-"data. Output remains pure XML."
+"The URL is mandatory. Last-modified and image discovery are optional machine"
+" data. Output remains pure XML."
 msgstr "URL은 필수입니다. 최종 수정 날짜와 이미지 검색은 선택적 기계 데이터입니다. 출력은 순수 XML을 유지합니다."
 
 #: src/Admin/AdminController.php:721
 msgid ""
 "The XML sitemap keeps canonical HTML in <loc>. When enabled, a custom "
-"namespace advertises agent alternates; standard consumers keep normal sitemap"
-" semantics while compatible consumers can also read the extension."
+"namespace advertises agent alternates; standard consumers keep normal "
+"sitemap semantics while compatible consumers can also read the extension."
 msgstr ""
 "XML 사이트맵은 정규 HTML을 <loc>에 유지합니다. 활성화하면 사용자 정의 네임스페이스가 에이전트 대체 형식을 알립니다. 표준 "
 "소비자는 일반 사이트맵 의미를 유지하며 호환 소비자는 확장 정보도 읽을 수 있습니다."
@@ -8971,8 +8995,8 @@ msgid ""
 "The Yablonsky SEO editor is attached to every public post type except "
 "attachments. Taxonomies and author archives have their own SEO fields."
 msgstr ""
-"Yablonsky SEO 편집기는 첨부 파일을 제외한 모든 공개 게시물 유형에 연결됩니다. 분류와 작성자 보관함에는 별도의 SEO 필드가 "
-"있습니다."
+"Yablonsky SEO 편집기는 첨부 파일을 제외한 모든 공개 게시물 유형에 연결됩니다. 분류와 작성자 보관함에는 별도의 SEO 필드가"
+" 있습니다."
 
 #: src/Admin/AdminController.php:658
 msgid ""
@@ -8997,8 +9021,8 @@ msgid ""
 "alternate discoverable from the page, the applicable llms.txt scope and "
 "optionally the XML sitemap agent extension."
 msgstr ""
-"정규 HTML이 계속 기준 정보입니다. 에이전트 판독용 Markdown을 활성화하고 YSEO가 관리 권한을 가지면 이 리소스에는 페이지, "
-"해당 llms.txt 범위 및 선택적인 XML 사이트맵 에이전트 확장에서 찾을 수 있는 깨끗한 .md 대체 형식도 제공됩니다."
+"정규 HTML이 계속 기준 정보입니다. 에이전트 판독용 Markdown을 활성화하고 YSEO가 관리 권한을 가지면 이 리소스에는 페이지,"
+" 해당 llms.txt 범위 및 선택적인 XML 사이트맵 에이전트 확장에서 찾을 수 있는 깨끗한 .md 대체 형식도 제공됩니다."
 
 #: src/Admin/AdminController.php:1101
 msgid ""
@@ -9028,8 +9052,8 @@ msgstr "탐지된 공급자는 목록에 등록됩니다. 현재 저장소에 �
 
 #: src/Admin/AdminController.php:639
 msgid ""
-"The editor checks whether the saved opening gives enough context and whether "
-"a concise summary can be extracted directly from it."
+"The editor checks whether the saved opening gives enough context and whether"
+" a concise summary can be extracted directly from it."
 msgstr "편집기는 저장된 도입부에 충분한 문맥이 있는지, 그리고 그곳에서 간결한 요약을 직접 추출할 수 있는지 확인합니다."
 
 #: src/Admin/AdminController.php:605
@@ -9069,8 +9093,8 @@ msgstr "핵심 키워드가 표시된 SEO 제목 앞부분에 나타납니다."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:176
 msgid ""
-"The focus keyphrase appears in the SEO title, but moving it earlier may make "
-"the topic clearer to searchers."
+"The focus keyphrase appears in the SEO title, but moving it earlier may make"
+" the topic clearer to searchers."
 msgstr "핵심 키워드가 SEO 제목에 있지만 앞쪽으로 옮기면 검색 사용자에게 주제가 더 명확해질 수 있습니다."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:170
@@ -9081,8 +9105,8 @@ msgstr "표시된 SEO 제목에 핵심 키워드가 두 번 이상 나타납니�
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:218
 msgid ""
-"The focus keyphrase appears multiple times in the meta description. Keep the "
-"snippet natural and avoid repetition."
+"The focus keyphrase appears multiple times in the meta description. Keep the"
+" snippet natural and avoid repetition."
 msgstr "메타 설명에 핵심 키워드가 여러 번 나타납니다. 자연스러운 요약을 유지하고 반복을 피하세요."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:215
@@ -9109,8 +9133,8 @@ msgstr "첫 번째 주요 문단에서 핵심 주제가 명확하게 드러납�
 #: src/Admin/AdminController.php:617
 msgid ""
 "The key is stored. Verification is pending for account, workspace and model "
-"capabilities. Open SEO Settings and run Test / refresh connection before bulk"
-" generation."
+"capabilities. Open SEO Settings and run Test / refresh connection before "
+"bulk generation."
 msgstr ""
 "키가 저장되었습니다. 계정, 작업 공간 및 모델 기능의 검증을 기다리고 있습니다. 일괄 생성 전에 SEO 설정을 열고 연결 "
 "테스트/새로고침을 실행하세요."
@@ -9136,8 +9160,8 @@ msgstr "생성된 사이트맵 색인이 아직 작성 중입니다. 범위가 �
 
 #: src/Admin/AdminController.php:1309
 msgid ""
-"The migration workspace is collecting or validating the gates required before"
-" any shadow import."
+"The migration workspace is collecting or validating the gates required "
+"before any shadow import."
 msgstr "마이그레이션 작업 공간에서 섀도 가져오기 전에 필요한 검증 단계를 수집하거나 확인하고 있습니다."
 
 #: src/Visibility/ReadinessAudit.php:185
@@ -9164,27 +9188,30 @@ msgid "The operation stopped safely. Public SEO output remains unchanged."
 msgstr "작업이 안전하게 중지되었습니다. 공개 SEO 출력은 변경되지 않았습니다."
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:37
-msgid "The packaged SHA256 manifest should be present for support/release provenance."
+msgid ""
+"The packaged SHA256 manifest should be present for support/release "
+"provenance."
 msgstr "지원 및 릴리스 이력을 위해 패키지 SHA256 매니페스트가 포함되어야 합니다."
 
 #: src/Admin/SeoEditorController.php:1069
 msgid ""
 "The preview uses your explicit title/description when present and safe "
 "WordPress fallbacks otherwise. The focus keyphrase guides analysis while "
-"output follows current SEO metadata standards. Content-body checks follow the"
-" current editor draft and confirm again after Update."
+"output follows current SEO metadata standards. Content-body checks follow "
+"the current editor draft and confirm again after Update."
 msgstr ""
-"미리보기는 명시적인 제목/설명이 있으면 이를 사용하고, 그렇지 않으면 안전한 WordPress 대체값을 사용합니다. 핵심 키워드는 분석에 "
-"활용되며 출력은 현재 SEO 메타데이터 표준을 따릅니다. 본문 검사는 편집 중인 초안을 반영하고 업데이트 후 다시 확인합니다."
+"미리보기는 명시적인 제목/설명이 있으면 이를 사용하고, 그렇지 않으면 안전한 WordPress 대체값을 사용합니다. 핵심 키워드는 분석에"
+" 활용되며 출력은 현재 SEO 메타데이터 표준을 따릅니다. 본문 검사는 편집 중인 초안을 반영하고 업데이트 후 다시 확인합니다."
 
 #: src/Admin/AdminController.php:919
 msgid ""
 "The previous stopped run is preserved for diagnosis. Start the safe "
 "preparation again; YSEO will run a fresh dry-run, seal a fresh rollback "
-"backup and retry shadow import while preserving current public SEO authority."
+"backup and retry shadow import while preserving current public SEO "
+"authority."
 msgstr ""
-"이전 중지된 실행은 진단을 위해 보존되었습니다. 안전한 준비를 다시 시작하세요. YSEO가 새 모의 실행과 복구용 백업을 만들고 현재 공개"
-" SEO 관리 권한을 유지하면서 섀도 가져오기를 재시도합니다."
+"이전 중지된 실행은 진단을 위해 보존되었습니다. 안전한 준비를 다시 시작하세요. YSEO가 새 모의 실행과 복구용 백업을 만들고 현재 "
+"공개 SEO 관리 권한을 유지하면서 섀도 가져오기를 재시도합니다."
 
 #: src/Admin/SeoEditorController.php:1959
 msgid ""
@@ -9297,26 +9324,26 @@ msgstr "준비된 AI 초안을 양식에만 불러왔습니다. 검토한 후 �
 
 #: src/Visibility/ReadinessAudit.php:82
 msgid ""
-"The static front page includes the local YSEO Preferred Sources link helper. "
-"Selection remains a user decision in Google."
+"The static front page includes the local YSEO Preferred Sources link helper."
+" Selection remains a user decision in Google."
 msgstr ""
 "정적 홈페이지에 로컬 YSEO Preferred Sources 링크 도우미가 포함되어 있습니다. 선택 여부는 사용자가 Google에서 "
 "결정합니다."
 
 #: src/Migration/Diagnostics/MigrationConflictInspector.php:50
 msgid ""
-"The stopped 2.70.0 import matches the partial-global-shadow merge regression "
-"fixed in 2.70.1. Existing mirrored global keys match Yoast; only additional "
-"verified keys were missing."
+"The stopped 2.70.0 import matches the partial-global-shadow merge regression"
+" fixed in 2.70.1. Existing mirrored global keys match Yoast; only additional"
+" verified keys were missing."
 msgstr ""
-"중지된 2.70.0 가져오기는 2.70.1에서 수정된 일부 전역 섀도 병합 회귀 문제와 일치합니다. 기존 미러링된 전역 키는 Yoast와 "
-"일치하며 추가로 검증된 키만 누락되었습니다."
+"중지된 2.70.0 가져오기는 2.70.1에서 수정된 일부 전역 섀도 병합 회귀 문제와 일치합니다. 기존 미러링된 전역 키는 Yoast와"
+" 일치하며 추가로 검증된 키만 누락되었습니다."
 
 #: src/Admin/AdminController.php:854
 msgid ""
-"The test stores only bounded HTTP evidence: status, MIME type, YSEO transport"
-" marker, XML body shape and known cache headers. The sitemap body stays "
-"outside stored evidence."
+"The test stores only bounded HTTP evidence: status, MIME type, YSEO "
+"transport marker, XML body shape and known cache headers. The sitemap body "
+"stays outside stored evidence."
 msgstr ""
 "테스트는 HTTP 상태, MIME 유형, YSEO 전송 표식, XML 본문 구조 및 알려진 캐시 헤더에 대한 제한된 근거만 저장합니다. "
 "사이트맵 본문은 저장 근거에 포함하지 않습니다."
@@ -9358,8 +9385,8 @@ msgstr ""
 
 #: src/Admin/AdminController.php:710
 msgid ""
-"These checks report local configuration and Yablonsky SEO contract evidence. "
-"Rankings, citations, crawler visits and remote index coverage require "
+"These checks report local configuration and Yablonsky SEO contract evidence."
+" Rankings, citations, crawler visits and remote index coverage require "
 "external evidence."
 msgstr ""
 "이 검사는 로컬 설정과 Yablonsky SEO 계약 근거를 보고합니다. 순위, 인용, 크롤러 방문 및 원격 색인 적용 범위에는 외부 "
@@ -9369,11 +9396,11 @@ msgstr ""
 msgid ""
 "These controls reduce duplicate or unused WordPress surfaces. They start in "
 "Standby. Keep every feed, REST or discovery surface that real users or "
-"integrations depend on; ranking outcomes remain determined by external search"
-" systems."
+"integrations depend on; ranking outcomes remain determined by external "
+"search systems."
 msgstr ""
-"이 제어 항목은 중복되거나 사용하지 않는 WordPress 기능을 줄이며 기본적으로 대기 상태입니다. 실제 사용자나 통합에서 사용하는 모든"
-" 피드, REST 및 검색 기능은 유지하세요. 순위 결과는 외부 검색 시스템이 결정합니다."
+"이 제어 항목은 중복되거나 사용하지 않는 WordPress 기능을 줄이며 기본적으로 대기 상태입니다. 실제 사용자나 통합에서 사용하는 "
+"모든 피드, REST 및 검색 기능은 유지하세요. 순위 결과는 외부 검색 시스템이 결정합니다."
 
 #: src/Admin/SeoEditorController.php:683
 msgid ""
@@ -9416,38 +9443,38 @@ msgstr "이 피드는 의도적으로 비활성화되었습니다."
 #: src/SEO/NotFound/NotFoundAdminController.php:193
 msgid ""
 "This is YSEO’s local deterministic path triage policy for SEO, access-like, "
-"technical and probe-like 404s. The historical inventory is current and every "
-"new 404 is classified immediately when recorded. Security verdicts remain "
+"technical and probe-like 404s. The historical inventory is current and every"
+" new 404 is classified immediately when recorded. Security verdicts remain "
 "with the security layer."
 msgstr ""
-"SEO 관련, 접근 요청 유사, 기술적 요청 및 탐색 요청 유사 404를 분류하는 YSEO의 로컬 결정적 정책입니다. 과거 목록은 최신이며"
-" 모든 새 404는 기록 즉시 분류됩니다. 보안 판정은 보안 계층이 담당합니다."
+"SEO 관련, 접근 요청 유사, 기술적 요청 및 탐색 요청 유사 404를 분류하는 YSEO의 로컬 결정적 정책입니다. 과거 목록은 "
+"최신이며 모든 새 404는 기록 즉시 분류됩니다. 보안 판정은 보안 계층이 담당합니다."
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:368
 msgid ""
-"This is a coarse referrer-engine breakdown of local organic entrances. Query "
-"and user-profile analytics remain outside this local view."
+"This is a coarse referrer-engine breakdown of local organic entrances. Query"
+" and user-profile analytics remain outside this local view."
 msgstr "로컬 자연 검색 유입의 참조 검색 엔진별 대략적인 구성입니다. 검색어 및 사용자 프로필 분석은 이 로컬 보기의 범위 밖입니다."
 
 #: src/Admin/AdminController.php:1006
 msgid ""
 "This local operational audit reports local readiness evidence. The "
 "downloadable JSON contains bounded diagnostics while sensitive API keys, "
-"content bodies, email addresses, raw SEO values and database credentials stay"
-" out of the export."
+"content bodies, email addresses, raw SEO values and database credentials "
+"stay out of the export."
 msgstr ""
-"이 로컬 운영 감사는 로컬 준비도 근거를 보고합니다. 내려받는 JSON에는 범위가 제한된 진단만 포함되며 민감한 API 키, 콘텐츠 본문,"
-" 이메일 주소, 원본 SEO 값 및 데이터베이스 인증 정보는 내보내지 않습니다."
+"이 로컬 운영 감사는 로컬 준비도 근거를 보고합니다. 내려받는 JSON에는 범위가 제한된 진단만 포함되며 민감한 API 키, 콘텐츠 "
+"본문, 이메일 주소, 원본 SEO 값 및 데이터베이스 인증 정보는 내보내지 않습니다."
 
 #: src/Admin/AdminController.php:891
 msgid ""
-"This is intentionally separate from takeover evidence. It copies exact Yoast "
-"values only into empty YSEO shadow fields in bounded batches, preserves "
+"This is intentionally separate from takeover evidence. It copies exact Yoast"
+" values only into empty YSEO shadow fields in bounded batches, preserves "
 "existing YSEO edits and Yoast source data, and keeps public authority "
 "unchanged. Use it to compare both editors long before takeover."
 msgstr ""
-"이 작업은 인수 검증과 의도적으로 구분됩니다. 정확한 Yoast 값만 빈 YSEO 섀도 필드에 제한된 배치로 복사하고 기존 YSEO 수정 "
-"내용과 Yoast 원본을 보존하며 공개 관리 권한을 변경하지 않습니다. 인수 훨씬 전부터 두 편집기를 비교하는 데 사용하세요."
+"이 작업은 인수 검증과 의도적으로 구분됩니다. 정확한 Yoast 값만 빈 YSEO 섀도 필드에 제한된 배치로 복사하고 기존 YSEO 수정"
+" 내용과 Yoast 원본을 보존하며 공개 관리 권한을 변경하지 않습니다. 인수 훨씬 전부터 두 편집기를 비교하는 데 사용하세요."
 
 #: src/Analysis/ReadabilityAnalyzer.php:138
 msgid ""
@@ -9461,8 +9488,8 @@ msgid ""
 "consistent global keys individually. Use Prepare verified shadow import to "
 "rerun the safe proof chain."
 msgstr ""
-"이것은 2.70.0 전체 옵션 비교 버그입니다. 2.70.1에서는 원본과 일치하는 전역 키를 개별적으로 병합합니다. 검증된 섀도 가져오기 "
-"준비를 사용해 안전 검증 과정을 다시 실행하세요."
+"이것은 2.70.0 전체 옵션 비교 버그입니다. 2.70.1에서는 원본과 일치하는 전역 키를 개별적으로 병합합니다. 검증된 섀도 가져오기"
+" 준비를 사용해 안전 검증 과정을 다시 실행하세요."
 
 #: src/Admin/SeoEditorController.php:1090
 msgid ""
@@ -9481,22 +9508,22 @@ msgstr "이 페이지에는 기본 엔터티가 선언되어 있습니다."
 #: src/Admin/SeoEditorController.php:1025
 msgid ""
 "This proposal was staged while source authority was protected. Loading it "
-"changes only the open form; nothing is saved until you review and Update the "
-"post."
+"changes only the open form; nothing is saved until you review and Update the"
+" post."
 msgstr ""
 "소스 관리 권한을 보호하는 동안 이 제안이 준비되었습니다. 불러오면 열린 양식만 변경되며 검토하고 게시물을 업데이트하기 전까지 저장되지 "
 "않습니다."
 
 #: src/Visibility/ReadinessAudit.php:213
 msgid ""
-"This request shows Cloudflare edge evidence while local intent allows Search "
-"and disallows Training. Verify Cloudflare uses Disallow AI Training rather "
-"than Training=Block or Block on pages with ads, because those modes can also "
-"block mixed-use Googlebot, Bingbot and Applebot search crawling."
+"This request shows Cloudflare edge evidence while local intent allows Search"
+" and disallows Training. Verify Cloudflare uses Disallow AI Training rather "
+"than Training=Block or Block on pages with ads, because those modes can also"
+" block mixed-use Googlebot, Bingbot and Applebot search crawling."
 msgstr ""
 "이 요청은 로컬 정책이 검색을 허용하고 학습을 금지한 상태에서 Cloudflare 에지 근거를 보여 줍니다. 광고가 있는 페이지에서 "
-"Training=Block 또는 Block은 다목적 Googlebot, Bingbot 및 Applebot 검색 크롤링까지 막을 수 있으므로"
-" Cloudflare에서 Disallow AI Training을 사용했는지 확인하세요."
+"Training=Block 또는 Block은 다목적 Googlebot, Bingbot 및 Applebot 검색 크롤링까지 막을 수 "
+"있으므로 Cloudflare에서 Disallow AI Training을 사용했는지 확인하세요."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:480
 msgid "This resource is eligible for normal search and retrieval discovery."
@@ -9522,8 +9549,8 @@ msgstr "이 소셜 템플릿 그룹은 사용이 종료되었습니다."
 
 #: src/Admin/AdminController.php:901
 msgid ""
-"This surface activates only when a supported competing provider is detected. "
-"Only verified explicit source storage is eligible for preserve-only "
+"This surface activates only when a supported competing provider is detected."
+" Only verified explicit source storage is eligible for preserve-only "
 "portability."
 msgstr "지원되는 경쟁 공급자가 감지된 경우에만 이 기능이 활성화됩니다. 검증된 명시적 소스 저장소만 보존 전용 이식 대상으로 인정됩니다."
 
@@ -9538,17 +9565,17 @@ msgstr ""
 #: src/Admin/SeoEditorController.php:452
 msgid ""
 "Three separate sources serve different jobs: the preferred page image can "
-"influence search thumbnails, the Site Icon supplies favicon identity, and the"
-" Organization logo represents the publisher/entity."
+"influence search thumbnails, the Site Icon supplies favicon identity, and "
+"the Organization logo represents the publisher/entity."
 msgstr ""
 "세 가지 소스는 서로 다른 역할을 합니다. 선호 페이지 이미지는 검색 썸네일에 영향을 줄 수 있고, 사이트 아이콘은 파비콘 식별 정보를 "
 "제공하며, Organization 로고는 게시자/엔터티를 나타냅니다."
 
 #: src/Admin/SeoEditorController.php:996
 msgid ""
-"Three working layers in one familiar editor: SEO for search presentation, AEO"
-" for answer extraction, and GEO for AI understanding and retrieval. Scores "
-"are transparent local readiness heuristics."
+"Three working layers in one familiar editor: SEO for search presentation, "
+"AEO for answer extraction, and GEO for AI understanding and retrieval. "
+"Scores are transparent local readiness heuristics."
 msgstr ""
 "하나의 익숙한 편집기에 세 가지 작업 계층이 있습니다. 검색 표시를 위한 SEO, 답변 추출을 위한 AEO, AI 이해 및 검색을 위한 "
 "GEO입니다. 점수는 투명한 로컬 준비도 휴리스틱입니다."
@@ -9567,9 +9594,11 @@ msgstr "제목 및 설명"
 
 #: src/Admin/AdminController.php:497
 msgid ""
-"Titles, descriptions, canonical URLs, robots, social/search images, redirects"
-" and sitemaps. This is the classic search layer users already know."
-msgstr "제목, 설명, 정규 URL, robots, 소셜/검색 이미지, 리디렉션 및 사이트맵을 관리합니다. 사용자가 익숙한 전통적인 검색 계층입니다."
+"Titles, descriptions, canonical URLs, robots, social/search images, "
+"redirects and sitemaps. This is the classic search layer users already know."
+msgstr ""
+"제목, 설명, 정규 URL, robots, 소셜/검색 이미지, 리디렉션 및 사이트맵을 관리합니다. 사용자가 익숙한 전통적인 검색 "
+"계층입니다."
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:227
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:169
@@ -9626,8 +9655,8 @@ msgstr "전환 표현 근거"
 
 #: src/Admin/SeoEditorController.php:407
 msgid ""
-"Translation coverage is release evidence. Yablonsky Multilingual remains the "
-"language and URL authority for public content."
+"Translation coverage is release evidence. Yablonsky Multilingual remains the"
+" language and URL authority for public content."
 msgstr "번역 적용률은 릴리스 근거입니다. 공개 콘텐츠의 언어와 URL 관리 기준은 계속 Yablonsky Multilingual입니다."
 
 #: src/Admin/SeoEditorController.php:399
@@ -9767,14 +9796,14 @@ msgstr "편집기 또는 범위가 제한된 작업에서 AI를 사용하세요.
 
 #: src/Admin/AdminController.php:614
 msgid ""
-"Use Bulk SEO Editor for every site-wide AI metadata campaign. That workspace "
-"makes the resource-language scope explicit, supports one/several/all "
-"languages, shows durable progress with elapsed time and ETA, and can pause or"
-" resume after browser closure, PHP timeout or a transient provider error."
+"Use Bulk SEO Editor for every site-wide AI metadata campaign. That workspace"
+" makes the resource-language scope explicit, supports one/several/all "
+"languages, shows durable progress with elapsed time and ETA, and can pause "
+"or resume after browser closure, PHP timeout or a transient provider error."
 msgstr ""
-"사이트 전체 AI 메타데이터 캠페인에는 SEO 일괄 편집기를 사용하세요. 이 작업 공간에서 리소스 언어 범위를 명시하고 하나/여러 개/모든"
-" 언어를 지원하며 경과 시간과 예상 남은 시간을 포함한 지속형 진행 상황을 표시합니다. 브라우저 종료, PHP 시간 초과 또는 일시적인 "
-"공급자 오류 후에도 일시 중지하거나 재개할 수 있습니다."
+"사이트 전체 AI 메타데이터 캠페인에는 SEO 일괄 편집기를 사용하세요. 이 작업 공간에서 리소스 언어 범위를 명시하고 하나/여러 "
+"개/모든 언어를 지원하며 경과 시간과 예상 남은 시간을 포함한 지속형 진행 상황을 표시합니다. 브라우저 종료, PHP 시간 초과 또는 "
+"일시적인 공급자 오류 후에도 일시 중지하거나 재개할 수 있습니다."
 
 #: src/Admin/SeoEditorController.php:462
 msgid ""
@@ -9796,8 +9825,8 @@ msgid ""
 "news story. YSEO also performs bounded local video detection for supported "
 "embeds."
 msgstr ""
-"콘텐츠가 실제로 동영상이나 뉴스 기사에 해당하는 경우에만 명시적 제어를 사용하세요. YSEO는 지원되는 삽입 콘텐츠의 제한된 로컬 동영상 "
-"감지도 수행합니다."
+"콘텐츠가 실제로 동영상이나 뉴스 기사에 해당하는 경우에만 명시적 제어를 사용하세요. YSEO는 지원되는 삽입 콘텐츠의 제한된 로컬 동영상"
+" 감지도 수행합니다."
 
 #: src/Admin/SeoEditorController.php:97
 msgid "Use image"
@@ -9831,11 +9860,11 @@ msgstr "안내가 적절한 곳에 단축 코드를 사용하세요"
 
 #: src/Admin/SeoEditorController.php:780
 msgid ""
-"Use typed resources for homepage, posts page, posts/products, terms, authors "
-"and post-type archives with explicit resource identity."
+"Use typed resources for homepage, posts page, posts/products, terms, authors"
+" and post-type archives with explicit resource identity."
 msgstr ""
-"홈페이지, 게시물 목록, 게시물/제품, 분류 항목, 작성자 및 게시물 유형 보관함에 명시적인 리소스 식별 정보가 있는 형식 지정 리소스를 "
-"사용하세요."
+"홈페이지, 게시물 목록, 게시물/제품, 분류 항목, 작성자 및 게시물 유형 보관함에 명시적인 리소스 식별 정보가 있는 형식 지정 리소스를"
+" 사용하세요."
 
 #: src/Admin/SeoEditorController.php:475
 msgid "Use when XML-RPC pingbacks sit outside your publishing workflow."
@@ -9843,8 +9872,8 @@ msgstr "XML-RPC 핑백이 게시 작업 흐름 외부에 있을 때 사용하세
 
 #: src/Admin/SeoEditorController.php:709
 msgid ""
-"Used for content planning, summaries and optimization guidance. Auto uses the"
-" workspace Writer model."
+"Used for content planning, summaries and optimization guidance. Auto uses "
+"the workspace Writer model."
 msgstr "콘텐츠 계획, 요약 및 최적화 안내에 사용합니다. 자동은 작업 공간의 Writer 모델을 사용합니다."
 
 #: src/Admin/SeoEditorController.php:711
@@ -9860,8 +9889,8 @@ msgid ""
 "compute cost while keeping a stronger model for planning and long-form "
 "assistance."
 msgstr ""
-"핵심 키워드, SEO 제목, 메타 설명 및 사이트 설정 초안에만 사용됩니다. 여기에서는 일상적인 메타데이터 연산 비용을 줄일 수 있는 작은"
-" 모델을 선택하고 계획 및 긴 형식 지원에는 더 강력한 모델을 사용하세요."
+"핵심 키워드, SEO 제목, 메타 설명 및 사이트 설정 초안에만 사용됩니다. 여기에서는 일상적인 메타데이터 연산 비용을 줄일 수 있는 "
+"작은 모델을 선택하고 계획 및 긴 형식 지원에는 더 강력한 모델을 사용하세요."
 
 #: src/Admin/SeoEditorController.php:552
 msgid "Used when a public resource relies on the fallback social image."
@@ -9929,7 +9958,9 @@ msgid ""
 msgstr "변형 상품을 구분하는 속성으로 변형 상품 구조를 완성하세요."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:411
-msgid "Variation count and differentiating attributes are available from WooCommerce."
+msgid ""
+"Variation count and differentiating attributes are available from "
+"WooCommerce."
 msgstr "WooCommerce에서 변형 상품 수와 구분 속성을 확인할 수 있습니다."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:411
@@ -9962,11 +9993,11 @@ msgstr "검증된 전환 완료"
 #: src/Admin/AdminController.php:1296
 msgid ""
 "Verified explicit source fields can be mirrored preserve-only while the "
-"current provider remains public authority. Automatic takeover activates only "
-"after a full parity and rollback contract."
+"current provider remains public authority. Automatic takeover activates only"
+" after a full parity and rollback contract."
 msgstr ""
-"검증된 명시적 소스 필드는 현재 공급자가 공개 관리 권한을 유지하는 동안 보존 전용으로 미러링할 수 있습니다. 자동 인수는 완전한 일치 및"
-" 복구 계약 이후에만 활성화됩니다."
+"검증된 명시적 소스 필드는 현재 공급자가 공개 관리 권한을 유지하는 동안 보존 전용으로 미러링할 수 있습니다. 자동 인수는 완전한 일치 "
+"및 복구 계약 이후에만 활성화됩니다."
 
 #: src/Admin/AdminController.php:256
 msgid "Verified records"
@@ -10014,10 +10045,10 @@ msgstr "동영상 및 뉴스 SEO"
 
 #: src/Admin/SeoEditorController.php:1128
 msgid ""
-"Video SEO emits VideoObject and a dedicated video sitemap only when a usable "
-"video and thumbnail are available. News SEO includes only explicitly enabled,"
-" recent public posts with a proven resource language in the Google News "
-"sitemap."
+"Video SEO emits VideoObject and a dedicated video sitemap only when a usable"
+" video and thumbnail are available. News SEO includes only explicitly "
+"enabled, recent public posts with a proven resource language in the Google "
+"News sitemap."
 msgstr ""
 "동영상 SEO는 사용할 수 있는 동영상과 썸네일이 있을 때만 VideoObject 및 전용 동영상 사이트맵을 출력합니다. 뉴스 SEO는 "
 "언어가 검증된 최근 공개 게시물 중 명시적으로 활성화된 것만 Google 뉴스 사이트맵에 포함합니다."
@@ -10090,12 +10121,12 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:1745
 msgid ""
-"Weighted readiness is %1$d/100, but the displayed score is capped at %2$d/100"
-" until the critical prerequisite below is fixed. The cap represents a "
-"readiness gate across prerequisites."
+"Weighted readiness is %1$d/100, but the displayed score is capped at "
+"%2$d/100 until the critical prerequisite below is fixed. The cap represents "
+"a readiness gate across prerequisites."
 msgstr ""
-"가중 준비도는 %1$d/100이지만 아래의 중요한 선행 조건이 해결될 때까지 표시 점수는 %2$d/100으로 제한됩니다. 이 상한은 선행 "
-"조건 전반에 적용되는 준비도 관문입니다."
+"가중 준비도는 %1$d/100이지만 아래의 중요한 선행 조건이 해결될 때까지 표시 점수는 %2$d/100으로 제한됩니다. 이 상한은 선행"
+" 조건 전반에 적용되는 준비도 관문입니다."
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:127
 msgid "What belongs in the sitemap?"
@@ -10110,14 +10141,14 @@ msgid ""
 "When FAQPage is selected, flag obviously weak visible FAQ evidence. FAQPage "
 "selection remains editor-controlled and evidence-led."
 msgstr ""
-"FAQPage가 선택되면 표시된 FAQ 근거가 명백히 부족한 경우를 표시합니다. FAQPage 선택은 편집자의 관리 아래 근거를 기반으로 "
-"유지됩니다."
+"FAQPage가 선택되면 표시된 FAQ 근거가 명백히 부족한 경우를 표시합니다. FAQPage 선택은 편집자의 관리 아래 근거를 기반으로"
+" 유지됩니다."
 
 #: src/Admin/AdminController.php:808
 msgid ""
 "When Yablonsky SEO owns authority, membership is materialized locally and "
-"updated on content/meta events. In Shadow mode background sitemap indexing is"
-" paused. Old ready-state buckets stay cold; only affected buckets and the "
+"updated on content/meta events. In Shadow mode background sitemap indexing "
+"is paused. Old ready-state buckets stay cold; only affected buckets and the "
 "root manifest are invalidated."
 msgstr ""
 "Yablonsky SEO가 관리 권한을 가지면 포함 관계가 로컬에 생성되고 콘텐츠/메타 이벤트에 따라 갱신됩니다. 섀도 모드에서는 "
@@ -10157,11 +10188,11 @@ msgstr "검색 노출이 집중되는 곳"
 msgid ""
 "While Yoast remains public authority, bulk replacement stays locked. Fill-"
 "missing first preserves the existing indexed title or description by "
-"mirroring exact Yoast metadata. Replacement becomes available after verified "
-"takeover."
+"mirroring exact Yoast metadata. Replacement becomes available after verified"
+" takeover."
 msgstr ""
-"Yoast가 공개 관리 권한을 유지하는 동안 대량 교체는 잠겨 있습니다. 빈 필드부터 채우면 정확한 Yoast 메타데이터를 미러링하여 기존"
-" 색인 제목이나 설명을 보존합니다. 검증된 인수 후에 교체 기능을 사용할 수 있습니다."
+"Yoast가 공개 관리 권한을 유지하는 동안 대량 교체는 잠겨 있습니다. 빈 필드부터 채우면 정확한 Yoast 메타데이터를 미러링하여 "
+"기존 색인 제목이나 설명을 보존합니다. 검증된 인수 후에 교체 기능을 사용할 수 있습니다."
 
 #: src/Admin/SeoEditorController.php:349
 msgid "Who is this site?"
@@ -10176,7 +10207,9 @@ msgid "Within automatic operating range"
 msgstr "자동 운영 범위 안에 있음"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:390
-msgid "WooCommerce exposes at least one stable product identifier (SKU, GTIN or MPN)."
+msgid ""
+"WooCommerce exposes at least one stable product identifier (SKU, GTIN or "
+"MPN)."
 msgstr "WooCommerce가 하나 이상의 안정적인 제품 식별자(SKU, GTIN 또는 MPN)를 제공합니다."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:395
@@ -10187,12 +10220,12 @@ msgstr "완전한 WooCommerce 판매 정보에는 가격, 통화 및 재고 상�
 
 #: src/Visibility/ReadinessAudit.php:115
 msgid ""
-"WooCommerce is present. Reference a public standard store return-policy page "
-"from the Organization entity when that policy is managed on-site instead of "
-"through Merchant Center."
+"WooCommerce is present. Reference a public standard store return-policy page"
+" from the Organization entity when that policy is managed on-site instead of"
+" through Merchant Center."
 msgstr ""
-"WooCommerce가 설치되어 있습니다. 반품 정책을 Merchant Center가 아닌 사이트에서 관리하는 경우 Organization"
-" 엔터티에서 공개 표준 매장 반품 정책 페이지를 참조하세요."
+"WooCommerce가 설치되어 있습니다. 반품 정책을 Merchant Center가 아닌 사이트에서 관리하는 경우 "
+"Organization 엔터티에서 공개 표준 매장 반품 정책 페이지를 참조하세요."
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:19
 msgid "WordPress 6.8 or newer is required."
@@ -10224,8 +10257,8 @@ msgstr "WordPress 호환성"
 
 #: src/Visibility/ReadinessAudit.php:45
 msgid ""
-"WordPress core sitemap remains the safe fallback until the materialized index"
-" is complete."
+"WordPress core sitemap remains the safe fallback until the materialized "
+"index is complete."
 msgstr "생성된 색인이 완성되기 전까지 WordPress 기본 사이트맵을 안전한 대체 방식으로 사용합니다."
 
 #: src/Visibility/ReadinessAudit.php:26
@@ -10257,9 +10290,9 @@ msgstr "WordPress 가상"
 
 #: src/Admin/AdminController.php:117
 msgid ""
-"WordPress.org keeps plugin activation status and deletion under administrator"
-" control. Deactivate or delete the historical plugin manually from Plugins "
-"when you are ready; administrator action remains authoritative."
+"WordPress.org keeps plugin activation status and deletion under "
+"administrator control. Deactivate or delete the historical plugin manually "
+"from Plugins when you are ready; administrator action remains authoritative."
 msgstr ""
 "WordPress.org에서는 플러그인의 활성화 상태와 삭제를 관리자가 제어합니다. 준비되면 플러그인 메뉴에서 이전 플러그인을 직접 "
 "비활성화하거나 삭제하세요. 관리자 작업이 기준입니다."
@@ -10268,7 +10301,8 @@ msgstr ""
 msgid "Working…"
 msgstr "작업 중…"
 
-#: src/Admin/AdminController.php:367 src/Admin/Bulk/BulkSeoEditorController.php:136
+#: src/Admin/AdminController.php:367
+#: src/Admin/Bulk/BulkSeoEditorController.php:136
 #: src/Admin/SeoEditorController.php:686
 msgid "Workspace"
 msgstr "작업 공간"
@@ -10279,12 +10313,12 @@ msgstr "Writer 연산에서 예상하지 못한 시험 실행 데이터가 반�
 
 #: src/Admin/SeoEditorController.php:1246
 msgid ""
-"Writer compute verified through structured SSE recovery. The live stream did "
-"not expose the expected final document marker, but the complete JSON payload "
-"was recovered and validated without a second AI request."
+"Writer compute verified through structured SSE recovery. The live stream did"
+" not expose the expected final document marker, but the complete JSON "
+"payload was recovered and validated without a second AI request."
 msgstr ""
-"구조화된 SSE 복구를 통해 Writer 연산을 검증했습니다. 실시간 스트림에 예상한 최종 문서 표식은 없었지만 두 번째 AI 요청 없이 "
-"완전한 JSON 데이터를 복구하고 검증했습니다."
+"구조화된 SSE 복구를 통해 Writer 연산을 검증했습니다. 실시간 스트림에 예상한 최종 문서 표식은 없었지만 두 번째 AI 요청 없이"
+" 완전한 JSON 데이터를 복구하고 검증했습니다."
 
 #: src/Admin/SeoEditorController.php:110 src/Admin/SeoEditorController.php:1250
 msgid "Writer compute verified. Structured AI generation is ready."
@@ -10292,8 +10326,8 @@ msgstr "Writer 연산 검증됨. 구조화된 AI 생성 준비 완료."
 
 #: src/Admin/SeoEditorController.php:1248
 msgid ""
-"Writer compute verified. The final document resource and structured JSON path"
-" both passed."
+"Writer compute verified. The final document resource and structured JSON "
+"path both passed."
 msgstr "Writer 연산 검증됨. 최종 문서 리소스와 구조화된 JSON 경로가 모두 통과했습니다."
 
 #: src/Admin/SeoEditorController.php:776
@@ -10342,18 +10376,18 @@ msgstr ""
 
 #: src/Admin/AdminController.php:1002
 msgid ""
-"YPS remains only as a legacy compatibility prefix for existing options, meta,"
-" hooks and migration state."
+"YPS remains only as a legacy compatibility prefix for existing options, "
+"meta, hooks and migration state."
 msgstr "YPS는 기존 옵션, 메타, 훅 및 마이그레이션 상태와의 호환성을 위한 이전 접두사로만 남아 있습니다."
 
 #: src/Admin/AdminController.php:1271
 msgid ""
 "YSEO 2.70.0 compared the entire global shadow option after Stage 0 had "
-"intentionally mirrored only a subset. 2.70.1 merges verified missing keys per"
-" field and does not overwrite differing YSEO values."
+"intentionally mirrored only a subset. 2.70.1 merges verified missing keys "
+"per field and does not overwrite differing YSEO values."
 msgstr ""
-"YSEO 2.70.0은 0단계에서 일부만 의도적으로 미러링한 후 전체 전역 섀도 옵션을 비교했습니다. 2.70.1에서는 누락된 검증 키를 "
-"필드별로 병합하며 다른 YSEO 값을 덮어쓰지 않습니다."
+"YSEO 2.70.0은 0단계에서 일부만 의도적으로 미러링한 후 전체 전역 섀도 옵션을 비교했습니다. 2.70.1에서는 누락된 검증 키를"
+" 필드별로 병합하며 다른 YSEO 값을 덮어쓰지 않습니다."
 
 #: src/SEO/Inspector/FrontEndSeoInspector.php:33
 msgid "YSEO Inspector"
@@ -10367,10 +10401,10 @@ msgstr "YSEO는 저장된 표시 콘텐츠를 분석합니다. 답변 블록 게
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:149
 msgid ""
-"YSEO counts privacy-minimised organic landing entrances locally using cookie-"
-"free, IP-free local evidence. Search impressions, query text and average "
-"ranking position live on the search-engine side and therefore use an "
-"authorized connector such as Search Console or another future provider."
+"YSEO counts privacy-minimised organic landing entrances locally using "
+"cookie-free, IP-free local evidence. Search impressions, query text and "
+"average ranking position live on the search-engine side and therefore use an"
+" authorized connector such as Search Console or another future provider."
 msgstr ""
 "YSEO는 쿠키와 IP 없이 개인정보를 최소화한 로컬 근거로 자연 검색 랜딩 유입을 계산합니다. 검색 노출수, 검색어 텍스트 및 평균 "
 "순위는 검색 엔진 측에 있으므로 Search Console 또는 향후 공급자 같은 승인된 커넥터를 사용합니다."
@@ -10381,15 +10415,15 @@ msgid ""
 "files. Each eligible resource keeps its own clean .md alternate, while the "
 "normal HTML URL remains canonical."
 msgstr ""
-"YSEO는 루트 /llms.txt 및 선택적인 범위별 /section/llms.txt 파일을 게시할 수 있습니다. 대상 리소스마다 깨끗한 "
-".md 대체 형식이 제공되며 일반 HTML URL은 계속 정규 URL입니다."
+"YSEO는 루트 /llms.txt 및 선택적인 범위별 /section/llms.txt 파일을 게시할 수 있습니다. 대상 리소스마다 깨끗한"
+" .md 대체 형식이 제공되며 일반 HTML URL은 계속 정규 URL입니다."
 
 #: src/Admin/SeoEditorController.php:616
 msgid ""
 "External CDN/WAF policy remains an edge-layer source of truth. If this site "
-"uses Cloudflare and you want Search allowed while Training is refused, verify"
-" Cloudflare uses Disallow AI Training instead of Training=Block or Block on "
-"pages with ads."
+"uses Cloudflare and you want Search allowed while Training is refused, "
+"verify Cloudflare uses Disallow AI Training instead of Training=Block or "
+"Block on pages with ads."
 msgstr ""
 "외부 CDN/WAF 정책은 계속 에지 계층의 기준 정보입니다. 이 사이트에서 Cloudflare를 사용하며 검색은 허용하고 학습은 "
 "거부하려면 광고 페이지에서 Training=Block 또는 Block 대신 Disallow AI Training을 사용하는지 확인하세요."
@@ -10409,12 +10443,12 @@ msgstr "영구 삭제 의미를 명시적으로 유지합니다. 해당 의미�
 #: src/SEO/NotFound/NotFoundAdminController.php:164
 msgid ""
 "YSEO emits privacy-light non-SEO evidence for a security provider. A "
-"connected provider can consume new observations and historical batches, then "
-"assume evidence ownership locally. Blocking, CAPTCHA and rate limits remain "
-"security responsibilities."
+"connected provider can consume new observations and historical batches, then"
+" assume evidence ownership locally. Blocking, CAPTCHA and rate limits remain"
+" security responsibilities."
 msgstr ""
-"YSEO는 보안 공급자를 위해 개인정보 노출이 적은 비SEO 근거를 출력합니다. 연결된 공급자는 새 관찰과 제한된 과거 배치를 사용한 후 "
-"로컬에서 근거 관리 권한을 인수할 수 있습니다. 차단, CAPTCHA 및 요청 속도 제한은 보안 계층의 책임입니다."
+"YSEO는 보안 공급자를 위해 개인정보 노출이 적은 비SEO 근거를 출력합니다. 연결된 공급자는 새 관찰과 제한된 과거 배치를 사용한 후"
+" 로컬에서 근거 관리 권한을 인수할 수 있습니다. 차단, CAPTCHA 및 요청 속도 제한은 보안 계층의 책임입니다."
 
 #: src/Admin/SeoEditorController.php:378
 msgid ""
@@ -10434,8 +10468,8 @@ msgstr "YSEO 필드"
 
 #: src/Admin/SeoEditorController.php:396
 msgid ""
-"YSEO follows your WordPress user language. Language selection remains aligned"
-" with WordPress."
+"YSEO follows your WordPress user language. Language selection remains "
+"aligned with WordPress."
 msgstr "YSEO는 WordPress 사용자 언어를 따릅니다. 언어 선택은 WordPress와 일치합니다."
 
 #: src/Admin/AdminController.php:1104
@@ -10449,12 +10483,12 @@ msgstr ""
 #: src/Admin/AdminController.php:781
 msgid ""
 "YSEO indexes links found in saved public post/page/product content, counts "
-"inbound and outbound relationships, surfaces orphaned resources and suggests "
-"unused contextual targets from shared taxonomy and title evidence. Link "
+"inbound and outbound relationships, surfaces orphaned resources and suggests"
+" unused contextual targets from shared taxonomy and title evidence. Link "
 "insertion remains editor-controlled."
 msgstr ""
-"YSEO는 저장된 공개 게시물/페이지/제품 콘텐츠의 링크를 색인하고 수신/발신 관계를 계산하며 고립된 리소스와 공통 분류 및 제목 근거를 "
-"바탕으로 미사용 문맥 링크 대상을 제안합니다. 링크 삽입은 편집자가 결정합니다."
+"YSEO는 저장된 공개 게시물/페이지/제품 콘텐츠의 링크를 색인하고 수신/발신 관계를 계산하며 고립된 리소스와 공통 분류 및 제목 근거를"
+" 바탕으로 미사용 문맥 링크 대상을 제안합니다. 링크 삽입은 편집자가 결정합니다."
 
 #: src/Admin/AdminController.php:308
 msgid "YSEO is changing the public authority only after verified shadow parity."
@@ -10508,8 +10542,8 @@ msgstr "YSEO 섀도 데이터가 검증된 소스 근거와 일치합니다. 공
 #: src/Admin/SeoEditorController.php:608
 msgid ""
 "YSEO stores four separate policy intents. robots.txt tokens, provider "
-"consoles, meta/X-Robots controls, CDN/WAF policy and future standards can map"
-" onto those intents while the administrator-facing model remains stable."
+"consoles, meta/X-Robots controls, CDN/WAF policy and future standards can "
+"map onto those intents while the administrator-facing model remains stable."
 msgstr ""
 "YSEO는 네 가지 정책 의도를 별도로 저장합니다. robots.txt 토큰, 공급자 콘솔, 메타/X-Robots 제어, CDN/WAF "
 "정책 및 향후 표준을 이 의도에 매핑할 수 있으며 관리자용 모델은 안정적으로 유지됩니다."
@@ -10543,7 +10577,9 @@ msgid "Yablonsky AI connection steps"
 msgstr "Yablonsky AI 연결 단계"
 
 #: src/Admin/SeoEditorController.php:1276
-msgid "Yablonsky AI connection verified. Account capabilities were refreshed locally."
+msgid ""
+"Yablonsky AI connection verified. Account capabilities were refreshed "
+"locally."
 msgstr "Yablonsky AI 연결이 확인되었습니다. 계정 기능을 로컬에서 새로고쳤습니다."
 
 #: src/AI/Content/ContentAssistService.php:82
@@ -10592,8 +10628,8 @@ msgstr "Yablonsky AI가 유효한 SEO 메타데이터 필드를 반환하지 않
 
 #: src/AI/Settings/SiteSettingsSuggestionService.php:119
 msgid ""
-"Yablonsky AI returned site setup suggestions in a different language. Nothing"
-" was accepted."
+"Yablonsky AI returned site setup suggestions in a different language. "
+"Nothing was accepted."
 msgstr "Yablonsky AI가 다른 언어의 사이트 설정 제안을 반환했습니다. 아무것도 수락하지 않았습니다."
 
 #: src/AI/Settings/SocialTemplateSuggestionService.php:89
@@ -10628,11 +10664,11 @@ msgstr "Yablonsky SEO 설정"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:484
 msgid ""
-"Yablonsky SEO can emit a connected WebPage graph; explicit page/entity types "
-"add detail when appropriate."
+"Yablonsky SEO can emit a connected WebPage graph; explicit page/entity types"
+" add detail when appropriate."
 msgstr ""
-"Yablonsky SEO는 연결된 WebPage 그래프를 출력할 수 있으며 명시적인 페이지/엔터티 유형으로 필요한 세부 정보를 추가할 수 "
-"있습니다."
+"Yablonsky SEO는 연결된 WebPage 그래프를 출력할 수 있으며 명시적인 페이지/엔터티 유형으로 필요한 세부 정보를 추가할 수"
+" 있습니다."
 
 #: src/Visibility/ReadinessAudit.php:163
 msgid ""
@@ -10656,8 +10692,8 @@ msgstr "리소스 수준 색인은 계속 활성화됩니다."
 
 #: src/Visibility/ReadinessAudit.php:202
 msgid ""
-"Yablonsky SEO leaves existing crawler/content-use policy untouched until the "
-"administrator explicitly enables verified adapters."
+"Yablonsky SEO leaves existing crawler/content-use policy untouched until the"
+" administrator explicitly enables verified adapters."
 msgstr "관리자가 검증된 어댑터를 명시적으로 활성화하기 전까지 Yablonsky SEO는 기존 크롤러/콘텐츠 사용 정책을 변경하지 않습니다."
 
 #: src/Admin/AdminController.php:310
@@ -10675,8 +10711,8 @@ msgstr "Yablonsky SEO 설정 섹션"
 
 #: yablonsky-seo.php:89
 msgid ""
-"Yablonsky SEO trapped a boot-time error and paused part of its startup so the"
-" site stays reachable."
+"Yablonsky SEO trapped a boot-time error and paused part of its startup so "
+"the site stays reachable."
 msgstr "Yablonsky SEO가 시작 시 오류를 포착하고 일부 초기화 작업을 일시 중지하여 사이트에 계속 접근할 수 있도록 했습니다."
 
 #: src/SEO/NotFound/NotFoundAdminController.php:170
@@ -10691,8 +10727,8 @@ msgstr ""
 
 #: src/SEO/NotFound/NotFoundAdminController.php:172
 msgid ""
-"Yablonsky Security: activation required. YSEO continues bounded local cleanup"
-" until security enforcement is delegated."
+"Yablonsky Security: activation required. YSEO continues bounded local "
+"cleanup until security enforcement is delegated."
 msgstr "Yablonsky Security: 활성화가 필요합니다. 보안 정책 적용이 위임될 때까지 YSEO가 범위 제한 로컬 정리를 계속합니다."
 
 #: src/Admin/SeoEditorController.php:375
@@ -10712,8 +10748,8 @@ msgstr "Yoast SEO: 실제 소스 마이그레이션을 위해 활성화가 필�
 
 #: src/Admin/AdminController.php:1301
 msgid ""
-"Yoast is detected. Start with a bounded lossless dry-run; source data remains"
-" unchanged."
+"Yoast is detected. Start with a bounded lossless dry-run; source data "
+"remains unchanged."
 msgstr "Yoast가 감지되었습니다. 범위가 제한된 무손실 모의 실행부터 시작하세요. 원본 데이터는 변경되지 않습니다."
 
 #: src/Admin/AdminController.php:894
@@ -11070,8 +11106,8 @@ msgstr "인수하기 전에 마이그레이션 상태 정보가 사라졌습니�
 
 #: runtime-hardcode-audit
 msgid ""
-"Verified migration is ready. WordPress.org policy requires the administrator "
-"to deactivate Yoast SEO manually."
+"Verified migration is ready. WordPress.org policy requires the administrator"
+" to deactivate Yoast SEO manually."
 msgstr "검증된 마이그레이션 준비 완료. WordPress.org 정책에 따라 관리자가 Yoast SEO를 수동 비활성화해야 합니다."
 
 #: runtime-hardcode-audit
@@ -11123,8 +11159,8 @@ msgstr "이 공급자에 검증된 계약이 있으면 보존 전용 메타데�
 
 #: runtime-hardcode-audit
 msgid ""
-"Copying only verified explicit source metadata into empty YSEO shadow fields."
-" Source data and public authority remain unchanged."
+"Copying only verified explicit source metadata into empty YSEO shadow "
+"fields. Source data and public authority remain unchanged."
 msgstr "검증된 명시적 소스 메타데이터만 빈 YSEO 섀도 필드로 복사합니다. 원본 데이터와 공개 관리 권한은 변경되지 않습니다."
 
 #: runtime-hardcode-audit
@@ -11137,8 +11173,8 @@ msgstr "저장된 공급자 이식 계약을 더 이상 사용할 수 없습니�
 
 #: runtime-hardcode-audit
 msgid ""
-"Preserve-only metadata portability completed while preserving source provider"
-" authority and source storage."
+"Preserve-only metadata portability completed while preserving source "
+"provider authority and source storage."
 msgstr "소스 공급자의 관리 권한과 원본 저장소를 유지하면서 보존 전용 메타데이터 이식을 완료했습니다."
 
 #: runtime-hardcode-audit
@@ -11147,14 +11183,14 @@ msgstr "Yablonsky AI API 키 암호화에 실패했습니다."
 
 #: runtime-hardcode-audit
 msgid ""
-"This server does not provide a supported encryption primitive for storing the"
-" Yablonsky AI API key."
+"This server does not provide a supported encryption primitive for storing "
+"the Yablonsky AI API key."
 msgstr "이 서버에는 Yablonsky AI API 키를 저장할 수 있는 지원 암호화 기능이 없습니다."
 
 #: runtime-hardcode-audit
 msgid ""
-"WordPress security salts are unavailable; Yablonsky AI credentials cannot be "
-"stored safely."
+"WordPress security salts are unavailable; Yablonsky AI credentials cannot be"
+" stored safely."
 msgstr "WordPress 보안 솔트를 사용할 수 없어 Yablonsky AI 인증 정보를 안전하게 저장할 수 없습니다."
 
 #: runtime-hardcode-audit
@@ -11162,7 +11198,9 @@ msgid "The requested WordPress content is not available for SEO image generation
 msgstr "요청한 WordPress 콘텐츠에는 SEO 이미지 생성을 사용할 수 없습니다."
 
 #: runtime-hardcode-audit
-msgid "Connect and verify a Yablonsky AI User API key before generating an SEO image."
+msgid ""
+"Connect and verify a Yablonsky AI User API key before generating an SEO "
+"image."
 msgstr "SEO 이미지를 생성하기 전에 Yablonsky AI 사용자 API 키를 연결하고 확인하세요."
 
 #: runtime-hardcode-audit
@@ -11218,8 +11256,8 @@ msgstr "AI 메타데이터 캠페인 시작 준비됨."
 
 #: runtime-hardcode-audit
 msgid ""
-"AI metadata campaign paused safely. Durable cursor and pending resources were"
-" preserved."
+"AI metadata campaign paused safely. Durable cursor and pending resources "
+"were preserved."
 msgstr "AI 메타데이터 캠페인이 안전하게 일시 중지되었습니다. 영구 커서와 대기 중인 리소스가 유지되었습니다."
 
 #: runtime-hardcode-audit
@@ -11234,14 +11272,14 @@ msgstr "AI 메타데이터 캠페인 완료: 선택한 언어 범위에 일치�
 
 #: runtime-hardcode-audit
 msgid ""
-"Preparing multilingual scope in bounded batches. Content language is resolved"
-" per resource; administrator locale is ignored."
+"Preparing multilingual scope in bounded batches. Content language is "
+"resolved per resource; administrator locale is ignored."
 msgstr "범위가 제한된 배치로 다국어 범위를 준비 중입니다. 콘텐츠 언어는 리소스마다 결정되며 관리자 언어는 무시됩니다."
 
 #: runtime-hardcode-audit
 msgid ""
-"Campaign checkpoint saved. Closing the browser or a PHP timeout between steps"
-" is safe; cron/browser resume continues from this cursor."
+"Campaign checkpoint saved. Closing the browser or a PHP timeout between "
+"steps is safe; cron/browser resume continues from this cursor."
 msgstr ""
 "캠페인 체크포인트가 저장되었습니다. 단계 사이에 브라우저를 닫거나 PHP 시간 초과가 발생해도 안전하며 cron/브라우저 재개는 이 "
 "커서에서 계속됩니다."
@@ -11268,8 +11306,8 @@ msgstr "텍스트 연산 작업 공간: 검증 필요."
 
 #: runtime-hardcode-audit
 msgid ""
-"The upstream OpenAI provider has no API billing balance, while the Yablonsky "
-"AI workspace still reports spendable capacity. No alternate enabled text "
+"The upstream OpenAI provider has no API billing balance, while the Yablonsky"
+" AI workspace still reports spendable capacity. No alternate enabled text "
 "provider is available for automatic failover. Restore the OpenAI provider "
 "balance or enable another text provider. No SEO fields were changed."
 msgstr ""
@@ -11302,8 +11340,8 @@ msgstr "Yablonsky AI가 이 텍스트 연산 요청의 속도를 제한했습니
 
 #: runtime-hardcode-audit
 msgid ""
-"Yablonsky AI blocked this text-compute request because the selected workspace"
-" reached a billing, credit, quota, or session-usage boundary."
+"Yablonsky AI blocked this text-compute request because the selected "
+"workspace reached a billing, credit, quota, or session-usage boundary."
 msgstr "선택한 작업 공간이 결제, 크레딧, 할당량 또는 세션 사용 경계에 도달하여 Yablonsky AI가 텍스트 연산 요청을 차단했습니다."
 
 #: runtime-hardcode-audit
@@ -11326,8 +11364,8 @@ msgstr "Yablonsky AI에서 선택한 작업 공간 또는 요금제로는 이 �
 
 #: runtime-hardcode-audit
 msgid ""
-"Yablonsky AI rejected the text-compute authorization or workspace permission."
-" Refresh the connection before retrying."
+"Yablonsky AI rejected the text-compute authorization or workspace "
+"permission. Refresh the connection before retrying."
 msgstr "Yablonsky AI가 텍스트 연산 승인 또는 작업 공간 권한을 거부했습니다. 다시 시도하기 전에 연결을 새로고치세요."
 
 #: runtime-hardcode-audit
@@ -11475,4 +11513,15 @@ msgstr "ChatGPT 광고 크롤러"
 
 msgid "Independent OAI-AdsBot policy for advertisement landing-page validation."
 msgstr "광고 랜딩 페이지 확인을 위한 독립적인 OAI-AdsBot 정책입니다."
+
+#: src/Admin/SeoEditorController.php:616
+msgid ""
+"Cloudflare edge identity is not verified by this local request. When Search "
+"is allowed and Training is disallowed, use Cloudflare Disallow AI Training. "
+"On pages with ads, Training=Block or Block can also block mixed-use "
+"Googlebot, Bingbot and Applebot and affect ordinary search crawling."
+msgstr ""
+"이 로컬 요청으로는 Cloudflare 에지의 신원이 검증되지 않습니다. 검색을 허용하고 학습을 거부하려면 Cloudflare의 "
+"'Disallow AI Training'을 사용하세요. 광고가 있는 페이지에서 Training=Block 또는 Block을 설정하면 "
+"Googlebot, Bingbot, Applebot 같은 다목적 크롤러도 차단해 일반 검색 크롤링에 영향을 줄 수 있습니다."
 

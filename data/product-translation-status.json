@@ -1,9 +1,9 @@
 {
   "schema": "yablonsky.product-translation-status.v1",
-  "version": "2026-10-12",
-  "catalog": "5.82.0-positive-2385",
-  "policy": "YSEO 5.82.0 review candidate: 5.81.0 functional/positive-language source, 35 original byte-identical 2385-key PO/MO packs + English source = 36/36. Full WordPress, performance, security and plugin-directory release gates are pending.",
-  "source_catalog_sha256": "9b8a9135d976487e8962be57497a316fd8b71ee542a537fd55d8f41316c10362",
+  "version": "2026-12-01",
+  "catalog": "5.87.5-2387",
+  "policy": "5.87.5 catalog reconciliation: English source and 35 bundled PO/MO packs; technical key coverage only, not community approval or native-speaker review.",
+  "source_catalog_sha256": "dae83b95a3bd97464ed4fc4e634b66ab17f1399505140ed9404f5e67a98f2917",
   "locales": [
     {
       "code": "en",
