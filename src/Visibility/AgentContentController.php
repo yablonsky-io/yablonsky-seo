@@ -568,8 +568,12 @@ final class AgentContentController {
         $homePath = wp_parse_url( home_url( '/' ), PHP_URL_PATH );
         $homePath = is_string( $homePath ) ? '/' . trim( $homePath, '/' ) : '';
         if ( '/' === $homePath ) { $homePath = ''; }
-        if ( '' !== $homePath && 0 === strpos( $path, $homePath ) ) { $path = substr( $path, strlen( $homePath ) ); }
-        return trim( rawurldecode( $path ), '/' );
+        if ( '' !== $homePath ) {
+            if ( $path === $homePath ) { return ''; }
+            if ( 0 !== strpos( $path, $homePath . '/' ) ) { return ''; }
+            $path = substr( $path, strlen( $homePath ) );
+        }
+        return trim( \Yablonsky\PerformanceSEO\Core\InputValidation::decodedRoutePath( $path ), '/' );
     }
 
     private function urlWithinScope( string $url, string $scope ): bool {

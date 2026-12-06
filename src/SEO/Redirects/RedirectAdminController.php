@@ -57,7 +57,7 @@ final class RedirectAdminController {
         $targetRaw = trim( (string) \Yablonsky\PerformanceSEO\Core\InputValidation::urlOrPattern( isset( $_POST['target'] ) && is_string( $_POST['target'] ) ? wp_unslash( $_POST['target'] ) : null ) );
         $language = $this->sanitizeLanguage( (string) ( isset( $_POST['language_key'] ) && is_string( $_POST['language_key'] ) ? sanitize_text_field( wp_unslash( $_POST['language_key'] ) ) : null ), true );
         if ( ! in_array( $status, array( 301,302,307,410,451 ), true ) ) { $status = 301; }
-        $origin = 'regex' === $match ? $originRaw : $this->validator->normalizeOrigin( $originRaw );
+        $origin = 'regex' === $match ? \Yablonsky\PerformanceSEO\Core\InputValidation::regexOrigin( $originRaw ) : $this->validator->normalizeOrigin( $originRaw );
         $target = in_array( $status, array( 410,451 ), true ) ? '' : $this->validator->normalizeTarget( $targetRaw );
         $error = '';
         if ( '' === $origin || ( 'regex' === $match && ! $this->validator->validRegex( $origin ) ) || ( 'plain' === $match && RedirectSafetyPolicy::isProtectedPath( $origin ) ) ) {
@@ -135,7 +135,7 @@ final class RedirectAdminController {
             $match = 'regex' === strtolower( trim( (string) $row[3] ) ) ? 'regex' : 'plain';
             $language = $this->sanitizeLanguage( isset( $row[4] ) ? (string) $row[4] : 'any', true );
             if ( ! in_array( $status, array( 301,302,307,410,451 ), true ) ) { continue; }
-            $origin = 'regex' === $match ? $originRaw : $this->validator->normalizeOrigin( $originRaw );
+            $origin = 'regex' === $match ? \Yablonsky\PerformanceSEO\Core\InputValidation::regexOrigin( $originRaw ) : $this->validator->normalizeOrigin( $originRaw );
             $target = in_array( $status, array( 410,451 ), true ) ? '' : $this->validator->normalizeTarget( $targetRaw );
             if ( '' === $origin || ( 'regex' === $match && ! $this->validator->validRegex( $origin ) ) || ( 'plain' === $match && RedirectSafetyPolicy::isProtectedPath( $origin ) ) ) { continue; }
             if ( ! in_array( $status, array( 410,451 ), true ) && '' === $target ) { continue; }

@@ -1927,7 +1927,7 @@ untimeException $error ) {
         $clean = array();
         $seen = array();
         foreach ( $parts as $part ) {
-            $value = trim( preg_replace( '/\s+/u', ' ', wp_strip_all_tags( (string) $part, true ) ) ?? '' );
+            $value = trim( preg_replace( '/\s+/u', ' ', wp_check_invalid_utf8( wp_strip_all_tags( (string) $part, true ) ) ) ?? '' );
             if ( '' === $value ) { continue; }
             $key = $this->normalizedKeyphraseKey( $value );
             if ( '' === $key || $key === $primaryKey || isset( $seen[ $key ] ) ) { continue; }
@@ -1999,7 +1999,7 @@ untimeException $error ) {
         $clean = array();
         $seen = array();
         foreach ( $parts as $part ) {
-            $value = trim( wp_strip_all_tags( (string) $part, true ) );
+            $value = trim( wp_check_invalid_utf8( wp_strip_all_tags( (string) $part, true ) ) );
             if ( '' === $value ) { continue; }
             $key = $this->normalizedKeyphraseKey( $value );
             if ( '' === $key || $key === $primaryKey || isset( $seen[ $key ] ) ) { continue; }

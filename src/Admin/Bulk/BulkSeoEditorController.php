@@ -39,12 +39,14 @@ final class BulkSeoEditorController {
         wp_enqueue_style( 'yablseo-admin', YSEO_URL . 'assets/admin.css', array(), YSEO_VERSION );
         wp_enqueue_script( 'yablseo-admin-editor', YSEO_URL . 'assets/admin.js', array(), YSEO_VERSION, array( 'in_footer' => true, 'strategy' => 'defer' ) );
         $ai = new MetadataSuggestionService();
+        $canManageJobs = current_user_can( 'manage_options' );
+        $jobState = $canManageJobs ? ( new BulkMetadataRepository() )->load() : null;
         wp_localize_script( 'yablseo-admin-editor', 'YSEO_BULK', array(
             'ajaxUrl' => admin_url( 'admin-ajax.php' ),
             'nonce' => wp_create_nonce( self::AI_NONCE ),
-            'jobNonce' => wp_create_nonce( 'yablseo_migration_action' ),
+            'jobNonce' => $canManageJobs ? wp_create_nonce( 'yablseo_migration_action' ) : '',
             'aiConfigured' => $ai->isConfigured(),
-            'jobState' => ( static function () { $state = ( new BulkMetadataRepository() )->load(); return null === $state ? null : $state->toArray(); } )(),
+            'jobState' => null === $jobState ? null : $jobState->toArray(),
             'labels' => array(
                 'unavailable' => esc_html__( 'Connect and verify Yablonsky AI in SEO Settings before requesting remote drafts.', 'yablonsky-seo' ),
                 'working' => esc_html__( 'Drafting with Yablonsky AI…', 'yablonsky-seo' ),

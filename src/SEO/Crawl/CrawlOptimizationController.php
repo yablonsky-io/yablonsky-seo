@@ -144,6 +144,8 @@ final class CrawlOptimizationController {
         // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Bounded request target is parsed for a same-site safe redirect.
         $path = \Yablonsky\PerformanceSEO\Core\InputValidation::requestPath( isset( $_SERVER['REQUEST_URI'] ) && is_string( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : null );
         if ( '' === $path ) { return; }
+        $path = esc_url_raw( $path, array( 'http', 'https' ) );
+        if ( '' === $path ) { return; }
         $target = home_url( $path );
         if ( ! empty( $args ) ) { $target .= '?' . http_build_query( map_deep( $args, 'sanitize_text_field' ), '', '&', PHP_QUERY_RFC3986 ); }
         $target = esc_url_raw( $target, array( 'http', 'https' ) );

@@ -46,6 +46,9 @@ final class InputValidation {
         $value = self::requestTarget( $value );
         if ( ! is_string( $value ) || '' === $value || '/' !== $value[0] || 0 === strpos( $value, '//' ) ) { return ''; }
         if ( 1 !== preg_match( '//u', $value ) || preg_match( '/[\x00-\x20\x7F<>"`\\\\]|%(?:0[ad]|00)|%(?![0-9a-f]{2})/i', $value ) ) { return ''; }
+        $clean = esc_url_raw( $value, array( 'http', 'https' ) );
+        // Reject meaningful sanitizer changes; keep equivalent encodings for existing path keys.
+        if ( '' === $clean || ( $clean !== $value && rawurldecode( $clean ) !== rawurldecode( $value ) ) ) { return ''; }
         return $value;
     }
 
@@ -57,10 +60,33 @@ final class InputValidation {
         return self::urlPath( $path );
     }
 
+    /** Decode an agent route without introducing unsafe URL syntax into home_url(). */
+    public static function decodedRoutePath( string $path ): string {
+        $path = self::urlPath( $path );
+        if ( '' === $path ) { return ''; }
+        $decoded = rawurldecode( $path );
+        if ( 1 !== preg_match( '//u', $decoded ) || preg_match( '/[\x00-\x1F\x7F<>"`\\\\]/', $decoded ) || 0 === strpos( $decoded, '//' ) ) { return ''; }
+        // Keep reserved delimiters as path data, not a new URL query or fragment.
+        $decoded = strtr( $decoded, array( '%' => '%25', ' ' => '%20', '?' => '%3F', '#' => '%23' ) );
+        $safe = esc_url_raw( $decoded, array( 'http', 'https' ) );
+        return self::urlPath( $safe );
+    }
+
+    /** @param mixed $value */
+    public static function regexOrigin( $value ): string {
+        $value = self::urlOrPattern( $value );
+        if ( ! is_string( $value ) || strlen( $value ) > 512 || 1 !== preg_match( '//u', $value ) ) { return ''; }
+        // Recognize PCRE angle-bracket constructs without treating them as HTML.
+        // Reject other angle brackets instead of rewriting a user-defined expression.
+        $literal = preg_replace( '~\(\?P?<[A-Za-z_][A-Za-z0-9_]*>|\\\\(?:[kg]<[A-Za-z_][A-Za-z0-9_]*>|g<[-+]?[0-9]+>)|\(\?<(?=[=!])|\(\?>~', '', $value );
+        if ( ! is_string( $literal ) || strpbrk( $literal, '<>' ) !== false ) { return ''; }
+        return $value;
+    }
+
     /** @param mixed $value */
     public static function queryString( $value ): ?string {
         $value = self::requestTarget( $value );
-        if ( ! is_string( $value ) || 1 !== preg_match( '//u', $value ) ) { return null; }
+        if ( ! is_string( $value ) || 1 !== preg_match( '//u', $value ) || preg_match( '/%(?![0-9a-f]{2})/i', $value ) || 1 !== preg_match( '//u', rawurldecode( $value ) ) ) { return null; }
         // The serialized query is not HTML; callers parse it and sanitize individual retained values.
         return $value;
     }
