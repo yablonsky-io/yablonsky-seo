@@ -26,8 +26,7 @@ final class NotFoundMonitor {
         $method = strtoupper( trim( (string) ( isset( $_SERVER['REQUEST_METHOD'] ) && is_string( $_SERVER['REQUEST_METHOD'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REQUEST_METHOD'] ) ) : null ) ) );
         if ( ! in_array( $method, array( 'GET', 'HEAD' ), true ) ) { return; }
         // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Bounded request target is parsed as a path and passed to the 404 classifier and repository, not interpreted as HTML.
-        $uri = \Yablonsky\PerformanceSEO\Core\InputValidation::requestTarget( isset( $_SERVER['REQUEST_URI'] ) && is_string( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : null );
-        $path = is_string( $uri ) ? (string) wp_parse_url( $uri, PHP_URL_PATH ) : '';
+        $path = \Yablonsky\PerformanceSEO\Core\InputValidation::requestPath( isset( $_SERVER['REQUEST_URI'] ) && is_string( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : null );
         if ( '' === $path || $this->ignored( $path ) ) { return; }
         $language = apply_filters( 'yablonsky_seo_request_language_v1', '', $path );
         $language = is_scalar( $language ) ? (string) $language : '';

@@ -6,7 +6,7 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Yablonsky SEO 5.80.2\n"
+"Project-Id-Version: Yablonsky SEO 5.87.5\n"
 "Report-Msgid-Bugs-To: https://yablonsky.io/\n"
 "POT-Creation-Date: 2026-09-24 00:00+0000\n"
 "PO-Revision-Date: 2026-10-07 00:00+0000\n"
@@ -45,8 +45,9 @@ msgstr "%1$d میں سے %2$d بنیادی پروڈکٹ زبانوں میں اب
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:535
 msgid ""
-"%1$d of %2$d detected custom ARIA interactive roles use checkbox/radio/switch"
-" semantics without a valid aria-checked state in saved markup."
+"%1$d of %2$d detected custom ARIA interactive roles use "
+"checkbox/radio/switch semantics without a valid aria-checked state in saved "
+"markup."
 msgstr ""
 "%1$d میں سے %2$d شناخت شدہ کسٹم ARIA انٹرایکٹو کردار درست aria-checked حالت "
 "کے بغیر checkbox/radio/switch semantics استعمال کرتی ہیں۔"
@@ -54,20 +55,20 @@ msgstr ""
 #: src/Analysis/ReadabilityAnalyzer.php:128
 msgid "%1$d of %2$d detected paragraphs are unusually long for screen reading."
 msgstr ""
-"%1$d میں سے %2$d شناخت شدہ پیراگراف اسکرین پر پڑھنے کے لیے غیر معمولی طور پر "
-"طویل ہیں۔"
+"%1$d میں سے %2$d شناخت شدہ پیراگراف اسکرین پر پڑھنے کے لیے غیر معمولی طور پر"
+" طویل ہیں۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:522
 msgid ""
-"%1$d of %2$d detected saved-content interactive elements lack visible text or"
-" a local naming signal in saved markup. Review links, buttons and form fields"
-" for visible labels, aria-label/aria-labelledby, associated label elements, "
-"title text or other native naming."
+"%1$d of %2$d detected saved-content interactive elements lack visible text "
+"or a local naming signal in saved markup. Review links, buttons and form "
+"fields for visible labels, aria-label/aria-labelledby, associated label "
+"elements, title text or other native naming."
 msgstr ""
-"%1$d میں سے %2$d محفوظ شدہ انٹرایکٹو عناصر میں نظر آنے والا متن یا مقامی نام "
-"گذاری اشارہ نہیں ہے۔ لنک, بٹن اور فارم فیلڈ کے لیے نظر آنے والا لیبل, aria-"
-"label/aria-labelledby, متعلقہ label عنصر, title متن یا دیگر اصل نام گذاری کا "
-"جائزہ لیں۔"
+"%1$d میں سے %2$d محفوظ شدہ انٹرایکٹو عناصر میں نظر آنے والا متن یا مقامی نام"
+" گذاری اشارہ نہیں ہے۔ لنک, بٹن اور فارم فیلڈ کے لیے نظر آنے والا لیبل, aria-"
+"label/aria-labelledby, متعلقہ label عنصر, title متن یا دیگر اصل نام گذاری کا"
+" جائزہ لیں۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:331
 msgid "%1$d of %2$d images have non-empty alt text."
@@ -89,19 +90,19 @@ msgstr ""
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:498
 msgid ""
-"%1$d of %2$d saved content images have empty alt text. Decorative images may "
-"intentionally be empty."
+"%1$d of %2$d saved content images have empty alt text. Decorative images may"
+" intentionally be empty."
 msgstr ""
 "%1$d میں سے %2$d محفوظ شدہ مواد کی تصاویر کا alt متن خالی ہے۔ آرائشی تصاویر "
 "میں یہ جان بوجھ کر خالی ہو سکتا ہے۔"
 
 #: src/Analysis/SentenceFlowAnalyzer.php:68
 msgid ""
-"%1$d of %2$d sentences contain a conservative local transition marker. Treat "
-"this as optional flow evidence and keep connector wording natural."
+"%1$d of %2$d sentences contain a conservative local transition marker. Treat"
+" this as optional flow evidence and keep connector wording natural."
 msgstr ""
-"%1$d میں سے %2$d جملوں میں ایک محتاط مقامی منتقلی اشارہ ہے۔ اسے اختیاری بہاؤ "
-"ثبوت سمجھیں اور شامل کرنے والے الفاظ کو قدرتی رکھیں۔"
+"%1$d میں سے %2$d جملوں میں ایک محتاط مقامی منتقلی اشارہ ہے۔ اسے اختیاری بہاؤ"
+" ثبوت سمجھیں اور شامل کرنے والے الفاظ کو قدرتی رکھیں۔"
 
 #: src/Analysis/ReadabilityAnalyzer.php:80
 msgid "%1$d of %2$d sentences exceed the local %3$d-word long-sentence threshold."
@@ -109,8 +110,8 @@ msgstr "%1$d میں سے %2$d جملہ مقامی %3$d-لفظ لمبائی حد 
 
 #: src/Visibility/ReadinessAudit.php:134
 msgid ""
-"%1$d of %3$d recent products expose price, currency and availability through "
-"the local WooCommerce truth adapter; %2$d of %3$d expose at least one SKU, "
+"%1$d of %3$d recent products expose price, currency and availability through"
+" the local WooCommerce truth adapter; %2$d of %3$d expose at least one SKU, "
 "WooCommerce global unique ID or MPN."
 msgstr ""
 "حالیہ کے %3$d پروڈکٹس میں سے %1$d مقامی WooCommerce truth adapter کے ذریعے "
@@ -122,8 +123,8 @@ msgid ""
 "%1$d of the latest %2$d image attachments have empty alt text. Decorative "
 "images may be intentionally empty."
 msgstr ""
-"تازہ ترین %2$d امیج اٹیچمنٹ میں سے %1$d کا alt متن خالی ہے۔ آرائشی تصاویر میں"
-" یہ جان بوجھ کر خالی ہو سکتا ہے۔"
+"تازہ ترین %2$d امیج اٹیچمنٹ میں سے %1$d کا alt متن خالی ہے۔ آرائشی تصاویر "
+"میں یہ جان بوجھ کر خالی ہو سکتا ہے۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:447
 msgid ""
@@ -148,7 +149,9 @@ msgid "%1$d text · %2$d image models"
 msgstr "%1$d متن · %2$d امیج ماڈل"
 
 #: src/Admin/SeoEditorController.php:1490
-msgid "%1$d values copied, %2$d already matched, %3$d existing YSEO values preserved."
+msgid ""
+"%1$d values copied, %2$d already matched, %3$d existing YSEO values "
+"preserved."
 msgstr ""
 "%1$d قدر کاپی کیے گئے, %2$d پہلے سے مطابق تھے, %3$d موجودہ YSEO قدر محفوظ "
 "رکھے گئے۔"
@@ -165,11 +168,11 @@ msgstr "%1$s / %2$s پس منظر میں انڈیکس کیے گئے"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:634
 msgid ""
-"%1$s impressions · %2$s CTR · position %3$s. Review snippet relevance before "
-"changing metadata."
+"%1$s impressions · %2$s CTR · position %3$s. Review snippet relevance before"
+" changing metadata."
 msgstr ""
-"%1$s impressions · %2$s CTR · حالت %3$s۔ میٹا ڈیٹا تبدیل کرنے سے پہلے snippet"
-" relevance کا جائزہ لیں۔"
+"%1$s impressions · %2$s CTR · حالت %3$s۔ میٹا ڈیٹا تبدیل کرنے سے پہلے "
+"snippet relevance کا جائزہ لیں۔"
 
 #: src/Admin/AdminController.php:370
 msgid ""
@@ -216,8 +219,8 @@ msgstr ""
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:114
 #, python-format
 msgid ""
-"%d eligible resources remain. Saved content is indexed in bounded background "
-"batches and on every future update."
+"%d eligible resources remain. Saved content is indexed in bounded background"
+" batches and on every future update."
 msgstr ""
 "%d اہل وسائل باقی ہیں۔ محفوظ شدہ مواد bounded background batches میں اور ہر "
 "مستقبل کے اپ ڈیٹ پر انڈیکس ہوتی ہے۔"
@@ -257,8 +260,8 @@ msgstr "%d عنوان براہ راست سوالات کے طور پر لکھے �
 #: src/Analysis/ContentOptimizationAnalyzer.php:269
 #, python-format
 msgid ""
-"%d image alt text(s) contain the focus keyphrase. Only use the phrase when it"
-" genuinely describes the image."
+"%d image alt text(s) contain the focus keyphrase. Only use the phrase when "
+"it genuinely describes the image."
 msgstr ""
 "%d image alt text میں فوکس کلیدی فقرہ ہے۔ فقرہ کا استعمال صرف تب کریں جب وہ "
 "حقیقت میں تصویر کا وضاحت کرتا ہو۔"
@@ -308,16 +311,18 @@ msgstr[1] "%d عوامی قسم"
 
 #: src/Diagnostics/SeoTaskList.php:39
 #, python-format
-msgid "%d published resource currently has no observed inbound link in saved content."
+msgid ""
+"%d published resource currently has no observed inbound link in saved "
+"content."
 msgid_plural ""
 "%d published resources currently have no observed inbound links in saved "
 "content."
 msgstr[0] ""
-"%d شائع شدہ وسائل میں ابھی محفوظ شدہ مواد سے کوئی observed inbound link نہیں "
-"ہے۔"
+"%d شائع شدہ وسائل میں ابھی محفوظ شدہ مواد سے کوئی observed inbound link نہیں"
+" ہے۔"
 msgstr[1] ""
-"%d شائع شدہ وسائل میں ابھی محفوظ شدہ مواد سے کوئی observed inbound links نہیں"
-" ہیں۔"
+"%d شائع شدہ وسائل میں ابھی محفوظ شدہ مواد سے کوئی observed inbound links "
+"نہیں ہیں۔"
 
 #: src/Visibility/ReadinessAudit.php:183
 #, python-format
@@ -363,11 +368,11 @@ msgstr "اوسط %d دن"
 #: src/Admin/AdminController.php:1041
 #, python-format
 msgid ""
-"%s currently owns the live SEO surface. Yablonsky SEO is observing in Shadow "
-"mode."
+"%s currently owns the live SEO surface. Yablonsky SEO is observing in Shadow"
+" mode."
 msgstr ""
-"%s ابھی live SEO surface کا مالک ہے۔ Yablonsky SEO Shadow mode میں مشاہدہ کر "
-"رہا ہے۔"
+"%s ابھی live SEO surface کا مالک ہے۔ Yablonsky SEO Shadow mode میں مشاہدہ کر"
+" رہا ہے۔"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:202
 msgid "Untitled"
@@ -502,13 +507,13 @@ msgstr "90 دن"
 
 #: src/SEO/Local/LocalSeoController.php:95
 msgid ""
-"A Location is a public page for a shop, office, restaurant, clinic, branch or"
-" other physical place. YSEO turns the saved address, contact details, "
+"A Location is a public page for a shop, office, restaurant, clinic, branch "
+"or other physical place. YSEO turns the saved address, contact details, "
 "coordinates and opening hours into LocalBusiness Schema and local discovery "
 "files."
 msgstr ""
-"Location کسی shop, office, restaurant, clinic, branch یا دیگر physical place "
-"کا عوامی پیج ہے۔ YSEO محفوظ شدہ پتے, رابطہ تفصیل, coordinates اور opening "
+"Location کسی shop, office, restaurant, clinic, branch یا دیگر physical place"
+" کا عوامی پیج ہے۔ YSEO محفوظ شدہ پتے, رابطہ تفصیل, coordinates اور opening "
 "hours کو LocalBusiness Schema اور local discovery files میں بدلتا ہے۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:540
@@ -535,8 +540,8 @@ msgstr ""
 
 #: src/Admin/AdminController.php:685 src/Admin/SeoEditorController.php:785
 msgid ""
-"A cacheable XML discovery map points machines to bounded JSON-LD aggregation "
-"endpoints for each public post type. Canonical HTML remains the page-level "
+"A cacheable XML discovery map points machines to bounded JSON-LD aggregation"
+" endpoints for each public post type. Canonical HTML remains the page-level "
 "authority."
 msgstr ""
 "ایک cacheable XML discovery map machines کو ہر public post type کے bounded "
@@ -586,10 +591,12 @@ msgstr ""
 #: src/Visibility/ReadinessAudit.php:35
 msgid ""
 "A physical robots.txt file can bypass WordPress filters. Filesystem "
-"robots.txt policy remains administrator-managed; review that file separately."
+"robots.txt policy remains administrator-managed; review that file "
+"separately."
 msgstr ""
 "Physical robots.txt file WordPress filters کو bypass کر سکتی ہے۔ Filesystem "
-"robots.txt policy administrator-managed رہتی ہے; اس file کی الگ سے جائزہ لیں۔"
+"robots.txt policy administrator-managed رہتی ہے; اس file کی الگ سے جائزہ "
+"لیں۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:505
 msgid ""
@@ -600,7 +607,9 @@ msgstr ""
 "image کنفیگر ہے۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:397
-msgid "A product brand is available from the WooCommerce brand taxonomy or attribute."
+msgid ""
+"A product brand is available from the WooCommerce brand taxonomy or "
+"attribute."
 msgstr "WooCommerce brand taxonomy یا attribute سے product brand دستیاب ہے۔"
 
 #: src/AI/Content/ContentAssistService.php:44
@@ -613,9 +622,9 @@ msgid ""
 "structured data. Google chooses thumbnails automatically; treat this as a "
 "preferred signal while Google retains final thumbnail selection."
 msgstr ""
-"Google Search/Discover eligibility اور structured data کے لیے representative "
-"homepage image۔ Google thumbnails خودکار منتخب کرتا ہے; اسے preferred signal "
-"سمجھیں جبکہ آخری thumbnail انتخاب Google کے پاس رہتا ہے۔"
+"Google Search/Discover eligibility اور structured data کے لیے representative"
+" homepage image۔ Google thumbnails خودکار منتخب کرتا ہے; اسے preferred "
+"signal سمجھیں جبکہ آخری thumbnail انتخاب Google کے پاس رہتا ہے۔"
 
 #: src/Visibility/ReadinessAudit.php:119
 msgid ""
@@ -648,14 +657,16 @@ msgstr "Site-level owner entity کنفیگر ہے اور اس page کو anchor �
 #: src/Admin/AdminController.php:719
 msgid "A small root map points agents toward major sections and useful resources."
 msgstr ""
-"ایک چھوٹا root map agents کو اہم sections اور مفید resources کی طرف ہدایت شدہ"
-" کرتا ہے۔"
+"ایک چھوٹا root map agents کو اہم sections اور مفید resources کی طرف ہدایت "
+"شدہ کرتا ہے۔"
 
 #: src/Visibility/ReadinessAudit.php:145
 msgid ""
 "A versioned multilingual authority can supply reciprocal hreflang "
 "relationships."
-msgstr "Versioned multilingual authority reciprocal hreflang relationships دے سکتی ہے۔"
+msgstr ""
+"Versioned multilingual authority reciprocal hreflang relationships دے سکتی "
+"ہے۔"
 
 #: src/Admin/SeoEditorController.php:683
 msgid "ACCOUNT-SCOPED"
@@ -675,8 +686,8 @@ msgid ""
 "AEO flags overly dense passages and shallow pages while favoring useful, "
 "naturally written content."
 msgstr ""
-"AEO ضرورت سے زیادہ dense passages اور shallow pages کو flag کرتا ہے اور مفید,"
-" قدرتی طور پر لکھی مواد کو ترجیح دیتا ہے۔"
+"AEO ضرورت سے زیادہ dense passages اور shallow pages کو flag کرتا ہے اور "
+"مفید, قدرتی طور پر لکھی مواد کو ترجیح دیتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:1080
 msgid ""
@@ -684,9 +695,9 @@ msgid ""
 "concise paragraphs and answer-oriented formatting. Page format remains "
 "content-appropriate, with FAQ structure available where it helps."
 msgstr ""
-"AEO extractability پر مرکوز ہے: واضح opening, مفید section structure, concise"
-" paragraphs اور answer-oriented formatting۔ Page format مواد کے مطابق رہتا "
-"ہے, جہاں مفید ہو وہاں FAQ structure دستیاب ہے۔"
+"AEO extractability پر مرکوز ہے: واضح opening, مفید section structure, "
+"concise paragraphs اور answer-oriented formatting۔ Page format مواد کے مطابق"
+" رہتا ہے, جہاں مفید ہو وہاں FAQ structure دستیاب ہے۔"
 
 #: src/Admin/SeoEditorController.php:584
 msgid ""
@@ -705,12 +716,12 @@ msgstr "AEO پروفائل"
 #: src/Admin/AdminController.php:632
 msgid ""
 "AEO remains content-first, while global Settings hold transparent analysis "
-"defaults and guardrails. The goal is to make useful answers easy to identify "
-"and extract while keeping page formats natural."
+"defaults and guardrails. The goal is to make useful answers easy to identify"
+" and extract while keeping page formats natural."
 msgstr ""
-"AEO content-first رہتا ہے, جبکہ global Settings transparent analysis defaults"
-" اور guardrails رکھتے ہیں۔ ہدف مفید answers کو شناخت کرنا اور نکالنا آسان "
-"بنانا ہے, ساتھ ہی page formats کو natural رکھنا ہے۔"
+"AEO content-first رہتا ہے, جبکہ global Settings transparent analysis "
+"defaults اور guardrails رکھتے ہیں۔ ہدف مفید answers کو شناخت کرنا اور نکالنا"
+" آسان بنانا ہے, ساتھ ہی page formats کو natural رکھنا ہے۔"
 
 #: src/Admin/AdminController.php:510
 msgid "AGENT WEB READY"
@@ -762,8 +773,8 @@ msgid ""
 "AI content assistance is shown for human review. Saved WordPress content "
 "remains unchanged."
 msgstr ""
-"AI content assistance انسانی جائزہ کے لیے دکھائی جاتی ہے۔ محفوظ شدہ WordPress"
-" مواد غیر تبدیل شدہ رہتی ہے۔"
+"AI content assistance انسانی جائزہ کے لیے دکھائی جاتی ہے۔ محفوظ شدہ "
+"WordPress مواد غیر تبدیل شدہ رہتی ہے۔"
 
 #: src/Admin/SeoEditorController.php:1539
 msgid "AI content assistance stopped safely."
@@ -880,8 +891,8 @@ msgid ""
 "AI suggestions were inserted into this unsaved form. Review them and Save "
 "changes to keep them."
 msgstr ""
-"AI suggestions اس unsaved form میں ڈالے گئے۔ جائزہ لیں اور رکھنے کے لیے Save "
-"changes کریں۔"
+"AI suggestions اس unsaved form میں ڈالے گئے۔ جائزہ لیں اور رکھنے کے لیے Save"
+" changes کریں۔"
 
 #: src/Admin/SeoEditorController.php:1075
 msgid "AI summarize"
@@ -915,13 +926,13 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:744
 msgid ""
-"API keys, output authority, migration state, content metadata, redirects, 404"
-" evidence, account/workspace bindings and background jobs stay local and are "
-"excluded from exports."
+"API keys, output authority, migration state, content metadata, redirects, "
+"404 evidence, account/workspace bindings and background jobs stay local and "
+"are excluded from exports."
 msgstr ""
-"API keys, output authority, migration state, content metadata, redirects, 404"
-" evidence, account/workspace bindings اور background jobs مقامی رہتے ہیں اور "
-"exports سے باہر رکھے جاتے ہیں۔"
+"API keys, output authority, migration state, content metadata, redirects, "
+"404 evidence, account/workspace bindings اور background jobs مقامی رہتے ہیں "
+"اور exports سے باہر رکھے جاتے ہیں۔"
 
 #: src/Admin/AdminController.php:1107
 msgid "ATTENTION"
@@ -1060,8 +1071,8 @@ msgstr "پہلی location شامل کریں"
 
 #: src/Visibility/ReadinessAudit.php:103
 msgid ""
-"Add independently maintained profile URLs for useful corroboration beyond the"
-" primary website."
+"Add independently maintained profile URLs for useful corroboration beyond "
+"the primary website."
 msgstr ""
 "Primary website سے آگے مفید corroboration کے لیے independently maintained "
 "profile URLs شامل کریں۔"
@@ -1094,21 +1105,21 @@ msgstr ""
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:483
 msgid ""
-"Add useful author description, role or external profile data when authorship "
-"matters."
+"Add useful author description, role or external profile data when authorship"
+" matters."
 msgstr ""
-"جہاں authorship معنی رکھتا ہے وہاں مفید author description, role یا external "
-"profile data شامل کریں۔"
+"جہاں authorship معنی رکھتا ہے وہاں مفید author description, role یا external"
+" profile data شامل کریں۔"
 
 #: src/Admin/AdminController.php:617
 msgid ""
-"Add your account-scoped User API key in SEO Settings to enable on-demand and "
-"bounded remote metadata generation. Local analysis remains available "
+"Add your account-scoped User API key in SEO Settings to enable on-demand and"
+" bounded remote metadata generation. Local analysis remains available "
 "independently."
 msgstr ""
 "On-demand اور bounded remote metadata generation قابل کرنے کے لیے SEO "
-"Settings میں اپنا account-scoped User API key شامل کریں۔ Local analysis آزاد "
-"طور پر دستیاب رہتی ہے۔"
+"Settings میں اپنا account-scoped User API key شامل کریں۔ Local analysis آزاد"
+" طور پر دستیاب رہتی ہے۔"
 
 #: src/Discovery/DiscoveryAdminController.php:165
 msgid "Additional images"
@@ -1122,12 +1133,12 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:651
 msgid ""
-"Adds path-level orientation such as /product/llms.txt, /services/llms.txt or "
-"/category/example/llms.txt where YSEO can resolve a real public scope."
+"Adds path-level orientation such as /product/llms.txt, /services/llms.txt or"
+" /category/example/llms.txt where YSEO can resolve a real public scope."
 msgstr ""
 "جہاں YSEO حقیقی public scope resolve کر سکے وہاں /product/llms.txt, "
-"/services/llms.txt یا /category/example/llms.txt جیسی path-level orientation "
-"شامل کرتا ہے۔"
+"/services/llms.txt یا /category/example/llms.txt جیسی path-level orientation"
+" شامل کرتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:492
 msgid ""
@@ -1162,8 +1173,8 @@ msgid ""
 "Affiliate network with product data feeds, including a Google Shopping feed "
 "format option."
 msgstr ""
-"Product data feeds والا affiliate network, جس میں Google Shopping feed format"
-" option شامل ہے۔"
+"Product data feeds والا affiliate network, جس میں Google Shopping feed "
+"format option شامل ہے۔"
 
 #: data/commerce-platforms.php:768
 msgid "Affiliate network with product feed APIs and advertiser product data."
@@ -1178,9 +1189,9 @@ msgid ""
 "After verified parity, deactivate Yoast manually in Plugins. YSEO activates "
 "public authority only after detecting that administrator action."
 msgstr ""
-"Verified parity کے بعد Plugins میں Yoast کو manually deactivate کریں۔ YSEO اس"
-" administrator action کو detect کرنے کے بعد ہی public authority activate کرتا"
-" ہے۔"
+"Verified parity کے بعد Plugins میں Yoast کو manually deactivate کریں۔ YSEO "
+"اس administrator action کو detect کرنے کے بعد ہی public authority activate "
+"کرتا ہے۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:524
 msgid "Agent interaction semantics"
@@ -1249,8 +1260,9 @@ msgid ""
 "All %d detected saved-content interactive elements expose a local naming "
 "signal in saved markup for user-directed agents and assistive technology."
 msgstr ""
-"تمام %d detected saved-content interactive elements user-directed agents اور "
-"assistive technology کے لیے saved markup میں local naming signal دکھاتے ہیں۔"
+"تمام %d detected saved-content interactive elements user-directed agents اور"
+" assistive technology کے لیے saved markup میں local naming signal دکھاتے "
+"ہیں۔"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:148
 #: src/Admin/ContentListSignalsController.php:104
@@ -1264,8 +1276,8 @@ msgstr "تمام content types"
 
 #: src/Admin/SeoEditorController.php:467
 msgid ""
-"All controls are opt-in. Apply them to surfaces your site can safely retire; "
-"the WordPress REST API remains available."
+"All controls are opt-in. Apply them to surfaces your site can safely retire;"
+" the WordPress REST API remains available."
 msgstr ""
 "تمام controls opt-in ہیں۔ انہیں ان surfaces پر لاگو کریں جنہیں آپ کی site "
 "محفوظ طور پر retire کر سکتی ہے; WordPress REST API دستیاب رہتی ہے۔"
@@ -1355,12 +1367,12 @@ msgstr "Explicit meta description کنفیگر ہے۔"
 
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:155
 msgid ""
-"An orphan is a published, indexable resource with zero observed inbound links"
-" in saved post content. Menus, widgets and runtime-generated links remain "
-"outside this inference."
+"An orphan is a published, indexable resource with zero observed inbound "
+"links in saved post content. Menus, widgets and runtime-generated links "
+"remain outside this inference."
 msgstr ""
-"Orphan وہ published, indexable resource ہے جس میں saved post content سے zero "
-"observed inbound links ہیں۔ Menus, widgets اور runtime-generated links اس "
+"Orphan وہ published, indexable resource ہے جس میں saved post content سے zero"
+" observed inbound links ہیں۔ Menus, widgets اور runtime-generated links اس "
 "inference سے باہر رہتے ہیں۔"
 
 #: src/Admin/SeoEditorController.php:576
@@ -1376,8 +1388,8 @@ msgid ""
 "Analytics rows will appear here when data is available for this reporting "
 "window. Search Console evidence remains available independently."
 msgstr ""
-"اس reporting window کے لیے data دستیاب ہونے پر Analytics rows یہاں دکھائی دیں"
-" گی۔ Search Console evidence آزاد طور پر دستیاب رہتا ہے۔"
+"اس reporting window کے لیے data دستیاب ہونے پر Analytics rows یہاں دکھائی "
+"دیں گی۔ Search Console evidence آزاد طور پر دستیاب رہتا ہے۔"
 
 #: src/Admin/AdminController.php:1820
 msgid "Anchor:"
@@ -1424,8 +1436,8 @@ msgid ""
 "Another supported SEO provider is active, so Yablonsky SEO stays in Shadow "
 "and keeps frontend output single-owner."
 msgstr ""
-"ایک دیگر supported SEO provider فعال ہے, اس لیے Yablonsky SEO Shadow میں رہتا"
-" ہے اور frontend output کو single-owner رکھتا ہے۔"
+"ایک دیگر supported SEO provider فعال ہے, اس لیے Yablonsky SEO Shadow میں "
+"رہتا ہے اور frontend output کو single-owner رکھتا ہے۔"
 
 #: src/Admin/AdminController.php:501 src/Admin/AdminController.php:632
 msgid "Answer Engine Optimization"
@@ -1476,15 +1488,16 @@ msgstr "پہلا complete snapshot publish ہونے کے بعد نظر آتا ہ
 
 #: src/Admin/SeoEditorController.php:1164
 msgid ""
-"Apple AI answer opt-out emits an Applebot-specific nosnippet directive while "
-"preserving page indexability unless separate robots settings change it. "
+"Apple AI answer opt-out emits an Applebot-specific nosnippet directive while"
+" preserving page indexability unless separate robots settings change it. "
 "Redirect targets are restricted to the same site. Indexability changes also "
 "affect sitemap membership when Yablonsky SEO owns authority."
 msgstr ""
 "Apple AI answer opt-out page indexability کو بنائے رکھتے ہوئے Applebot-"
-"specific nosnippet directive دیتا ہے, جب تک الگ robots settings اسے نہ تبدیل "
-"کریں۔ Redirect targets صرف اسی site تک محدود ہیں۔ جب Yablonsky SEO authority "
-"own کرتا ہے تب indexability changes sitemap membership کو بھی متاثر کرتے ہیں۔"
+"specific nosnippet directive دیتا ہے, جب تک الگ robots settings اسے نہ تبدیل"
+" کریں۔ Redirect targets صرف اسی site تک محدود ہیں۔ جب Yablonsky SEO "
+"authority own کرتا ہے تب indexability changes sitemap membership کو بھی "
+"متاثر کرتے ہیں۔"
 
 #: src/Visibility/ReadinessAudit.php:194
 msgid "Apple AI usage policy"
@@ -1509,15 +1522,16 @@ msgstr ""
 #: src/Admin/SeoEditorController.php:647
 msgid ""
 "Applebot follows the Search policy. Applebot-Extended follows the training "
-"policy and controls foundation-model data use while Apple Search eligibility "
-"remains unchanged. A page-level Apple AI answer-context opt-out is available "
-"in each content editor and emits an Applebot-specific nosnippet directive."
+"policy and controls foundation-model data use while Apple Search eligibility"
+" remains unchanged. A page-level Apple AI answer-context opt-out is "
+"available in each content editor and emits an Applebot-specific nosnippet "
+"directive."
 msgstr ""
-"Applebot Search policy کا پیروی کرتا ہے۔ Applebot-Extended training policy کا"
-" پیروی کرتا ہے اور foundation-model data use کنٹرول شدہ کرتا ہے, جبکہ Apple "
-"Search eligibility غیر تبدیل شدہ رہتی ہے۔ ہر content editor میں page-level "
-"Apple AI answer-context opt-out دستیاب ہے اور Applebot-specific nosnippet "
-"directive دیتا ہے۔"
+"Applebot Search policy کا پیروی کرتا ہے۔ Applebot-Extended training policy "
+"کا پیروی کرتا ہے اور foundation-model data use کنٹرول شدہ کرتا ہے, جبکہ "
+"Apple Search eligibility غیر تبدیل شدہ رہتی ہے۔ ہر content editor میں page-"
+"level Apple AI answer-context opt-out دستیاب ہے اور Applebot-specific "
+"nosnippet directive دیتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:1676
 msgid "Application category"
@@ -1660,9 +1674,9 @@ msgid ""
 "Optimization scores are derived from current content rather than stored as "
 "authoritative ranking facts."
 msgstr ""
-"مصنف کے ذریعے سیٹ SEO قدر WordPress post, term اور user metadata کے ساتھ رہتے"
-" ہیں۔ Optimization scores موجودہ content سے نکالے جاتے ہیں, authoritative "
-"ranking facts کے طور پر store نہیں کیے جاتے۔"
+"مصنف کے ذریعے سیٹ SEO قدر WordPress post, term اور user metadata کے ساتھ "
+"رہتے ہیں۔ Optimization scores موجودہ content سے نکالے جاتے ہیں, "
+"authoritative ranking facts کے طور پر store نہیں کیے جاتے۔"
 
 #: src/Admin/SeoEditorController.php:337
 msgid "Authority"
@@ -1688,12 +1702,12 @@ msgstr "خودکار"
 #: src/SEO/Sitemap/SitemapsAdminController.php:129
 msgid ""
 "Auto follows the YSEO recommendation shown in the previous column. Always "
-"include / Always exclude are explicit overrides. A family can be effectively "
-"included but absent from the published list until it has at least one public "
-"URL."
+"include / Always exclude are explicit overrides. A family can be effectively"
+" included but absent from the published list until it has at least one "
+"public URL."
 msgstr ""
-"Auto گزشتہ column میں دکھائے گئے YSEO recommendation کا پیروی کرتا ہے۔ Always"
-" include / Always exclude واضح overrides ہیں۔ کوئی family effectively "
+"Auto گزشتہ column میں دکھائے گئے YSEO recommendation کا پیروی کرتا ہے۔ "
+"Always include / Always exclude واضح overrides ہیں۔ کوئی family effectively "
 "included ہو سکتی ہے لیکن published list میں تب تک absent رہ سکتی ہے جب تک "
 "اسکے پاس کم از کم ایک public URL نہ ہو۔"
 
@@ -1702,8 +1716,8 @@ msgid ""
 "Auto models keep their native temperature. With a manual model, this value "
 "becomes an explicit generation target."
 msgstr ""
-"Auto models اپنی native temperature رکھتے ہیں۔ Manual model کے ساتھ یہ value "
-"explicit generation target بن جاتی ہے۔"
+"Auto models اپنی native temperature رکھتے ہیں۔ Manual model کے ساتھ یہ value"
+" explicit generation target بن جاتی ہے۔"
 
 #: src/Admin/SeoEditorController.php:711
 msgid "Auto · first available image model"
@@ -1734,10 +1748,12 @@ msgid "Automatic protection ON"
 msgstr "خودکار protection ON"
 
 #: src/Admin/SeoEditorController.php:708
-msgid "Availability depends on the selected text model. Auto lets the service choose."
+msgid ""
+"Availability depends on the selected text model. Auto lets the service "
+"choose."
 msgstr ""
-"دستیابی selected text model پر منحصر کرتی ہے۔ Auto service کو منتخب کرنے دیتا"
-" ہے۔"
+"دستیابی selected text model پر منحصر کرتی ہے۔ Auto service کو منتخب کرنے "
+"دیتا ہے۔"
 
 #: src/Admin/AdminController.php:290 src/Admin/AdminController.php:958
 #: src/Visibility/ReadinessAudit.php:79
@@ -1790,8 +1806,8 @@ msgid ""
 "Background catalog rebuild queued. The last valid snapshot remains public "
 "until the replacement is ready."
 msgstr ""
-"Background catalog rebuild queue میں ہے۔ Replacement تیار ہونے تک آخری valid "
-"snapshot public رہتا ہے۔"
+"Background catalog rebuild queue میں ہے۔ Replacement تیار ہونے تک آخری valid"
+" snapshot public رہتا ہے۔"
 
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:116
 msgid "Background indexing is still running"
@@ -1850,10 +1866,12 @@ msgid "Benelux marketplace; partner catalog/API rules apply."
 msgstr "Benelux marketplace; partner catalog/API rules لاگو ہوتے ہیں۔"
 
 #: data/commerce-platforms.php:287
-msgid "Benelux technology price comparison; shop data integration uses its own rules."
+msgid ""
+"Benelux technology price comparison; shop data integration uses its own "
+"rules."
 msgstr ""
-"Benelux technology price comparison; shop data integration اپنے rules استعمال"
-" کرتا ہے۔"
+"Benelux technology price comparison; shop data integration اپنے rules "
+"استعمال کرتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:373
 msgid "Bing / Microsoft verification"
@@ -1904,9 +1922,9 @@ msgid ""
 "Browse the local saved-content graph with bounded pagination. Inbound and "
 "outbound counts help identify isolated or over-linked resources."
 msgstr ""
-"Bounded pagination کے ساتھ local saved-content graph browse کریں۔ Inbound اور"
-" outbound counts isolated یا over-linked resources شناخت کرنے میں مدد کرتے "
-"ہیں۔"
+"Bounded pagination کے ساتھ local saved-content graph browse کریں۔ Inbound "
+"اور outbound counts isolated یا over-linked resources شناخت کرنے میں مدد "
+"کرتے ہیں۔"
 
 #: src/Admin/AdminController.php:337
 msgid "Building a bounded content plan…"
@@ -1914,7 +1932,9 @@ msgstr "Bounded content plan بنایا جا رہا ہے…"
 
 #: data/commerce-platforms.php:422
 msgid "Bulgarian comparison channel in the Heureka Group; local feed rules apply."
-msgstr "Heureka Group کا Bulgarian comparison channel; local feed rules لاگو ہوتے ہیں۔"
+msgstr ""
+"Heureka Group کا Bulgarian comparison channel; local feed rules لاگو ہوتے "
+"ہیں۔"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:302
 #, python-format
@@ -1978,12 +1998,12 @@ msgstr "Bundled اور complete"
 
 #: src/Admin/SeoEditorController.php:787
 msgid ""
-"Bundled developer docs cover REST, PHP Surfaces, metadata projection, schema,"
-" social templates, language, analysis adapters and sitemap examples."
+"Bundled developer docs cover REST, PHP Surfaces, metadata projection, "
+"schema, social templates, language, analysis adapters and sitemap examples."
 msgstr ""
 "Bundled developer docs REST, PHP Surfaces, metadata projection, schema, "
-"social templates, language, analysis adapters اور sitemap examples cover کرتے"
-" ہیں۔"
+"social templates, language, analysis adapters اور sitemap examples cover "
+"کرتے ہیں۔"
 
 #: src/Admin/SeoEditorController.php:623
 msgid ""
@@ -2068,9 +2088,11 @@ msgstr "کینونیکل عوامی پیج"
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:40
 msgid ""
-"Canonical runtime is yablonsky-seo; an old inactive folder is only a cleanup "
-"item."
-msgstr "Canonical runtime yablonsky-seo ہے; پرانا inactive folder صرف cleanup item ہے۔"
+"Canonical runtime is yablonsky-seo; an old inactive folder is only a cleanup"
+" item."
+msgstr ""
+"Canonical runtime yablonsky-seo ہے; پرانا inactive folder صرف cleanup item "
+"ہے۔"
 
 #: src/Visibility/ReadinessAudit.php:169
 msgid ""
@@ -2082,8 +2104,8 @@ msgstr ""
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:512
 msgid ""
-"Canonical sitemap entries can advertise their Markdown alternate and covering"
-" llms.txt through the experimental namespaced agent extension."
+"Canonical sitemap entries can advertise their Markdown alternate and "
+"covering llms.txt through the experimental namespaced agent extension."
 msgstr ""
 "Canonical sitemap entries experimental namespaced agent extension کے ذریعے "
 "اپنا Markdown alternate اور covering llms.txt advertise کر سکتے ہیں۔"
@@ -2126,7 +2148,8 @@ msgid ""
 "YSEO stores one local rollback snapshot of the current configuration."
 msgstr ""
 "Yablonsky SEO settings JSON file منتخب کریں۔ Portable fields apply کرنے سے "
-"پہلے YSEO current configuration کا ایک local rollback snapshot store کرتا ہے۔"
+"پہلے YSEO current configuration کا ایک local rollback snapshot store کرتا "
+"ہے۔"
 
 #: src/AI/Content/ContentPlannerService.php:32
 msgid "Choose a valid target language for the content plan."
@@ -2210,19 +2233,6 @@ msgstr "SEO inspector بند کریں"
 msgid "Cloudflare crawler interoperability"
 msgstr "Cloudflare کرالر انٹرآپریبلٹی"
 
-#: src/Admin/SeoEditorController.php:616
-msgid ""
-"Cloudflare edge evidence is visible on this admin request. When Search is "
-"allowed and Training is disallowed, use Cloudflare Disallow AI Training. On "
-"pages with ads, Training=Block or Block can also block mixed-use Googlebot, "
-"Bingbot and Applebot and affect ordinary search crawling."
-msgstr ""
-"اس admin request پر Cloudflare edge evidence دکھائی دے رہا ہے۔ جب Search "
-"allowed اور Training disallowed ہو, Cloudflare Disallow AI Training استعمال "
-"کریں۔ Ads والے pages پر Training=Block یا Block mixed-use Googlebot, Bingbot "
-"اور Applebot کو بھی block کر سکتا ہے اور ordinary search crawling متاثر کر "
-"سکتا ہے۔"
-
 #: src/Visibility/ReadinessAudit.php:215
 msgid ""
 "Cloudflare is visible on this request. YSEO can audit local intent, but "
@@ -2256,8 +2266,8 @@ msgid ""
 "Commerce catalogs support scheduled product data feeds; account and market "
 "rules still apply."
 msgstr ""
-"Commerce catalogs scheduled product data feeds support کرتے ہیں; account اور "
-"market rules پھر بھی لاگو ہوتے ہیں۔"
+"Commerce catalogs scheduled product data feeds support کرتے ہیں; account اور"
+" market rules پھر بھی لاگو ہوتے ہیں۔"
 
 #: src/Discovery/views/commerce-world-map.php:4
 msgid "Commerce compatibility world map"
@@ -2286,20 +2296,20 @@ msgstr "مختصر ساخت رہنمائی"
 #: src/Integrations/SiteKit/SearchPerformanceController.php:737
 msgid ""
 "Compact visual ranking from the same bounded Search Console sample shown "
-"below. Bars are relative inside each card, and each card keeps its metric on "
-"a separate scale."
+"below. Bars are relative inside each card, and each card keeps its metric on"
+" a separate scale."
 msgstr ""
-"نیچے دکھائے گئے اسی bounded Search Console sample سے compact visual ranking۔ "
-"Bars ہر card کے اندر relative ہیں اور ہر card اپنا metric الگ scale پر رکھتا "
-"ہے۔"
+"نیچے دکھائے گئے اسی bounded Search Console sample سے compact visual ranking۔"
+" Bars ہر card کے اندر relative ہیں اور ہر card اپنا metric الگ scale پر "
+"رکھتا ہے۔"
 
 #: data/commerce-platforms.php:224
 msgid ""
-"Comparison channel in the UK and Nordics; validate its current merchant feed "
-"contract."
+"Comparison channel in the UK and Nordics; validate its current merchant feed"
+" contract."
 msgstr ""
-"UK اور Nordics کا comparison channel; current merchant feed contract validate"
-" کریں۔"
+"UK اور Nordics کا comparison channel; current merchant feed contract "
+"validate کریں۔"
 
 #: src/Admin/AdminController.php:787
 msgid "Competing provider remains public"
@@ -2325,8 +2335,8 @@ msgid ""
 "Complete this in SEO Settings to strengthen site-level search and schema "
 "identity."
 msgstr ""
-"Site-level search اور schema identity مضبوط کرنے کے لیے اسے SEO Settings میں "
-"مکمل کریں۔"
+"Site-level search اور schema identity مضبوط کرنے کے لیے اسے SEO Settings میں"
+" مکمل کریں۔"
 
 #: src/Admin/AdminController.php:648
 msgid "Concise paragraphs with enough context"
@@ -2361,8 +2371,8 @@ msgid ""
 "Conflicts: %1$d · imported %2$d · verified %3$d · public takeover remains "
 "locked."
 msgstr ""
-"Conflicts: %1$d · imported %2$d · verified %3$d · public takeover ابھی locked"
-" ہے۔"
+"Conflicts: %1$d · imported %2$d · verified %3$d · public takeover ابھی "
+"locked ہے۔"
 
 #: src/Admin/AdminController.php:617
 msgid "Connect Yablonsky AI"
@@ -2404,8 +2414,8 @@ msgid ""
 "Connect and verify Yablonsky AI in SEO Settings before requesting remote "
 "drafts."
 msgstr ""
-"Remote drafts request کرنے سے پہلے SEO Settings میں Yablonsky AI connect اور "
-"verify کریں۔"
+"Remote drafts request کرنے سے پہلے SEO Settings میں Yablonsky AI connect اور"
+" verify کریں۔"
 
 #: src/Admin/SeoEditorController.php:1076
 msgid "Connect and verify Yablonsky AI in SEO Settings to enable content assistance."
@@ -2423,8 +2433,8 @@ msgid ""
 "Connect and verify a Yablonsky AI User API key before requesting site setup "
 "suggestions."
 msgstr ""
-"Site setup suggestions request کرنے سے پہلے Yablonsky AI User API key connect"
-" اور verify کریں۔"
+"Site setup suggestions request کرنے سے پہلے Yablonsky AI User API key "
+"connect اور verify کریں۔"
 
 #: src/Admin/SeoEditorController.php:136
 msgid ""
@@ -2447,16 +2457,16 @@ msgid ""
 "Connect once, choose the account context, then use AI only where you "
 "explicitly request it."
 msgstr ""
-"ایک بار connect کریں, account context منتخب کریں, پھر AI کا استعمال صرف وہیں "
-"کریں جہاں آپ واضح طور پر request کریں۔"
+"ایک بار connect کریں, account context منتخب کریں, پھر AI کا استعمال صرف وہیں"
+" کریں جہاں آپ واضح طور پر request کریں۔"
 
 #: src/Admin/AdminController.php:378
 msgid ""
 "Connect your Yablonsky AI User API key in SEO Settings. Remote compute runs "
 "only on explicit AI actions or configured bounded jobs."
 msgstr ""
-"SEO Settings میں اپنی Yablonsky AI User API key connect کریں۔ Remote compute "
-"صرف explicit AI actions یا configured bounded jobs پر چلتا ہے۔"
+"SEO Settings میں اپنی Yablonsky AI User API key connect کریں۔ Remote compute"
+" صرف explicit AI actions یا configured bounded jobs پر چلتا ہے۔"
 
 #: src/Admin/AdminController.php:725
 #: src/Integrations/SiteKit/SearchPerformanceController.php:537
@@ -2483,8 +2493,8 @@ msgid ""
 "Connection evidence is cached locally. Testing is performed only when you "
 "explicitly request it."
 msgstr ""
-"Connection evidence locally cached ہے۔ Testing صرف تب ہوتی ہے جب آپ واضح طور "
-"پر request کریں۔"
+"Connection evidence locally cached ہے۔ Testing صرف تب ہوتی ہے جب آپ واضح طور"
+" پر request کریں۔"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:156
 msgid "Connection notes"
@@ -2514,8 +2524,8 @@ msgstr ""
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:221
 msgid ""
-"Consider using the focus keyphrase naturally in the meta description when it "
-"accurately reflects the page."
+"Consider using the focus keyphrase naturally in the meta description when it"
+" accurately reflects the page."
 msgstr ""
 "اگر page کو درست reflect کرتا ہو تو meta description میں focus keyphrase کا "
 "قدرتی استعمال کرنے پر غور کریں۔"
@@ -2591,24 +2601,24 @@ msgid ""
 "Control low-level WordPress SEO surfaces separately from post-specific "
 "metadata."
 msgstr ""
-"Low-level WordPress SEO surfaces کو post-specific metadata سے الگ کنٹرول شدہ "
-"کریں۔"
+"Low-level WordPress SEO surfaces کو post-specific metadata سے الگ کنٹرول شدہ"
+" کریں۔"
 
 #: src/Admin/SeoEditorController.php:529
 msgid ""
-"Control the title, description and image used when the homepage is shared on "
-"Facebook, X and other Open Graph consumers."
+"Control the title, description and image used when the homepage is shared on"
+" Facebook, X and other Open Graph consumers."
 msgstr ""
 "Homepage share ہونے پر Facebook, X اور دیگر Open Graph consumers کے لیے "
 "title, description اور image کنٹرول شدہ کریں۔"
 
 #: src/Admin/SeoEditorController.php:512
 msgid ""
-"Controls the human-visible title for WordPress post-format archives when the "
-"theme exposes them."
+"Controls the human-visible title for WordPress post-format archives when the"
+" theme exposes them."
 msgstr ""
-"جب theme انہیں expose کرے تب WordPress post-format archives کے human-visible "
-"title کو کنٹرول شدہ کرتا ہے۔"
+"جب theme انہیں expose کرے تب WordPress post-format archives کے human-visible"
+" title کو کنٹرول شدہ کرتا ہے۔"
 
 #: src/Discovery/DiscoveryAdminController.php:45
 msgid "Copied"
@@ -2678,8 +2688,8 @@ msgstr "کور فال بیک · ٹیکسانومی رکنیت"
 
 #: src/Discovery/DiscoveryAdminController.php:163
 msgid ""
-"Core fields required by the canonical preset stay locked. Optional fields can"
-" be removed to keep the feed smaller."
+"Core fields required by the canonical preset stay locked. Optional fields "
+"can be removed to keep the feed smaller."
 msgstr ""
 "Canonical preset کے لیے ضروری core fields locked رہتے ہیں۔ Feed چھوٹا رکھنے "
 "کے لیے optional fields ہٹائے جا سکتے ہیں۔"
@@ -2746,13 +2756,13 @@ msgstr "Verified rollback anchor بنائیں, پھر Yoast کو live رکھتے
 
 #: src/Admin/AdminController.php:757
 msgid ""
-"Create plain or REGEX redirects, choose 301/302/307/410/451, import or export"
-" Yoast-compatible CSV, and keep automatically created move redirects in one "
-"indexed inventory."
+"Create plain or REGEX redirects, choose 301/302/307/410/451, import or "
+"export Yoast-compatible CSV, and keep automatically created move redirects "
+"in one indexed inventory."
 msgstr ""
 "Plain یا REGEX redirects بنائیں, 301/302/307/410/451 منتخب کریں, Yoast-"
-"compatible CSV import/export کریں اور automatically created move redirects کو"
-" ایک indexed inventory میں رکھیں۔"
+"compatible CSV import/export کریں اور automatically created move redirects "
+"کو ایک indexed inventory میں رکھیں۔"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:217
 msgid "Create redirect"
@@ -2836,12 +2846,14 @@ msgstr "Current step: verified rollback backup بنائیں۔"
 
 #: src/Admin/AdminController.php:1234
 msgid "Current step: import to shadow storage. Public SEO remains with Yoast."
-msgstr "Current step: shadow storage میں import کریں۔ Public SEO Yoast کے پاس رہتا ہے۔"
+msgstr ""
+"Current step: shadow storage میں import کریں۔ Public SEO Yoast کے پاس رہتا "
+"ہے۔"
 
 #: src/Admin/AdminController.php:1223
 msgid ""
-"Current step: review the result, then choose whether to take over public SEO "
-"authority."
+"Current step: review the result, then choose whether to take over public SEO"
+" authority."
 msgstr ""
 "Current step: result review کریں, پھر طے کریں کہ public SEO authority "
 "سنبھالنی ہے یا نہیں۔"
@@ -2877,8 +2889,8 @@ msgstr "اپنی XML feed specification والی Czech comparison service۔"
 #: data/commerce-platforms.php:381
 msgid "Czech price-comparison channel; merchant feed onboarding needs mapping."
 msgstr ""
-"Czech price-comparison channel; merchant feed onboarding کے لیے mapping ضروری"
-" ہے۔"
+"Czech price-comparison channel; merchant feed onboarding کے لیے mapping "
+"ضروری ہے۔"
 
 #: src/Discovery/DiscoveryAdminController.php:159
 msgid "Daily"
@@ -2923,8 +2935,8 @@ msgstr "اعلان شدہ"
 
 #: src/Admin/AdminController.php:587
 msgid ""
-"Dedicated titles, descriptions and image URLs are available per resource with"
-" safe fallbacks."
+"Dedicated titles, descriptions and image URLs are available per resource "
+"with safe fallbacks."
 msgstr ""
 "ہر resource کے لیے dedicated titles, descriptions اور image URLs محفوظ "
 "fallbacks کے ساتھ دستیاب ہیں۔"
@@ -2948,8 +2960,8 @@ msgstr "ڈیفالٹ — ویب پیج"
 #: src/Admin/SeoEditorController.php:333
 msgid "Define who the site represents and who currently owns public SEO output."
 msgstr ""
-"متعین کریں کہ site کس کا نمائندگی کرتی ہے اور public SEO output ابھی کون own "
-"کرتا ہے۔"
+"متعین کریں کہ site کس کا نمائندگی کرتی ہے اور public SEO output ابھی کون own"
+" کرتا ہے۔"
 
 #: src/SEO/Redirects/RedirectAdminController.php:240
 msgid "Delete"
@@ -3070,13 +3082,13 @@ msgstr "انتظار"
 
 #: src/Admin/SeoEditorController.php:609
 msgid ""
-"Starts inactive. Existing named robots.txt blocks retain priority; Yablonsky "
-"SEO preserves them and leaves external provider/CDN settings under their "
+"Starts inactive. Existing named robots.txt blocks retain priority; Yablonsky"
+" SEO preserves them and leaves external provider/CDN settings under their "
 "existing authority."
 msgstr ""
 "Inactive شروع ہوتا ہے۔ Existing named robots.txt blocks priority رکھتے ہیں; "
-"Yablonsky SEO انہیں preserve کرتا ہے اور external provider/CDN settings کو ان"
-" کی existing authority کے تحت چھوڑتا ہے۔"
+"Yablonsky SEO انہیں preserve کرتا ہے اور external provider/CDN settings کو "
+"ان کی existing authority کے تحت چھوڑتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:611 src/Admin/SeoEditorController.php:613
 #: src/Admin/SeoEditorController.php:614
@@ -3135,8 +3147,8 @@ msgstr "Yablonsky AI سے SEO title draft کریں"
 
 #: src/Admin/SeoEditorController.php:351
 msgid ""
-"Draft identity fields that are ready for completion from saved site evidence."
-" Suggestions stay in this form until you review and save them."
+"Draft identity fields that are ready for completion from saved site "
+"evidence. Suggestions stay in this form until you review and save them."
 msgstr ""
 "Saved site evidence سے completion کے لیے ready identity fields draft کریں۔ "
 "Suggestions review اور save کرنے تک اسی form میں رہتے ہیں۔"
@@ -3160,8 +3172,8 @@ msgstr "Yablonsky AI سے meta description draft کریں"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:158
 msgid ""
-"Draft metadata for fields ready for completion on the visible page in bounded"
-" batches of five. Saving remains editor-controlled."
+"Draft metadata for fields ready for completion on the visible page in "
+"bounded batches of five. Saving remains editor-controlled."
 msgstr ""
 "Visible page پر completion کے لیے ready fields کا metadata پانچ-پانچ کے "
 "bounded batches میں draft کریں۔ Saving editor-controlled رہتی ہے۔"
@@ -3334,8 +3346,8 @@ msgstr "Native signals enable کریں"
 #: src/Discovery/DiscoverySettings.php:101
 msgid "Enable only when author pages are meaningful standalone search destinations."
 msgstr ""
-"صرف تب enable کریں جب author pages meaningful standalone search destinations "
-"ہوں۔"
+"صرف تب enable کریں جب author pages meaningful standalone search destinations"
+" ہوں۔"
 
 #: src/SEO/Redirects/RedirectAdminController.php:224
 msgid "Enable selected"
@@ -3458,8 +3470,8 @@ msgstr "ثبوت کا منظر · ری ڈائریکٹس الگ رہتے ہیں"
 #: src/Analysis/ContentOptimizationAnalyzer.php:246
 #, python-format
 msgid ""
-"Exact keyphrase evidence: %1$d occurrence(s), about %2$s%% of content words. "
-"Treat this as a topical and repetition guardrail; ranking outcomes remain "
+"Exact keyphrase evidence: %1$d occurrence(s), about %2$s%% of content words."
+" Treat this as a topical and repetition guardrail; ranking outcomes remain "
 "external."
 msgstr ""
 "Exact keyphrase evidence: %1$d occurrence(s), content words کا تقریباً "
@@ -3488,8 +3500,8 @@ msgstr "Google News sitemap سے exclude کریں"
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:128
 msgid ""
-"Exclude low-value archives while robots indexability stays unchanged. System "
-"and service routes remain hard-excluded before this layer."
+"Exclude low-value archives while robots indexability stays unchanged. System"
+" and service routes remain hard-excluded before this layer."
 msgstr ""
 "Low-value archives exclude کریں جبکہ robots indexability غیر تبدیل شدہ رہے۔ "
 "System اور service routes اس layer سے پہلے hard-excluded رہتے ہیں۔"
@@ -3652,8 +3664,8 @@ msgid ""
 "eligible authoritative government and health sites."
 msgstr ""
 "FAQPage واضح طور پر selected ہے اور visible FAQ content سے match کرتا ہے۔ "
-"Semantic accuracy کے لیے رکھیں; Google Search rich-result visibility eligible"
-" authoritative government اور health sites تک محدود ہے۔"
+"Semantic accuracy کے لیے رکھیں; Google Search rich-result visibility "
+"eligible authoritative government اور health sites تک محدود ہے۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:460
 msgid ""
@@ -3816,8 +3828,8 @@ msgstr ""
 
 #: src/Analysis/ReadabilityAnalyzer.php:143
 msgid ""
-"For longer content, consider headings and lists where they genuinely improve "
-"scanning. Keep them purposeful and reader-led."
+"For longer content, consider headings and lists where they genuinely improve"
+" scanning. Keep them purposeful and reader-led."
 msgstr ""
 "Longer content کے لیے headings اور lists پر غور کریں جہاں وہ حقیقت میں "
 "scanning بہتر کریں۔ انہیں purposeful اور reader-led رکھیں۔"
@@ -3825,22 +3837,22 @@ msgstr ""
 #: src/SEO/Redirects/RedirectAdminController.php:184
 msgid ""
 "Format: Origin,Target,Type,Format,Language. Language is optional on import "
-"and defaults to any for backward compatibility. Compatible status codes: 301,"
-" 302, 307, 410, 451. Import is bounded to 1000 rows per operation; export "
-"includes the complete redirect inventory."
+"and defaults to any for backward compatibility. Compatible status codes: "
+"301, 302, 307, 410, 451. Import is bounded to 1000 rows per operation; "
+"export includes the complete redirect inventory."
 msgstr ""
 "Format: Origin,Target,Type,Format,Language۔ Import پر Language optional ہے "
 "اور backward compatibility کے لیے any default ہوتا ہے۔ Compatible status "
-"codes: 301, 302, 307, 410, 451۔ Import فی operation 1000 rows تک bounded ہے; "
-"export complete redirect inventory شامل کرتا ہے۔"
+"codes: 301, 302, 307, 410, 451۔ Import فی operation 1000 rows تک bounded ہے;"
+" export complete redirect inventory شامل کرتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:614
 msgid ""
 "Foundation-model training/data use, kept independent from search discovery "
 "and agents."
 msgstr ""
-"Foundation-model training/data use, search discovery اور agents سے آزاد رکھا "
-"گیا۔"
+"Foundation-model training/data use, search discovery اور agents سے آزاد رکھا"
+" گیا۔"
 
 #: data/commerce-platforms.php:192
 msgid ""
@@ -3901,12 +3913,12 @@ msgstr "GEO"
 #: src/Admin/SeoEditorController.php:1085
 msgid ""
 "GEO checks identity, structured context, evidence paths, image semantics, "
-"machine-readable alternates and discoverability. Citation and indexing status"
-" remain external evidence."
+"machine-readable alternates and discoverability. Citation and indexing "
+"status remain external evidence."
 msgstr ""
 "GEO identity, structured context, evidence paths, image semantics, machine-"
-"readable alternates اور discoverability check کرتا ہے۔ Citation اور indexing "
-"status external evidence رہتے ہیں۔"
+"readable alternates اور discoverability check کرتا ہے۔ Citation اور indexing"
+" status external evidence رہتے ہیں۔"
 
 #: src/Discovery/DiscoveryAdminController.php:173
 msgid "GEO compatibility"
@@ -3923,8 +3935,8 @@ msgstr "جنریٹ کریں"
 #: src/Admin/SeoEditorController.php:1074
 msgid ""
 "Generate a concise summary or practical optimization guidance in the proven "
-"resource language. Results remain review-only; WordPress content changes only"
-" after editor action."
+"resource language. Results remain review-only; WordPress content changes "
+"only after editor action."
 msgstr ""
 "Proven resource language میں concise summary یا practical optimization "
 "guidance generate کریں۔ Results review-only رہتے ہیں; WordPress content صرف "
@@ -3943,8 +3955,8 @@ msgid ""
 msgstr ""
 "Editorial image generate کریں, WordPress Media Library میں copy کریں, پھر "
 "Update سے پہلے review کریں۔ YSEO saved URL کو Open Graph, X/Twitter اور "
-"structured-data primary image signals کے لیے استعمال کرتا ہے۔ Search engines "
-"پھر بھی دوسری image منتخب سکتے ہیں۔"
+"structured-data primary image signals کے لیے استعمال کرتا ہے۔ Search engines"
+" پھر بھی دوسری image منتخب سکتے ہیں۔"
 
 #: src/Admin/AdminController.php:623
 msgid "Generate bounded content plan"
@@ -3990,8 +4002,8 @@ msgstr "جنریٹو انجن بہتری"
 #: data/commerce-platforms.php:171
 msgid "German price-comparison channel; merchant feed requirements need mapping."
 msgstr ""
-"German price-comparison channel; merchant feed requirements کی mapping ضروری "
-"ہے۔"
+"German price-comparison channel; merchant feed requirements کی mapping ضروری"
+" ہے۔"
 
 #: src/Integrations/WordPress/AbilitiesController.php:43
 msgid "Get resource SEO"
@@ -4048,8 +4060,8 @@ msgstr "اچھے نتائج"
 #: data/commerce-platforms.php:34
 msgid "Google Merchant Center catalogs can be imported with Microsoft Google Import."
 msgstr ""
-"Google Merchant Center catalogs Microsoft Google Import سے import کیے جا سکتے"
-" ہیں۔"
+"Google Merchant Center catalogs Microsoft Google Import سے import کیے جا "
+"سکتے ہیں۔"
 
 #: src/Visibility/ReadinessAudit.php:78
 msgid "Google Preferred Source helper"
@@ -4061,11 +4073,11 @@ msgstr "Google Preferred Sources"
 
 #: src/Admin/SeoEditorController.php:1134
 msgid ""
-"Google Search rich results are limited to eligible well-known government and "
-"health sites."
+"Google Search rich results are limited to eligible well-known government and"
+" health sites."
 msgstr ""
-"Google Search rich results eligible well-known government اور health sites تک"
-" محدود ہیں۔"
+"Google Search rich results eligible well-known government اور health sites "
+"تک محدود ہیں۔"
 
 #: src/Admin/SeoEditorController.php:1133
 msgid "Google Search: phasing out · Fact Check Explorer: supported"
@@ -4085,8 +4097,8 @@ msgstr "ہیڈر دوبارہ لکھا گیا"
 
 #: src/Visibility/ReadinessAudit.php:165
 msgid ""
-"HTML remains the canonical machine-readable page. Enable Markdown alternates "
-"only if you want an additional agent-oriented representation."
+"HTML remains the canonical machine-readable page. Enable Markdown alternates"
+" only if you want an additional agent-oriented representation."
 msgstr ""
 "HTML canonical machine-readable page رہتا ہے۔ Markdown alternates صرف تب "
 "enable کریں جب آپ کو additional agent-oriented representation چاہیے۔"
@@ -4117,11 +4129,11 @@ msgstr "عنوان ساخت"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:539
 msgid ""
-"Headings, short paragraphs, lists and tables can make visible content easier "
-"to parse without changing its meaning."
+"Headings, short paragraphs, lists and tables can make visible content easier"
+" to parse without changing its meaning."
 msgstr ""
-"Headings, short paragraphs, lists اور tables visible content کو meaning بدلے "
-"بغیر parse کرنا آسان بنا سکتے ہیں۔"
+"Headings, short paragraphs, lists اور tables visible content کو meaning بدلے"
+" بغیر parse کرنا آسان بنا سکتے ہیں۔"
 
 #: src/Admin/AdminController.php:689
 msgid "Headless SEO"
@@ -4220,8 +4232,8 @@ msgstr "فی گھنٹہ"
 #: src/Integrations/SiteKit/SearchPerformanceController.php:140
 msgid "How Search Performance collects and separates local and external evidence."
 msgstr ""
-"Search Performance local اور external evidence کیسے collect اور separate کرتا"
-" ہے۔"
+"Search Performance local اور external evidence کیسے collect اور separate "
+"کرتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:618
 msgid "How the agent surface fits together"
@@ -4265,8 +4277,8 @@ msgstr "شناخت"
 
 #: src/SEO/Local/LocalSeoController.php:96
 msgid ""
-"Customer-facing physical locations use this section. Other sites can leave it"
-" empty while ordinary site SEO remains complete."
+"Customer-facing physical locations use this section. Other sites can leave "
+"it empty while ordinary site SEO remains complete."
 msgstr ""
 "Customer-facing physical locations یہ section استعمال کرتی ہیں۔ دیگر sites "
 "اسے خالی چھوڑ سکتی ہیں جبکہ ordinary site SEO complete رہتا ہے۔"
@@ -4289,8 +4301,8 @@ msgstr "امیج بریف"
 
 #: src/Admin/SeoEditorController.php:1375
 msgid ""
-"Image generated and copied into the WordPress Media Library. Review it, then "
-"Update the post to save it as the preferred image."
+"Image generated and copied into the WordPress Media Library. Review it, then"
+" Update the post to save it as the preferred image."
 msgstr ""
 "Image generate ہو کر WordPress Media Library میں copy ہو گئی۔ Review کریں, "
 "پھر preferred image کے طور پر save کرنے کے لیے post Update کریں۔"
@@ -4399,8 +4411,8 @@ msgstr "شامل کریں"
 
 #: src/Admin/SeoEditorController.php:580
 msgid ""
-"Include direct-question headings as an optional positive AEO signal when they"
-" fit the content naturally."
+"Include direct-question headings as an optional positive AEO signal when "
+"they fit the content naturally."
 msgstr ""
 "Direct-question headings کو optional positive AEO signal کی طرح شامل کریں "
 "جہاں وہ content میں قدرتی fit ہوں۔"
@@ -4569,8 +4581,8 @@ msgid ""
 "Italian comparison channel operated by 7Pixel; merchant catalog rules are "
 "separate."
 msgstr ""
-"7Pixel کے ذریعے چلایا گیا Italian comparison channel; merchant catalog rules "
-"الگ ہیں۔"
+"7Pixel کے ذریعے چلایا گیا Italian comparison channel; merchant catalog rules"
+" الگ ہیں۔"
 
 #: src/Admin/AdminController.php:543
 msgid "JSON-LD schema"
@@ -4589,15 +4601,15 @@ msgid ""
 "Keep Search discovery, AI answers, user-directed agents and model training "
 "separate instead of treating every automated use as one switch."
 msgstr ""
-"Search discovery, AI answers, user-directed agents اور model training کو الگ "
-"رکھیں; ہر automated use کو ایک switch نہ سمجھیں۔"
+"Search discovery, AI answers, user-directed agents اور model training کو الگ"
+" رکھیں; ہر automated use کو ایک switch نہ سمجھیں۔"
 
 #: src/Admin/AdminController.php:879
 msgid ""
 "Keep Yoast active through metadata mirror, dry-run, rollback backup and "
-"shadow import. After the safety gates pass, WordPress.org policy requires the"
-" administrator to deactivate Yoast manually in Plugins before YSEO can become"
-" public authority."
+"shadow import. After the safety gates pass, WordPress.org policy requires "
+"the administrator to deactivate Yoast manually in Plugins before YSEO can "
+"become public authority."
 msgstr ""
 "Metadata mirror, dry-run, rollback backup اور shadow import کے دوران Yoast "
 "active رکھیں۔ Safety gates پاس ہونے کے بعد WordPress.org policy کے مطابق "
@@ -4610,8 +4622,8 @@ msgstr "Crawler output lean رکھیں"
 
 #: src/Admin/SeoEditorController.php:382
 msgid ""
-"Keep stable store-level policies attached to the Organization entity instead "
-"of repeating them across every product."
+"Keep stable store-level policies attached to the Organization entity instead"
+" of repeating them across every product."
 msgstr ""
 "Stable store-level policies کو Organization entity سے شامل کرے رکھیں, ہر "
 "product پر repeat نہ کریں۔"
@@ -4621,16 +4633,16 @@ msgid ""
 "Keep this page open. Work is bounded into small server steps and public SEO "
 "authority remains unchanged."
 msgstr ""
-"اس page کو کھلا رکھیں۔ Work چھوٹے server steps میں bounded ہے اور public SEO "
-"authority غیر تبدیل شدہ رہتی ہے۔"
+"اس page کو کھلا رکھیں۔ Work چھوٹے server steps میں bounded ہے اور public SEO"
+" authority غیر تبدیل شدہ رہتی ہے۔"
 
 #: src/Admin/AdminController.php:1156
 msgid ""
-"Keep this page open. YSEO is exporting and independently verifying a private "
-"rollback anchor."
+"Keep this page open. YSEO is exporting and independently verifying a private"
+" rollback anchor."
 msgstr ""
-"اس page کو کھلا رکھیں۔ YSEO private rollback anchor export اور independently "
-"verify کر رہا ہے۔"
+"اس page کو کھلا رکھیں۔ YSEO private rollback anchor export اور independently"
+" verify کر رہا ہے۔"
 
 #: src/Admin/AdminController.php:725
 msgid "Key saved · verify"
@@ -4730,8 +4742,8 @@ msgstr "زبان-باخبر ادارتی جائزہ"
 #: src/SEO/Redirects/RedirectAdminController.php:179
 msgid ""
 "Language-specific rules are used only when a multilingual request-language "
-"authority proves the current request language. Otherwise YSEO fails closed to"
-" Any language rules."
+"authority proves the current request language. Otherwise YSEO fails closed "
+"to Any language rules."
 msgstr ""
 "Language-specific rules صرف تب استعمال ہوتے ہیں جب multilingual request-"
 "language authority current request language کو prove کرے۔ ورنہ YSEO fail "
@@ -4743,19 +4755,19 @@ msgstr "زبانیں"
 
 #: data/commerce-platforms.php:779
 msgid ""
-"Large marketplace with a separate listings/catalog integration contract; use "
-"its dedicated integration instead of this Google XML URL."
+"Large marketplace with a separate listings/catalog integration contract; use"
+" its dedicated integration instead of this Google XML URL."
 msgstr ""
-"الگ listings/catalog integration contract والا بڑا marketplace; اس Google XML"
-" URL کے بجائے dedicated integration استعمال کریں۔"
+"الگ listings/catalog integration contract والا بڑا marketplace; اس Google "
+"XML URL کے بجائے dedicated integration استعمال کریں۔"
 
 #: data/commerce-platforms.php:328
 msgid ""
-"Large regional marketplace; listing/catalog APIs and integrators are separate"
-" from Google XML."
+"Large regional marketplace; listing/catalog APIs and integrators are "
+"separate from Google XML."
 msgstr ""
-"بڑا regional marketplace; listing/catalog APIs اور integrators Google XML سے "
-"الگ ہیں۔"
+"بڑا regional marketplace; listing/catalog APIs اور integrators Google XML سے"
+" الگ ہیں۔"
 
 #: src/Admin/AdminController.php:862
 msgid "Last XML generation"
@@ -4873,8 +4885,8 @@ msgid ""
 "Lithuanian comparison channel known to accept Google Merchant / Meta-style "
 "XML feeds."
 msgstr ""
-"Lithuanian comparison channel جسے Google Merchant / Meta-style XML feeds قبول"
-" کرنے کے لیے جانا جاتا ہے۔"
+"Lithuanian comparison channel جسے Google Merchant / Meta-style XML feeds "
+"قبول کرنے کے لیے جانا جاتا ہے۔"
 
 #: data/commerce-platforms.php:489
 msgid ""
@@ -4889,8 +4901,8 @@ msgid ""
 "Live analysis follows unsaved SEO and content changes. Update the post to "
 "publish them."
 msgstr ""
-"Live analysis unsaved SEO اور content changes کا پیروی کرتی ہے۔ Publish کرنے "
-"کے لیے post Update کریں۔"
+"Live analysis unsaved SEO اور content changes کا پیروی کرتی ہے۔ Publish کرنے"
+" کے لیے post Update کریں۔"
 
 #: src/Admin/SeoEditorController.php:1395
 msgid "Live analysis requires an analyzable resource."
@@ -4947,8 +4959,8 @@ msgstr "مقامی جواب جانچ"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:152
 msgid ""
-"Local daily aggregates are retained for up to 180 days. Choose a preset or an"
-" exact date range above; raw visitor logs stay outside this storage model."
+"Local daily aggregates are retained for up to 180 days. Choose a preset or "
+"an exact date range above; raw visitor logs stay outside this storage model."
 msgstr ""
 "Local daily aggregates زیادہ سے زیادہ 180 دنوں تک retain ہوتے ہیں۔ اوپر "
 "preset یا exact date range منتخب کریں; raw visitor logs اس storage model سے "
@@ -4977,8 +4989,8 @@ msgid ""
 "receive a language when an authoritative resource mapping is available."
 msgstr ""
 "Local landing-page rows proven یا detected content language دکھا سکتی ہیں "
-"کیونکہ انکے پاس WordPress resource ID ہوتا ہے۔ External search query samples "
-"کو language تب ملتا ہے جب authoritative resource mapping دستیاب ہو۔"
+"کیونکہ انکے پاس WordPress resource ID ہوتا ہے۔ External search query samples"
+" کو language تب ملتا ہے جب authoritative resource mapping دستیاب ہو۔"
 
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:102
 msgid ""
@@ -4990,8 +5002,8 @@ msgstr ""
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:90
 msgid ""
-"Local organic trends first; external search-engine metrics when an authorized"
-" connector is available."
+"Local organic trends first; external search-engine metrics when an "
+"authorized connector is available."
 msgstr ""
 "پہلے local organic trends; authorized connector دستیاب ہونے پر external "
 "search-engine metrics۔"
@@ -5024,8 +5036,8 @@ msgstr ""
 
 #: src/Admin/AdminController.php:864
 msgid ""
-"Locally sampled at most once every five minutes to avoid a database write on "
-"every crawler request."
+"Locally sampled at most once every five minutes to avoid a database write on"
+" every crawler request."
 msgstr ""
 "ہر crawler request پر database write سے بچنے کے لیے زیادہ سے زیادہ ہر پانچ "
 "منٹ میں locally sample کیا جاتا ہے۔"
@@ -5082,10 +5094,10 @@ msgstr "کم-value"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:158
 msgid ""
-"Low-value scanner churn expires automatically. If non-SEO storage crosses the"
-" soft cap, YSEO trims old low-value rows. A separate hard ceiling runs during"
-" live scanner traffic even when WP-Cron is delayed. SEO candidates remain "
-"protected by both guards."
+"Low-value scanner churn expires automatically. If non-SEO storage crosses "
+"the soft cap, YSEO trims old low-value rows. A separate hard ceiling runs "
+"during live scanner traffic even when WP-Cron is delayed. SEO candidates "
+"remain protected by both guards."
 msgstr ""
 "Low-value scanner churn خودکار expire ہوتا ہے۔ Non-SEO storage soft cap پار "
 "کرے تو YSEO پرانے low-value rows trim کرتا ہے۔ WP-Cron delayed ہونے پر بھی "
@@ -5140,8 +5152,8 @@ msgid ""
 "Major Latin American marketplace; catalog/listing API contract is separate "
 "from Google XML."
 msgstr ""
-"Major Latin American marketplace; catalog/listing API contract Google XML سے "
-"الگ ہے۔"
+"Major Latin American marketplace; catalog/listing API contract Google XML سے"
+" الگ ہے۔"
 
 #: data/commerce-platforms.php:138
 msgid ""
@@ -5181,9 +5193,9 @@ msgid ""
 "useful when a GTIN is unavailable or when a platform uses brand + MPN for "
 "product matching."
 msgstr ""
-"Manufacturer Part Number: manufacturer کے ذریعے دیا product identifier, GTIN "
-"دستیاب نہ ہونے پر یا platform product matching کے لیے brand + MPN استعمال کرے"
-" تب مفید۔"
+"Manufacturer Part Number: manufacturer کے ذریعے دیا product identifier, GTIN"
+" دستیاب نہ ہونے پر یا platform product matching کے لیے brand + MPN استعمال "
+"کرے تب مفید۔"
 
 #: src/Discovery/DiscoveryAdminController.php:176
 msgid "Map zoom"
@@ -5206,8 +5218,8 @@ msgid ""
 "Markdown alternates remain non-public while another SEO provider owns "
 "authority."
 msgstr ""
-"جب دوسرا SEO provider authority own کرتا ہے تب Markdown alternates non-public"
-" رہتے ہیں۔"
+"جب دوسرا SEO provider authority own کرتا ہے تب Markdown alternates non-"
+"public رہتے ہیں۔"
 
 #: src/Admin/SeoEditorController.php:649
 msgid ""
@@ -5245,9 +5257,9 @@ msgid ""
 "Material changes queue locally first and are sent later in bounded batches. "
 "Sitemap lastmod remains the durable pull-based freshness authority."
 msgstr ""
-"Material changes پہلے locally queue ہوتے ہیں اور بعد میں bounded batches میں "
-"بھیجے جاتے ہیں۔ Sitemap lastmod durable pull-based freshness authority رہتا "
-"ہے۔"
+"Material changes پہلے locally queue ہوتے ہیں اور بعد میں bounded batches میں"
+" بھیجے جاتے ہیں۔ Sitemap lastmod durable pull-based freshness authority رہتا"
+" ہے۔"
 
 #: src/Admin/AdminController.php:788
 msgid "Materialized membership ledger"
@@ -5314,15 +5326,17 @@ msgstr "میٹا ڈسکرپشن ڈسپلے مطابقت"
 #: src/Analysis/ContentOptimizationAnalyzer.php:204
 #, python-format
 msgid ""
-"Meta description is %d characters. Google adapts snippet length to the device"
-" and may truncate the displayed text."
+"Meta description is %d characters. Google adapts snippet length to the "
+"device and may truncate the displayed text."
 msgstr ""
 "Meta description %d characters کی ہے۔ Google device کے مطابق snippet length "
 "adapt کرتا ہے اور displayed text truncate کر سکتا ہے۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:200
 msgid "Provide an explicit description to activate description-length optimization."
-msgstr "Description-length optimization activate کرنے کے لیے explicit description دیں۔"
+msgstr ""
+"Description-length optimization activate کرنے کے لیے explicit description "
+"دیں۔"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:184
 msgid "Metadata fields"
@@ -5345,8 +5359,8 @@ msgid ""
 "Middle East price-comparison service; merchant feed onboarding should be "
 "validated."
 msgstr ""
-"Middle East price-comparison service; merchant feed onboarding validate کرنی "
-"چاہیے۔"
+"Middle East price-comparison service; merchant feed onboarding validate کرنی"
+" چاہیے۔"
 
 #: src/Admin/AdminController.php:878
 msgid "Migrate in Shadow mode before public takeover"
@@ -5482,8 +5496,8 @@ msgid ""
 "Move a reviewed Yablonsky SEO setup between sites while preserving reviewed "
 "settings."
 msgstr ""
-"Reviewed Yablonsky SEO setup کو reviewed settings preserve کرتے ہوئے sites کے"
-" درمیان move کریں۔"
+"Reviewed Yablonsky SEO setup کو reviewed settings preserve کرتے ہوئے sites "
+"کے درمیان move کریں۔"
 
 #: data/commerce-platforms.php:703
 msgid "Multichannel commerce network and feed/integration layer."
@@ -5518,8 +5532,8 @@ msgid ""
 "Native analytics above already reflect the selected dates. Refresh external "
 "evidence to request Search Console data for the same reporting window."
 msgstr ""
-"اوپر native analytics selected dates reflect کرتی ہے۔ اسی reporting window کے"
-" Search Console data کے لیے external evidence refresh کریں۔"
+"اوپر native analytics selected dates reflect کرتی ہے۔ اسی reporting window "
+"کے Search Console data کے لیے external evidence refresh کریں۔"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:102
 msgid "Native organic landing signals"
@@ -5527,8 +5541,8 @@ msgstr "نیٹو آرگینک لینڈنگ اشارہ"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:137
 msgid ""
-"Native organic landing signals above continue to work independently of Google"
-" Site Kit. Connect an authorized provider to add search-engine-side "
+"Native organic landing signals above continue to work independently of "
+"Google Site Kit. Connect an authorized provider to add search-engine-side "
 "impressions, queries, CTR and average position. Site Kit is supported today "
 "as a convenience bridge; the Search Performance architecture is provider-"
 "independent."
@@ -5542,8 +5556,8 @@ msgstr ""
 #: src/Integrations/SiteKit/SearchPerformanceController.php:348
 msgid ""
 "Native search signals start accumulating after this release observes real "
-"organic landing entrances. Historical Search Console evidence remains in its "
-"existing source and the local counter starts from observed traffic."
+"organic landing entrances. Historical Search Console evidence remains in its"
+" existing source and the local counter starts from observed traffic."
 msgstr ""
 "اس release کے real organic landing entrances observe کرنے کے بعد native "
 "search signals accumulate ہونا شروع ہوتے ہیں۔ Historical Search Console "
@@ -5633,11 +5647,12 @@ msgstr ""
 
 #: src/Analysis/InclusiveLanguageAnalyzer.php:76
 msgid ""
-"Inclusive-language analysis supports the bundled resource-language lexicons. "
-"This resource language currently reports its unsupported state explicitly."
+"Inclusive-language analysis supports the bundled resource-language lexicons."
+" This resource language currently reports its unsupported state explicitly."
 msgstr ""
 "Inclusive-language analysis bundled resource-language lexicons support کرتا "
-"ہے۔ یہ resource language ابھی اپنا unsupported state explicit report کرتی ہے۔"
+"ہے۔ یہ resource language ابھی اپنا unsupported state explicit report کرتی "
+"ہے۔"
 
 #: src/Discovery/DiscoveryAdminController.php:176
 #: src/Discovery/DiscoveryAdminController.php:177
@@ -5645,8 +5660,8 @@ msgid ""
 "Global channels remain available for this market under their own market "
 "rules. A country-specific channel will appear here when recorded."
 msgstr ""
-"Global channels اس market کے لیے اپنے market rules کے تحت available رہتے ہیں۔"
-" Record ہونے پر country-specific channel یہاں دکھائی دے گا۔"
+"Global channels اس market کے لیے اپنے market rules کے تحت available رہتے "
+"ہیں۔ Record ہونے پر country-specific channel یہاں دکھائی دے گا۔"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:674
 msgid "Daily trend rows will appear when the reporting window returns data."
@@ -5695,13 +5710,13 @@ msgid ""
 "Add external sameAs identity evidence for the owner or author when "
 "authoritative profiles are available."
 msgstr ""
-"Authoritative profiles دستیاب ہونے پر owner یا author کے لیے external sameAs "
-"identity evidence شامل کریں۔"
+"Authoritative profiles دستیاب ہونے پر owner یا author کے لیے external sameAs"
+" identity evidence شامل کریں۔"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:435
 msgid ""
-"Native local search signals remain active independently. Connect an external "
-"search provider when additional search-engine evidence is useful."
+"Native local search signals remain active independently. Connect an external"
+" search provider when additional search-engine evidence is useful."
 msgstr ""
 "Native local search signals independent active رہتے ہیں۔ Additional search-"
 "engine evidence مفید ہو تو external search provider connect کریں۔"
@@ -5712,11 +5727,11 @@ msgstr "پہلے publication event کے بعد feed publication events یہاں 
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:434
 msgid ""
-"A direct-question heading is optional. Use one for answer-oriented resources "
-"when it reads naturally."
+"A direct-question heading is optional. Use one for answer-oriented resources"
+" when it reads naturally."
 msgstr ""
-"Direct-question heading optional ہے۔ Answer-oriented resources میں تب استعمال"
-" کریں جب natural لگے۔"
+"Direct-question heading optional ہے۔ Answer-oriented resources میں تب "
+"استعمال کریں جب natural لگے۔"
 
 #: src/Admin/AdminController.php:653
 msgid "Answer text remains visible"
@@ -5727,22 +5742,24 @@ msgid ""
 "The bounded local candidate set is clear of high-confidence unused internal "
 "targets."
 msgstr ""
-"Bounded local candidate set high-confidence unused internal targets سے clear "
-"ہے۔"
+"Bounded local candidate set high-confidence unused internal targets سے clear"
+" ہے۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:502
 msgid ""
-"Inline content images are optional. Add them where they genuinely improve the"
-" page."
+"Inline content images are optional. Add them where they genuinely improve "
+"the page."
 msgstr ""
 "Inline content images optional ہیں۔ جہاں حقیقت میں page بہتر ہو وہاں شامل "
 "کریں۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:316
-msgid "Add internal links where they genuinely help readers navigate related content."
+msgid ""
+"Add internal links where they genuinely help readers navigate related "
+"content."
 msgstr ""
-"جہاں readers کو related content navigate کرنے میں مدد ملے وہاں internal links"
-" شامل کریں۔"
+"جہاں readers کو related content navigate کرنے میں مدد ملے وہاں internal "
+"links شامل کریں۔"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:71
 msgid "Select one or more languages"
@@ -5753,8 +5770,8 @@ msgid ""
 "Use a list or table when it genuinely improves the answer; prose remains "
 "appropriate elsewhere."
 msgstr ""
-"جہاں answer حقیقت میں بہتر ہو وہاں list یا table استعمال کریں; دیگر جگہ prose"
-" مناسب ہے۔"
+"جہاں answer حقیقت میں بہتر ہو وہاں list یا table استعمال کریں; دیگر جگہ "
+"prose مناسب ہے۔"
 
 #: src/SEO/Local/LocalSeoController.php:250
 msgid "Adjust the search to find matching locations."
@@ -5873,11 +5890,11 @@ msgstr "موجودہ عمل مقامی رہتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:677
 msgid ""
-"Activation, dashboard load, frontend rendering, sitemap generation, migration"
-" mirror and local content analysis stay local."
+"Activation, dashboard load, frontend rendering, sitemap generation, "
+"migration mirror and local content analysis stay local."
 msgstr ""
-"Activation, dashboard load, frontend rendering, sitemap generation, migration"
-" mirror اور local content analysis local رہتے ہیں۔"
+"Activation, dashboard load, frontend rendering, sitemap generation, "
+"migration mirror اور local content analysis local رہتے ہیں۔"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:768
 msgid "Reporting rows will appear when this window returns data."
@@ -6076,7 +6093,8 @@ msgstr "Current provider stack پر migration کی ضرورت نہیں ہے۔"
 msgid "Notify IndexNow when public resources materially change"
 msgstr "Public resources materially تبدیل کریں تو IndexNow کو notify کریں"
 
-#: src/Admin/AdminController.php:718 src/Discovery/DiscoveryAdminController.php:145
+#: src/Admin/AdminController.php:718
+#: src/Discovery/DiscoveryAdminController.php:145
 msgid "OFF"
 msgstr "بند"
 
@@ -6132,8 +6150,8 @@ msgid ""
 "Official Kelkoo documentation supports reusing an existing Google Shopping "
 "feed, ideally as XML."
 msgstr ""
-"Official Kelkoo documentation existing Google Shopping feed کو reuse کرنے کا "
-"support کرتا ہے, ideally XML کے طور پر۔"
+"Official Kelkoo documentation existing Google Shopping feed کو reuse کرنے کا"
+" support کرتا ہے, ideally XML کے طور پر۔"
 
 #: data/commerce-platforms.php:105
 msgid "Official developer docs directly support Google Merchant Product XML."
@@ -6147,12 +6165,12 @@ msgstr "سرکاری ماخذ"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:181
 msgid ""
-"Older stored paths are being reclassified in bounded background batches. New "
-"requests already use the current policy. Continue normal operation while the "
-"background pass completes."
+"Older stored paths are being reclassified in bounded background batches. New"
+" requests already use the current policy. Continue normal operation while "
+"the background pass completes."
 msgstr ""
-"Older stored paths bounded background batches میں reclassify ہو رہے ہیں۔ New "
-"requests پہلے سے current policy استعمال کرتے ہیں۔ Background pass complete "
+"Older stored paths bounded background batches میں reclassify ہو رہے ہیں۔ New"
+" requests پہلے سے current policy استعمال کرتے ہیں۔ Background pass complete "
 "ہوتے وقت normal operation جاری رکھیں۔"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:203
@@ -6166,12 +6184,13 @@ msgstr "سب سے پرانی ترمیم"
 #: src/Admin/AdminController.php:622
 msgid ""
 "On explicit request, YSEO sends a bounded sample of recent titles/excerpts "
-"plus site identity to Yablonsky AI. It returns up to eight ideas for review; "
-"draft creation and publishing remain editor-controlled."
+"plus site identity to Yablonsky AI. It returns up to eight ideas for review;"
+" draft creation and publishing remain editor-controlled."
 msgstr ""
 "Explicit request پر YSEO recent titles/excerpts کا bounded sample اور site "
-"identity Yablonsky AI کو بھیجتا ہے۔ یہ review کے لیے زیادہ سے زیادہ آٹھ ideas"
-" واپس کرتا ہے; draft creation اور publishing editor-controlled رہتے ہیں۔"
+"identity Yablonsky AI کو بھیجتا ہے۔ یہ review کے لیے زیادہ سے زیادہ آٹھ "
+"ideas واپس کرتا ہے; draft creation اور publishing editor-controlled رہتے "
+"ہیں۔"
 
 #: src/SEO/Local/LocalSeoController.php:379
 msgid ""
@@ -6193,8 +6212,8 @@ msgstr "ایک intent model, provider-specific adapters"
 
 #: src/Migration/Diagnostics/MigrationConflictInspector.php:53
 msgid ""
-"One or more bounded migration conflicts have field-level evidence. Review the"
-" listed locators before retrying shadow import."
+"One or more bounded migration conflicts have field-level evidence. Review "
+"the listed locators before retrying shadow import."
 msgstr ""
 "ایک یا زیادہ bounded migration conflicts کے پاس field-level evidence ہے۔ "
 "Shadow import retry کرنے سے پہلے listed locators review کریں۔"
@@ -6217,8 +6236,8 @@ msgstr "صرف root llms.txt orientation file configured ہے۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:511
 msgid ""
-"Only the root llms.txt orientation is configured. Scoped indexes are optional"
-" for larger or strongly segmented sites."
+"Only the root llms.txt orientation is configured. Scoped indexes are "
+"optional for larger or strongly segmented sites."
 msgstr ""
 "صرف root llms.txt orientation configured ہے۔ Larger یا strongly segmented "
 "sites کے لیے scoped indexes optional ہیں۔"
@@ -6346,8 +6365,8 @@ msgid ""
 "Open any family to review or override its Open Graph and X defaults. AI "
 "drafts remain unsaved until you review and save this Settings form."
 msgstr ""
-"Open Graph اور X defaults review یا override کرنے کے لیے کوئی family کھولیں۔ "
-"AI drafts review اور اس Settings form کو save کرنے تک unsaved رہتے ہیں۔"
+"Open Graph اور X defaults review یا override کرنے کے لیے کوئی family کھولیں۔"
+" AI drafts review اور اس Settings form کو save کرنے تک unsaved رہتے ہیں۔"
 
 #: src/Admin/AdminController.php:743
 msgid ""
@@ -6355,9 +6374,9 @@ msgid ""
 "evidence links, image semantics, structure and discoverability for that "
 "specific resource."
 msgstr ""
-"اس specific resource کے entity context, corroboration, evidence links, image "
-"semantics, structure اور discoverability review کرنے کے لیے کوئی post, page "
-"یا product کھولیں۔"
+"اس specific resource کے entity context, corroboration, evidence links, image"
+" semantics, structure اور discoverability review کرنے کے لیے کوئی post, page"
+" یا product کھولیں۔"
 
 #: src/Admin/SeoEditorController.php:784
 msgid "Open capabilities"
@@ -6409,11 +6428,13 @@ msgstr "ابتدائی جواب ونڈو"
 
 #: src/Admin/AdminController.php:503
 msgid ""
-"Opening clarity, answerable sections, question structure, concise paragraphs,"
-" lists and tables. AEO works primarily inside each piece of content."
+"Opening clarity, answerable sections, question structure, concise "
+"paragraphs, lists and tables. AEO works primarily inside each piece of "
+"content."
 msgstr ""
-"Opening clarity, answerable sections, question structure, concise paragraphs,"
-" lists اور tables۔ AEO بنیادی طور پر ہر content piece کے اندر کام کرتا ہے۔"
+"Opening clarity, answerable sections, question structure, concise "
+"paragraphs, lists اور tables۔ AEO بنیادی طور پر ہر content piece کے اندر کام"
+" کرتا ہے۔"
 
 #: src/SEO/Local/LocalSeoController.php:379
 msgid "Opening hours"
@@ -6445,30 +6466,31 @@ msgstr "اختیاری"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:510
 msgid ""
-"Optional Markdown alternates are inactive. HTML remains fully usable; enable "
-"them when you want a dedicated agent-readable representation."
+"Optional Markdown alternates are inactive. HTML remains fully usable; enable"
+" them when you want a dedicated agent-readable representation."
 msgstr ""
 "Optional Markdown alternates inactive ہیں۔ HTML مکمل طور پر usable رہتا ہے; "
 "dedicated agent-readable representation چاہیے تو انہیں enable کریں۔"
 
 #: src/Admin/SeoEditorController.php:524
 msgid ""
-"Optional attributes: label for custom link text and class for one additional "
-"CSS class. Selection is completed by the reader on Google; ranking, Top "
+"Optional attributes: label for custom link text and class for one additional"
+" CSS class. Selection is completed by the reader on Google; ranking, Top "
 "Stories inclusion and AI visibility remain under external platform control."
 msgstr ""
 "Optional attributes: custom link text کے لیے label اور ایک additional CSS "
-"class کے لیے class۔ Selection reader Google پر complete کرتا ہے; ranking, Top"
-" Stories inclusion اور AI visibility external platform control میں رہتے ہیں۔"
+"class کے لیے class۔ Selection reader Google پر complete کرتا ہے; ranking, "
+"Top Stories inclusion اور AI visibility external platform control میں رہتے "
+"ہیں۔"
 
 #: src/Admin/SeoEditorController.php:517
 #, python-format
 msgid ""
-"Optional attribution. Supported: %%POSTLINK%%, %%BLOGLINK%%, %%AUTHORLINK%%, "
-"%%BLOGDESCLINK%%."
+"Optional attribution. Supported: %%POSTLINK%%, %%BLOGLINK%%, %%AUTHORLINK%%,"
+" %%BLOGDESCLINK%%."
 msgstr ""
-"Optional attribution۔ Supported: %%POSTLINK%%, %%BLOGLINK%%, %%AUTHORLINK%%, "
-"%%BLOGDESCLINK%%۔"
+"Optional attribution۔ Supported: %%POSTLINK%%, %%BLOGLINK%%, %%AUTHORLINK%%,"
+" %%BLOGDESCLINK%%۔"
 
 #: src/Discovery/DiscoveryAdminController.php:162
 msgid "Optional commerce fields"
@@ -6479,8 +6501,8 @@ msgid ""
 "Optional path-level indexes reduce how much of a large site an agent must "
 "inspect."
 msgstr ""
-"Optional path-level indexes بڑے site میں agent کو inspect کرنے کی ضرورت والا "
-"حصہ کم کرتے ہیں۔"
+"Optional path-level indexes بڑے site میں agent کو inspect کرنے کی ضرورت والا"
+" حصہ کم کرتے ہیں۔"
 
 #: src/SEO/Local/LocalSeoController.php:375
 msgid "Optional public shorthand such as €, €€ or €€€."
@@ -6507,8 +6529,8 @@ msgstr "آرگینک داخلے"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:102
 msgid ""
-"Organic entrances, search-engine mix and landing-page demand for the selected"
-" period."
+"Organic entrances, search-engine mix and landing-page demand for the "
+"selected period."
 msgstr ""
 "Selected period کے organic entrances, search-engine mix اور landing-page "
 "demand۔"
@@ -6728,8 +6750,8 @@ msgid ""
 "Paste a key, save settings, then return here to test the connection. Saving "
 "stays local; remote verification runs only when you test."
 msgstr ""
-"Key paste کریں, settings save کریں, پھر connection test کرنے یہاں واپس جائیں۔"
-" Saving local رہتی ہے; remote verification صرف test کرنے پر چلتا ہے۔"
+"Key paste کریں, settings save کریں, پھر connection test کرنے یہاں واپس "
+"جائیں۔ Saving local رہتی ہے; remote verification صرف test کرنے پر چلتا ہے۔"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:82
 #: src/SEO/NotFound/NotFoundAdminController.php:210
@@ -6738,8 +6760,8 @@ msgstr "راستہ"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:511
 msgid ""
-"Path-level llms.txt indexes can guide agents into resolvable site sections in"
-" addition to the root orientation file."
+"Path-level llms.txt indexes can guide agents into resolvable site sections "
+"in addition to the root orientation file."
 msgstr ""
 "Root orientation file کے علاوہ path-level llms.txt indexes agents کو "
 "resolvable site sections میں guide کر سکتے ہیں۔"
@@ -6806,11 +6828,11 @@ msgstr "شخص · تنظیم · سروس · SoftwareApplication"
 msgid ""
 "Person, Service and SoftwareApplication primary entities are optional. Mark "
 "access restricted only when the whole page is genuinely behind a paywall, "
-"meter or subscription; YSEO then emits page-level isAccessibleForFree=false. "
-"Entity data should match visible page content."
+"meter or subscription; YSEO then emits page-level isAccessibleForFree=false."
+" Entity data should match visible page content."
 msgstr ""
-"Person, Service اور SoftwareApplication primary entities optional ہیں۔ Access"
-" restricted صرف تب mark کریں جب مکمل page حقیقت میں paywall, meter یا "
+"Person, Service اور SoftwareApplication primary entities optional ہیں۔ "
+"Access restricted صرف تب mark کریں جب مکمل page حقیقت میں paywall, meter یا "
 "subscription کے پیچھے ہو; تب YSEO page-level isAccessibleForFree=false emit "
 "کرتا ہے۔ Entity data visible page content سے match ہونا چاہیے۔"
 
@@ -6879,8 +6901,8 @@ msgid ""
 "side controls; YSEO keeps those provider controls authoritative alongside "
 "robots.txt."
 msgstr ""
-"AI-generated search answers کے لیے policy intent۔ کچھ providers console-side "
-"controls استعمال کرتے ہیں; YSEO ان provider controls کو robots.txt کے ساتھ "
+"AI-generated search answers کے لیے policy intent۔ کچھ providers console-side"
+" controls استعمال کرتے ہیں; YSEO ان provider controls کو robots.txt کے ساتھ "
 "authoritative رکھتا ہے۔"
 
 #: src/Admin/AdminController.php:1791
@@ -6926,11 +6948,11 @@ msgstr "Portable settings imported۔ %d values بدلے۔"
 
 #: data/commerce-platforms.php:444
 msgid ""
-"Portuguese comparison/marketplace channel; merchant integration uses its own "
-"contract."
+"Portuguese comparison/marketplace channel; merchant integration uses its own"
+" contract."
 msgstr ""
-"Portuguese comparison/marketplace channel; merchant integration اپنا contract"
-" استعمال کرتا ہے۔"
+"Portuguese comparison/marketplace channel; merchant integration اپنا "
+"contract استعمال کرتا ہے۔"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:769
 msgid "Position"
@@ -6999,23 +7021,23 @@ msgstr "پوسٹ scanned:"
 
 #: src/Admin/AdminController.php:597
 msgid ""
-"Posts, pages and products get a familiar Search Preview plus Search, Answer, "
-"AI, Social, Schema and Advanced workspaces. Search/AEO/GEO readiness uses "
+"Posts, pages and products get a familiar Search Preview plus Search, Answer,"
+" AI, Social, Schema and Advanced workspaces. Search/AEO/GEO readiness uses "
 "local red/amber/green checks with explicit reasons; taxonomies and author "
 "archives retain dedicated SEO controls."
 msgstr ""
-"Posts, pages اور products کو familiar Search Preview plus Search, Answer, AI,"
-" Social, Schema اور Advanced workspaces ملتے ہیں۔ Search/AEO/GEO readiness "
-"explicit reasons کے ساتھ local red/amber/green checks استعمال کرتی ہے; "
-"taxonomies اور author archives dedicated SEO controls رکھتے ہیں۔"
+"Posts, pages اور products کو familiar Search Preview plus Search, Answer, "
+"AI, Social, Schema اور Advanced workspaces ملتے ہیں۔ Search/AEO/GEO "
+"readiness explicit reasons کے ساتھ local red/amber/green checks استعمال کرتی"
+" ہے; taxonomies اور author archives dedicated SEO controls رکھتے ہیں۔"
 
 #: src/Admin/AdminController.php:719
 msgid ""
 "Posts, products, taxonomy landings and authors can expose bounded Markdown "
 "views."
 msgstr ""
-"Posts, products, taxonomy landings اور authors bounded Markdown views expose "
-"کر سکتے ہیں۔"
+"Posts, products, taxonomy landings اور authors bounded Markdown views expose"
+" کر سکتے ہیں۔"
 
 #: src/Admin/AdminController.php:1391
 msgid "Posts:"
@@ -7026,16 +7048,16 @@ msgid ""
 "Practical display-fit target: 30–60 characters. Google adapts title display "
 "to device width and may truncate the visible text."
 msgstr ""
-"Practical display-fit target: 30–60 characters۔ Google device width کے مطابق "
-"title display adapt کرتا ہے اور visible text truncate کر سکتا ہے۔"
+"Practical display-fit target: 30–60 characters۔ Google device width کے مطابق"
+" title display adapt کرتا ہے اور visible text truncate کر سکتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:1857
 msgid ""
 "Practical display-fit target: 80–155 characters. Google adapts snippet "
 "display to device width and may truncate the visible text."
 msgstr ""
-"Practical display-fit target: 80–155 characters۔ Google device width کے مطابق"
-" snippet display adapt کرتا ہے اور visible text truncate کر سکتا ہے۔"
+"Practical display-fit target: 80–155 characters۔ Google device width کے "
+"مطابق snippet display adapt کرتا ہے اور visible text truncate کر سکتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:712
 msgid "Precise"
@@ -7061,8 +7083,8 @@ msgid ""
 msgstr ""
 "Preferred Sources user-controlled Google feature ہے۔ YSEO privacy-light "
 "static link helper دیتا ہے تاکہ publishers readers کو current domain منتخب "
-"کرنے کے لیے invite کر سکیں, جبکہ normal page views Google JavaScript سے free "
-"رہیں۔"
+"کرنے کے لیے invite کر سکیں, جبکہ normal page views Google JavaScript سے free"
+" رہیں۔"
 
 #: src/Admin/SeoEditorController.php:454
 msgid "Preferred homepage image"
@@ -7082,11 +7104,11 @@ msgstr "ترجیحی سرچ تصویر"
 
 #: src/Admin/AdminController.php:259
 msgid ""
-"Prepare the verified handoff? WordPress.org requires you to deactivate Yoast "
-"SEO manually on the Plugins screen."
+"Prepare the verified handoff? WordPress.org requires you to deactivate Yoast"
+" SEO manually on the Plugins screen."
 msgstr ""
-"Verified handoff prepare کریں؟ WordPress.org کے مطابق Plugins screen پر Yoast"
-" SEO manually deactivate کرنا ہوگا۔"
+"Verified handoff prepare کریں؟ WordPress.org کے مطابق Plugins screen پر "
+"Yoast SEO manually deactivate کرنا ہوگا۔"
 
 #: src/Admin/AdminController.php:941
 msgid "Prepare verified shadow import"
@@ -7120,11 +7142,11 @@ msgstr "خوبصورت پرمالنکس"
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:35
 msgid ""
-"Pretty permalinks provide the expected canonical route surface for production"
-" SEO."
+"Pretty permalinks provide the expected canonical route surface for "
+"production SEO."
 msgstr ""
-"Pretty permalinks production SEO کے لیے expected canonical route surface دیتے"
-" ہیں۔"
+"Pretty permalinks production SEO کے لیے expected canonical route surface "
+"دیتے ہیں۔"
 
 #: src/Admin/SeoEditorController.php:488
 msgid "Prevents crawler expansion through feed variants of internal search."
@@ -7166,8 +7188,8 @@ msgstr ""
 
 #: src/Discovery/DiscoveryAdminController.php:159
 msgid ""
-"Price, stock and product changes are queued automatically; this schedule only"
-" catches changes made by importers that bypass normal WooCommerce hooks."
+"Price, stock and product changes are queued automatically; this schedule "
+"only catches changes made by importers that bypass normal WooCommerce hooks."
 msgstr ""
 "Price, stock اور product changes automatically queue ہوتے ہیں; یہ schedule "
 "صرف importer changes پکڑتا ہے جو normal WooCommerce hooks bypass کرتے ہیں۔"
@@ -7185,8 +7207,8 @@ msgstr "صرف بنیادی (تجویز کردہ)"
 #: src/Admin/SeoEditorController.php:1514
 #, python-format
 msgid ""
-"Primary provider billing was unavailable, so YSEO used the enabled alternate "
-"model %s for this draft."
+"Primary provider billing was unavailable, so YSEO used the enabled alternate"
+" model %s for this draft."
 msgstr ""
 "Primary provider billing unavailable تھی, اس لیے YSEO نے اس draft کے لیے "
 "enabled alternate model %s استعمال کیا۔"
@@ -7197,8 +7219,8 @@ msgstr "بنیادی ویڈیو URL"
 
 #: src/Admin/AdminController.php:524
 msgid ""
-"Prioritized from local YSEO evidence only. Remote ranking, Search Console and"
-" citation data stay outside this inference."
+"Prioritized from local YSEO evidence only. Remote ranking, Search Console "
+"and citation data stay outside this inference."
 msgstr ""
 "صرف local YSEO evidence سے prioritized۔ Remote ranking, Search Console اور "
 "citation data اس inference سے باہر ہیں۔"
@@ -7313,8 +7335,8 @@ msgid ""
 "answer behavior and ranking/citation outcomes remain outside these profiles."
 msgstr ""
 "Profiles صرف transparent local heuristics tune کرتے ہیں۔ Content changes, "
-"hidden-answer behavior اور ranking/citation outcomes ان profiles سے باہر رہتے"
-" ہیں۔"
+"hidden-answer behavior اور ranking/citation outcomes ان profiles سے باہر "
+"رہتے ہیں۔"
 
 #: src/Admin/AdminController.php:1794
 msgid "Progress:"
@@ -7326,8 +7348,8 @@ msgid ""
 "Protection maintenance completed; %d expired or pressure-trimmed aggregates "
 "were removed."
 msgstr ""
-"Protection maintenance مکمل; %d expired یا pressure-trimmed aggregates ہٹائے "
-"گئے۔"
+"Protection maintenance مکمل; %d expired یا pressure-trimmed aggregates ہٹائے"
+" گئے۔"
 
 #: src/Admin/SeoEditorController.php:612
 msgid "Provider-managed / inherit"
@@ -7340,8 +7362,8 @@ msgstr "فراہم کنندہ کی ملکیت"
 #: src/SEO/NotFound/NotFoundAdminController.php:167
 #, python-format
 msgid ""
-"Provider: %s. Live observations and bounded history can be consumed while IP,"
-" user-agent, referrer and query-string data stay private."
+"Provider: %s. Live observations and bounded history can be consumed while "
+"IP, user-agent, referrer and query-string data stay private."
 msgstr ""
 "Provider: %s۔ Live observations اور bounded history consume کیے جا سکتے ہیں "
 "جبکہ IP, user-agent, referrer اور query-string data private رہتے ہیں۔"
@@ -7404,8 +7426,8 @@ msgstr "Public takeover eligible ہے"
 
 #: src/Admin/AdminController.php:691
 msgid ""
-"Public, read-only SEO projection exposes canonical metadata and the same YSEO"
-" schema graph for decoupled WordPress frontends using direct internal "
+"Public, read-only SEO projection exposes canonical metadata and the same "
+"YSEO schema graph for decoupled WordPress frontends using direct internal "
 "projection instead of self-HTTP rendering."
 msgstr ""
 "Public, read-only SEO projection direct internal projection سے decoupled "
@@ -7434,8 +7456,8 @@ msgstr ""
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:88
 msgid ""
-"Publish only intentional search inventory, keep XML lean, and copy or inspect"
-" every live sitemap from one workspace."
+"Publish only intentional search inventory, keep XML lean, and copy or "
+"inspect every live sitemap from one workspace."
 msgstr ""
 "صرف intentional search inventory publish کریں, XML lean رکھیں اور ایک "
 "workspace سے ہر live sitemap copy یا inspect کریں۔"
@@ -7450,8 +7472,8 @@ msgstr "شائع شدہ URLs"
 
 #: src/Discovery/DiscoveryAdminController.php:142
 msgid ""
-"Published commerce XML validation failed. Regenerate the feed and review the "
-"activity journal."
+"Published commerce XML validation failed. Regenerate the feed and review the"
+" activity journal."
 msgstr ""
 "Published commerce XML validation failed۔ Feed regenerate کریں اور activity "
 "journal review کریں۔"
@@ -7496,12 +7518,13 @@ msgstr "سوال-مبنی سیکشن"
 
 #: src/Admin/AdminController.php:644
 msgid ""
-"Question-oriented headings, useful sections and compact list/table structures"
-" make individual facts and procedures easier to retrieve as answers."
+"Question-oriented headings, useful sections and compact list/table "
+"structures make individual facts and procedures easier to retrieve as "
+"answers."
 msgstr ""
-"Question-oriented headings, useful sections اور compact list/table structures"
-" individual facts اور procedures کو answers کے طور پر retrieve کرنا آسان "
-"بناتے ہیں۔"
+"Question-oriented headings, useful sections اور compact list/table "
+"structures individual facts اور procedures کو answers کے طور پر retrieve "
+"کرنا آسان بناتے ہیں۔"
 
 #: src/Admin/AdminController.php:643
 msgid "Questions, sections, lists & tables"
@@ -7556,19 +7579,19 @@ msgstr "جاری"
 
 #: src/Admin/AdminController.php:899
 msgid ""
-"Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO and SureRank"
-" can expose a verified preserve-only portability surface. YSEO reads "
-"documented or runtime-verified storage, copies values into available YSEO "
+"Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO and "
+"SureRank can expose a verified preserve-only portability surface. YSEO reads"
+" documented or runtime-verified storage, copies values into available YSEO "
 "shadow fields, preserves the source provider and keeps public authority "
-"unchanged. Full automatic takeover activates only after a separate parity and"
-" rollback contract is verified."
+"unchanged. Full automatic takeover activates only after a separate parity "
+"and rollback contract is verified."
 msgstr ""
-"Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO اور SureRank"
-" verified preserve-only portability surface expose کر سکتے ہیں۔ YSEO "
-"documented یا runtime-verified storage پڑھتا ہے, available YSEO shadow fields"
-" میں values copy کرتا ہے, source provider preserve کرتا ہے اور public "
-"authority unchanged رکھتا ہے۔ Full automatic takeover صرف separate parity اور"
-" rollback contract verify ہونے کے بعد activate ہوتا ہے۔"
+"Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO اور "
+"SureRank verified preserve-only portability surface expose کر سکتے ہیں۔ YSEO"
+" documented یا runtime-verified storage پڑھتا ہے, available YSEO shadow "
+"fields میں values copy کرتا ہے, source provider preserve کرتا ہے اور public "
+"authority unchanged رکھتا ہے۔ Full automatic takeover صرف separate parity "
+"اور rollback contract verify ہونے کے بعد activate ہوتا ہے۔"
 
 #: src/Admin/AdminController.php:260
 msgid "Reactivate Yoast SEO and return Yablonsky SEO to Shadow mode?"
@@ -7576,8 +7599,9 @@ msgstr "Yoast SEO reactivate کریں اور Yablonsky SEO کو Shadow mode می
 
 #: src/Admin/SeoEditorController.php:775
 msgid ""
-"Read SEO metadata headlessly through public read-only REST, PHP Surfaces and "
-"versioned extension hooks. Public metadata reads use credential-free access."
+"Read SEO metadata headlessly through public read-only REST, PHP Surfaces and"
+" versioned extension hooks. Public metadata reads use credential-free "
+"access."
 msgstr ""
 "Public read-only REST, PHP Surfaces اور versioned extension hooks کے ذریعے "
 "SEO metadata headlessly پڑھیں۔ Public metadata reads credential-free access "
@@ -7749,8 +7773,8 @@ msgid ""
 "Regional marketplace; catalog onboarding uses its merchant integration "
 "contract."
 msgstr ""
-"Regional marketplace; catalog onboarding اس کا merchant integration contract "
-"استعمال کرتا ہے۔"
+"Regional marketplace; catalog onboarding اس کا merchant integration contract"
+" استعمال کرتا ہے۔"
 
 #: src/Discovery/DiscoveryAdminController.php:175
 msgid "Regions"
@@ -7823,8 +7847,8 @@ msgid ""
 "Remove current access-like, technical and probe-like aggregates with up to "
 "two hits while preserving SEO candidates and stronger repeated signals?"
 msgstr ""
-"Up to two hits والے current access-like, technical اور probe-like aggregates "
-"ہٹائیں, SEO candidates اور stronger repeated signals preserve کرتے ہوئے؟"
+"Up to two hits والے current access-like, technical اور probe-like aggregates"
+" ہٹائیں, SEO candidates اور stronger repeated signals preserve کرتے ہوئے؟"
 
 #: src/Admin/SeoEditorController.php:474
 msgid "Remove generator metadata"
@@ -7872,17 +7896,17 @@ msgstr "Unused ہونے پر low-value author-specific feed endpoints ہٹاتا
 
 #: src/Admin/SeoEditorController.php:476
 msgid ""
-"Removes the PHP technology disclosure header when the server allows WordPress"
-" to remove it."
+"Removes the PHP technology disclosure header when the server allows "
+"WordPress to remove it."
 msgstr "Server اجازت دے تو PHP technology disclosure header ہٹاتا ہے۔"
 
 #: src/Admin/AdminController.php:336
 msgid ""
-"Generate site-wide AI values for existing YSEO Search metadata? Yoast source "
-"data remains unchanged; active YSEO output may change."
+"Generate site-wide AI values for existing YSEO Search metadata? Yoast source"
+" data remains unchanged; active YSEO output may change."
 msgstr ""
-"Existing YSEO Search metadata کے لیے site-wide AI values generate کریں؟ Yoast"
-" source data unchanged رہتا ہے; active YSEO output تبدیل سکتا ہے۔"
+"Existing YSEO Search metadata کے لیے site-wide AI values generate کریں؟ "
+"Yoast source data unchanged رہتا ہے; active YSEO output تبدیل سکتا ہے۔"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:222
 msgid "Reporting period"
@@ -7940,11 +7964,11 @@ msgstr "ری سیٹ: %s"
 
 #: src/Visibility/ReadinessAudit.php:168
 msgid ""
-"Resolvable sections can publish their own llms.txt orientation files, and the"
-" most specific scope can describe pages beneath it."
+"Resolvable sections can publish their own llms.txt orientation files, and "
+"the most specific scope can describe pages beneath it."
 msgstr ""
-"Resolvable sections اپنے llms.txt orientation files publish کر سکتے ہیں, اور "
-"most specific scope نیچے کے pages describe کر سکتا ہے۔"
+"Resolvable sections اپنے llms.txt orientation files publish کر سکتے ہیں, اور"
+" most specific scope نیچے کے pages describe کر سکتا ہے۔"
 
 #: src/Diagnostics/SeoTaskList.php:25
 msgid "Resolve SEO output authority"
@@ -8005,11 +8029,11 @@ msgstr "Portability job resume کریں"
 
 #: data/commerce-platforms.php:70
 msgid ""
-"Retail catalogs support XML RSS 2.0 / Atom data sources with Google-like core"
-" fields."
+"Retail catalogs support XML RSS 2.0 / Atom data sources with Google-like "
+"core fields."
 msgstr ""
-"Retail catalogs XML RSS 2.0 / Atom data sources support کرتے ہیں, Google-like"
-" core fields کے ساتھ۔"
+"Retail catalogs XML RSS 2.0 / Atom data sources support کرتے ہیں, Google-"
+"like core fields کے ساتھ۔"
 
 #: src/Admin/SeoEditorController.php:485
 msgid "Returns 410 for category-specific feeds when unused."
@@ -8050,8 +8074,8 @@ msgstr "صرف symbols یا whitespace والی searches کے لیے 404 state �
 #: src/Integrations/WordPress/AbilitiesController.php:70
 msgid "Returns bounded Yablonsky SEO sitemap materialization and cache diagnostics."
 msgstr ""
-"Bounded Yablonsky SEO sitemap materialization اور cache diagnostics واپس کرتا"
-" ہے۔"
+"Bounded Yablonsky SEO sitemap materialization اور cache diagnostics واپس "
+"کرتا ہے۔"
 
 #: src/Integrations/WordPress/AbilitiesController.php:57
 msgid ""
@@ -8074,8 +8098,8 @@ msgid ""
 "Returns the canonical Yablonsky SEO projection for one published WordPress "
 "post, page or product."
 msgstr ""
-"ایک published WordPress post, page یا product کے لیے canonical Yablonsky SEO "
-"projection واپس کرتا ہے۔"
+"ایک published WordPress post, page یا product کے لیے canonical Yablonsky SEO"
+" projection واپس کرتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:564
 msgid "Reusable defaults"
@@ -8215,11 +8239,11 @@ msgstr "Small Writer compute canary چل رہا ہے…"
 
 #: src/Admin/AdminController.php:942
 msgid ""
-"Runs fresh dry-run → verified rollback backup → shadow import. Yoast remains "
-"live. Public takeover requires explicit approval."
+"Runs fresh dry-run → verified rollback backup → shadow import. Yoast remains"
+" live. Public takeover requires explicit approval."
 msgstr ""
-"Fresh dry-run → verified rollback backup → shadow import چلاتا ہے۔ Yoast live"
-" رہتا ہے۔ Public takeover کے لیے explicit approval چاہیے۔"
+"Fresh dry-run → verified rollback backup → shadow import چلاتا ہے۔ Yoast "
+"live رہتا ہے۔ Public takeover کے لیے explicit approval چاہیے۔"
 
 #: src/Admin/AdminController.php:1252 src/Admin/AdminController.php:1309
 msgid "SAFE"
@@ -8241,7 +8265,8 @@ msgstr "SEO"
 msgid "SEO AEO GEO visibility model"
 msgstr "SEO AEO GEO مرئیت ماڈل"
 
-#: src/Admin/AdminController.php:453 src/Admin/ContentListSignalsController.php:142
+#: src/Admin/AdminController.php:453
+#: src/Admin/ContentListSignalsController.php:142
 msgid "SEO Settings"
 msgstr "SEO سیٹنگز"
 
@@ -8271,9 +8296,9 @@ msgstr "SEO امیدوار"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:148
 msgid ""
-"SEO candidates are work for you. Scanner and infrastructure noise is work for"
-" YSEO and the security layer. Automatic protection stays active independently"
-" of this screen."
+"SEO candidates are work for you. Scanner and infrastructure noise is work "
+"for YSEO and the security layer. Automatic protection stays active "
+"independently of this screen."
 msgstr ""
 "SEO candidates آپکے لیے کام ہیں۔ Scanner اور infrastructure noise YSEO اور "
 "security layer کے لیے کام ہے۔ Automatic protection اس screen سے independent "
@@ -8322,8 +8347,8 @@ msgid ""
 "SEO title is %d characters. Google uses flexible title display; this is a "
 "practical display-fit guideline."
 msgstr ""
-"SEO title %d characters کی ہے۔ Google flexible title display استعمال کرتا ہے;"
-" یہ practical display-fit guideline ہے۔"
+"SEO title %d characters کی ہے۔ Google flexible title display استعمال کرتا "
+"ہے; یہ practical display-fit guideline ہے۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:145
 msgid "Provide an explicit SEO title to evaluate title-length optimization."
@@ -8447,22 +8472,23 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:463
 msgid ""
-"Saves only local canonical URLs to a deduplicated queue. A later WP-Cron job "
-"sends bounded URL-only batches to the official IndexNow endpoint; opening or "
-"saving Settings remains local."
+"Saves only local canonical URLs to a deduplicated queue. A later WP-Cron job"
+" sends bounded URL-only batches to the official IndexNow endpoint; opening "
+"or saving Settings remains local."
 msgstr ""
-"Deduplicated queue میں صرف local canonical URLs save کرتا ہے۔ بعد کا WP-Cron "
-"job bounded URL-only batches official IndexNow endpoint کو بھیجتا ہے; "
+"Deduplicated queue میں صرف local canonical URLs save کرتا ہے۔ بعد کا WP-Cron"
+" job bounded URL-only batches official IndexNow endpoint کو بھیجتا ہے; "
 "Settings کھولنا یا save کرنا local رہتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:723
 msgid ""
-"Saving is local. IndexNow runs later only after content changes when enabled;"
-" remote AI requests still require an explicit test or generation action."
+"Saving is local. IndexNow runs later only after content changes when "
+"enabled; remote AI requests still require an explicit test or generation "
+"action."
 msgstr ""
-"Saving local ہے۔ Enabled ہونے پر IndexNow بعد میں content changes کے بعد چلتا"
-" ہے; remote AI requests کے لیے ابھی بھی explicit test یا generation action "
-"چاہیے۔"
+"Saving local ہے۔ Enabled ہونے پر IndexNow بعد میں content changes کے بعد "
+"چلتا ہے; remote AI requests کے لیے ابھی بھی explicit test یا generation "
+"action چاہیے۔"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:159
 msgid "Scheduled"
@@ -8470,7 +8496,9 @@ msgstr "متعین"
 
 #: data/commerce-platforms.php:82
 msgid "Scheduled HTTP(S), FTP and SFTP catalog feeds support XML RSS / Atom."
-msgstr "Scheduled HTTP(S), FTP اور SFTP catalog feeds XML RSS / Atom support کرتے ہیں۔"
+msgstr ""
+"Scheduled HTTP(S), FTP اور SFTP catalog feeds XML RSS / Atom support کرتے "
+"ہیں۔"
 
 #: src/Admin/SeoEditorController.php:1018
 msgid "Schema"
@@ -8533,8 +8561,8 @@ msgid ""
 "Scoring: each applicable SEO check is rated on a 1–9 assessment scale and "
 "normalized to 100. Critical prerequisites can cap the displayed score."
 msgstr ""
-"Scoring: ہر applicable SEO check 1–9 assessment scale پر rated ہے اور 100 پر "
-"normalized۔ Critical prerequisites displayed score cap کر سکتے ہیں۔"
+"Scoring: ہر applicable SEO check 1–9 assessment scale پر rated ہے اور 100 پر"
+" normalized۔ Critical prerequisites displayed score cap کر سکتے ہیں۔"
 
 #: src/Admin/SeoEditorController.php:1737
 msgid ""
@@ -8578,8 +8606,8 @@ msgid ""
 "Search Console summary loaded; page-dimension data is empty for this "
 "reporting window."
 msgstr ""
-"Search Console summary loaded; page-dimension data اس reporting window کے لیے"
-" empty ہے۔"
+"Search Console summary loaded; page-dimension data اس reporting window کے "
+"لیے empty ہے۔"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:452
 msgid ""
@@ -8647,8 +8675,8 @@ msgid ""
 msgstr ""
 "Search discovery, AI answers, user-directed agents اور model training الگ "
 "policy intents ہیں۔ Bundled registry ابھی %1$d search, %2$d agent/retrieval "
-"اور %3$d training/data-use identities map کرتا ہے; AI-answer participation کو"
-" provider-side controls بھی چاہیے ہو سکتے ہیں۔"
+"اور %3$d training/data-use identities map کرتا ہے; AI-answer participation "
+"کو provider-side controls بھی چاہیے ہو سکتے ہیں۔"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:358
 msgid "Search engine mix"
@@ -8742,11 +8770,11 @@ msgstr "سرچ, archives, media & RSS controls"
 
 #: src/Admin/AdminController.php:732
 msgid ""
-"Search, user-directed retrieval and training are purpose-separated. Existing "
-"named robots.txt rules take precedence over generated directives."
+"Search, user-directed retrieval and training are purpose-separated. Existing"
+" named robots.txt rules take precedence over generated directives."
 msgstr ""
-"Search, user-directed retrieval اور training purpose-separated ہیں۔ Existing "
-"named robots.txt rules generated directives پر precedence رکھتے ہیں۔"
+"Search, user-directed retrieval اور training purpose-separated ہیں۔ Existing"
+" named robots.txt rules generated directives پر precedence رکھتے ہیں۔"
 
 #: src/SEO/Breadcrumbs/BreadcrumbsController.php:92
 #, python-format
@@ -8806,13 +8834,13 @@ msgstr "Image منتخب کریں"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:165
 msgid ""
-"Select one, several or all resource languages. YSEO inventories the scope in "
-"bounded batches, checkpoints every step and can resume after browser closure,"
-" PHP timeout or a transient provider error."
+"Select one, several or all resource languages. YSEO inventories the scope in"
+" bounded batches, checkpoints every step and can resume after browser "
+"closure, PHP timeout or a transient provider error."
 msgstr ""
-"ایک, کئی یا تمام resource languages منتخب کریں۔ YSEO scope کو bounded batches"
-" میں inventory کرتا ہے, ہر step checkpoint کرتا ہے اور browser closure, PHP "
-"timeout یا transient provider error کے بعد resume کر سکتا ہے۔"
+"ایک, کئی یا تمام resource languages منتخب کریں۔ YSEO scope کو bounded "
+"batches میں inventory کرتا ہے, ہر step checkpoint کرتا ہے اور browser "
+"closure, PHP timeout یا transient provider error کے بعد resume کر سکتا ہے۔"
 
 #: src/SEO/Redirects/RedirectAdminController.php:233
 msgid "Select redirect rule"
@@ -8842,8 +8870,8 @@ msgid ""
 "Selection actions affect only checked rows. Save this page below remains "
 "available for all visible rows."
 msgstr ""
-"Selection actions صرف checked rows پر اثر ڈالتے ہیں۔ نیچے Save this page تمام"
-" visible rows کے لیے دستیاب رہتا ہے۔"
+"Selection actions صرف checked rows پر اثر ڈالتے ہیں۔ نیچے Save this page "
+"تمام visible rows کے لیے دستیاب رہتا ہے۔"
 
 #: src/Analysis/SentenceFlowAnalyzer.php:27
 msgid "Sentence flow"
@@ -8890,8 +8918,8 @@ msgid ""
 "Set an explicit homepage SEO title and description instead of relying "
 "entirely on WordPress fallbacks."
 msgstr ""
-"مکمل طور پر WordPress fallbacks پر منحصر رہنے کے بجائے explicit homepage SEO "
-"title اور description set کریں۔"
+"مکمل طور پر WordPress fallbacks پر منحصر رہنے کے بجائے explicit homepage SEO"
+" title اور description set کریں۔"
 
 #: src/Admin/SeoEditorController.php:456
 msgid "Set in General when this site represents an organization."
@@ -8902,16 +8930,16 @@ msgid ""
 "Set only site-wide analysis defaults here. Page-specific answer quality, "
 "schema choice and editorial judgment remain inside each content editor."
 msgstr ""
-"یہاں صرف site-wide analysis defaults set کریں۔ Page-specific answer quality, "
-"schema choice اور editorial judgment ہر content editor کے اندر رہتے ہیں۔"
+"یہاں صرف site-wide analysis defaults set کریں۔ Page-specific answer quality,"
+" schema choice اور editorial judgment ہر content editor کے اندر رہتے ہیں۔"
 
 #: src/Admin/SeoEditorController.php:564
 #, python-format
 msgid ""
-"Set reusable Open Graph and X defaults for public content types and archives."
-" Per-resource Social fields still win. Template variables such as %%title%%, "
-"%%sitename%% and taxonomy variables use the same local resolver as Search "
-"metadata."
+"Set reusable Open Graph and X defaults for public content types and "
+"archives. Per-resource Social fields still win. Template variables such as "
+"%%title%%, %%sitename%% and taxonomy variables use the same local resolver "
+"as Search metadata."
 msgstr ""
 "Public content types اور archives کے لیے reusable Open Graph اور X defaults "
 "set کریں۔ Per-resource Social fields پھر بھی جیتتے ہیں۔ %%title%%, "
@@ -8939,8 +8967,8 @@ msgid ""
 "Settings import stopped because the JSON integrity hash does not match its "
 "payload."
 msgstr ""
-"Settings import روک دیا گیا کیونکہ JSON integrity hash payload سے match نہیں "
-"کرتا۔"
+"Settings import روک دیا گیا کیونکہ JSON integrity hash payload سے match نہیں"
+" کرتا۔"
 
 #: src/Admin/SeoEditorController.php:735
 msgid ""
@@ -8984,8 +9012,8 @@ msgstr "شیڈو import blockers:"
 
 #: src/Admin/AdminController.php:1475
 msgid ""
-"Shadow import is locked until the provider adapter is verified, a successful "
-"lossless dry-run exists, and a durable backup/export anchor is ready."
+"Shadow import is locked until the provider adapter is verified, a successful"
+" lossless dry-run exists, and a durable backup/export anchor is ready."
 msgstr ""
 "Shadow import تب تک locked ہے جب تک provider adapter verified نہ ہو, "
 "successful lossless dry-run موجود نہ ہو اور durable backup/export anchor "
@@ -9028,8 +9056,9 @@ msgid ""
 "Single-language sites need nothing here. Multilingual sites should connect "
 "Yablonsky Multilingual or another explicit language authority."
 msgstr ""
-"Single-language sites کو یہاں کچھ نہیں چاہیے۔ Multilingual sites کو Yablonsky"
-" Multilingual یا دیگر explicit language authority connect کرنی چاہیے۔"
+"Single-language sites کو یہاں کچھ نہیں چاہیے۔ Multilingual sites کو "
+"Yablonsky Multilingual یا دیگر explicit language authority connect کرنی "
+"چاہیے۔"
 
 #: src/Admin/SeoEditorController.php:2144
 msgid "Singular content"
@@ -9037,8 +9066,8 @@ msgstr "Singular مواد"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:461
 msgid ""
-"Site Kit Analytics: setup required. Search Console evidence remains available"
-" independently."
+"Site Kit Analytics: setup required. Search Console evidence remains "
+"available independently."
 msgstr ""
 "Site Kit Analytics: setup required۔ Search Console evidence independently "
 "available رہتی ہے۔"
@@ -9049,9 +9078,9 @@ msgid ""
 "WordPress user. Complete Search Console setup in Site Kit, then load the "
 "report again."
 msgstr ""
-"Site Kit Search Console installed ہے اور اس WordPress user کے لیے connection "
-"required ہے۔ Site Kit میں Search Console setup مکمل کریں, پھر report دوبارہ "
-"load کریں۔"
+"Site Kit Search Console installed ہے اور اس WordPress user کے لیے connection"
+" required ہے۔ Site Kit میں Search Console setup مکمل کریں, پھر report دوبارہ"
+" load کریں۔"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:512
 msgid "Site Kit data request failed."
@@ -9110,8 +9139,8 @@ msgid ""
 "Resumable site-wide automation supports idempotent fill/refresh policies. "
 "Reviewed replacement remains available in the page editor."
 msgstr ""
-"Resumable site-wide automation idempotent fill/refresh policies support کرتا "
-"ہے۔ Reviewed replacement page editor میں available رہتا ہے۔"
+"Resumable site-wide automation idempotent fill/refresh policies support کرتا"
+" ہے۔ Reviewed replacement page editor میں available رہتا ہے۔"
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:99
 msgid "Sitemap"
@@ -9134,8 +9163,8 @@ msgid ""
 "Sitemap background work is intentionally paused while another provider owns "
 "public authority."
 msgstr ""
-"جب دوسرا provider public authority own کرتا ہے تب sitemap background work جان"
-" بوجھ کر paused رہتا ہے۔"
+"جب دوسرا provider public authority own کرتا ہے تب sitemap background work "
+"جان بوجھ کر paused رہتا ہے۔"
 
 #: src/Admin/AdminController.php:812
 msgid "Sitemap delivery verification"
@@ -9161,10 +9190,11 @@ msgstr "سائٹ میپ میٹریلائزیشن"
 #: src/SEO/Sitemap/SitemapsAdminController.php:91
 msgid "Sitemap settings saved. Membership rebuild is queued when required."
 msgstr ""
-"Sitemap settings save کی گئیں۔ Required ہونے پر membership rebuild queue ہوتا"
-" ہے۔"
+"Sitemap settings save کی گئیں۔ Required ہونے پر membership rebuild queue "
+"ہوتا ہے۔"
 
-#: src/Admin/AdminController.php:205 src/SEO/Sitemap/SitemapsAdminController.php:30
+#: src/Admin/AdminController.php:205
+#: src/SEO/Sitemap/SitemapsAdminController.php:30
 #: src/SEO/Sitemap/SitemapsAdminController.php:31
 #: src/SEO/Sitemap/SitemapsAdminController.php:88
 msgid "Sitemaps"
@@ -9251,11 +9281,11 @@ msgstr ""
 
 #: data/commerce-platforms.php:579
 msgid ""
-"Southeast Asian price-comparison network; merchant feed integration should be"
-" validated."
+"Southeast Asian price-comparison network; merchant feed integration should "
+"be validated."
 msgstr ""
-"Southeast Asian price-comparison network; merchant feed integration validate "
-"کرنی چاہیے۔"
+"Southeast Asian price-comparison network; merchant feed integration validate"
+" کرنی چاہیے۔"
 
 #: src/Admin/SeoEditorController.php:2147
 msgid "Special archives"
@@ -9309,7 +9339,8 @@ msgstr "Site-wide campaign شروع کریں"
 msgid "State"
 msgstr "حالت"
 
-#: src/Admin/AdminController.php:235 src/Admin/Bulk/BulkSeoEditorController.php:147
+#: src/Admin/AdminController.php:235
+#: src/Admin/Bulk/BulkSeoEditorController.php:147
 #: src/SEO/Redirects/RedirectAdminController.php:178
 #: src/SEO/Redirects/RedirectAdminController.php:204
 msgid "Status"
@@ -9392,7 +9423,8 @@ msgid ""
 "controlled."
 msgstr ""
 "Suggestions shared taxonomy context اور title terms پر مبنی local relevance "
-"hints ہیں۔ Editorially review کریں; link insertion editor-controlled رہتی ہے۔"
+"hints ہیں۔ Editorially review کریں; link insertion editor-controlled رہتی "
+"ہے۔"
 
 #: src/Admin/SeoEditorController.php:1074
 msgid "Summarize or optimize this saved content"
@@ -9409,8 +9441,12 @@ msgstr "Supported: %%archive%%, %%sitename%%, %%sitedesc%%, %%sep%% اور %%pag
 
 #: src/Admin/SeoEditorController.php:508
 #, python-format
-msgid "Supported: %%searchphrase%%, %%sitename%%, %%sitedesc%%, %%sep%% and %%page%%."
-msgstr "Supported: %%searchphrase%%, %%sitename%%, %%sitedesc%%, %%sep%% اور %%page%%۔"
+msgid ""
+"Supported: %%searchphrase%%, %%sitename%%, %%sitedesc%%, %%sep%% and "
+"%%page%%."
+msgstr ""
+"Supported: %%searchphrase%%, %%sitename%%, %%sitedesc%%, %%sep%% اور "
+"%%page%%۔"
 
 #: data/commerce-platforms.php:58
 msgid ""
@@ -9521,8 +9557,8 @@ msgid ""
 "selectable models. Model controls stay hidden until verification succeeds."
 msgstr ""
 "Permitted workspace, plan, credits اور selectable models load کرنے کے لیے "
-"saved key test کریں۔ Verification succeed ہونے تک model controls hidden رہتے "
-"ہیں۔"
+"saved key test کریں۔ Verification succeed ہونے تک model controls hidden رہتے"
+" ہیں۔"
 
 #: src/Admin/AdminController.php:847
 #: src/SEO/Sitemap/SitemapsAdminController.php:158
@@ -9539,8 +9575,8 @@ msgstr "متن ماڈل"
 
 #: src/Admin/SeoEditorController.php:672
 msgid ""
-"The API key authenticates optional paid remote compute. Local SEO, AEO, GEO, "
-"schema and migration features remain available independently."
+"The API key authenticates optional paid remote compute. Local SEO, AEO, GEO,"
+" schema and migration features remain available independently."
 msgstr ""
 "API key optional paid remote compute authenticate کرتی ہے۔ Local SEO, AEO, "
 "GEO, schema اور migration features independently available رہتے ہیں۔"
@@ -9557,26 +9593,26 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:743
 msgid ""
-"The JSON contains global SEO, AEO, GEO and crawl settings, the native Search "
-"Performance signal toggle, and non-secret AI generation preferences."
+"The JSON contains global SEO, AEO, GEO and crawl settings, the native Search"
+" Performance signal toggle, and non-secret AI generation preferences."
 msgstr ""
 "JSON global SEO, AEO, GEO اور crawl settings, native Search Performance "
 "signal toggle اور non-secret AI generation preferences شامل کرتا ہے۔"
 
 #: src/Visibility/ReadinessAudit.php:121
 msgid ""
-"The Organization graph can reference the standard return-policy page through "
-"MerchantReturnPolicy. Product-specific exceptions and Merchant Center remain "
-"separate authorities."
+"The Organization graph can reference the standard return-policy page through"
+" MerchantReturnPolicy. Product-specific exceptions and Merchant Center "
+"remain separate authorities."
 msgstr ""
-"Organization graph MerchantReturnPolicy کے ذریعے standard return-policy page "
-"reference کر سکتا ہے۔ Product-specific exceptions اور Merchant Center الگ "
+"Organization graph MerchantReturnPolicy کے ذریعے standard return-policy page"
+" reference کر سکتا ہے۔ Product-specific exceptions اور Merchant Center الگ "
 "authorities رہتے ہیں۔"
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:148
 msgid ""
-"The URL is mandatory. Last-modified and image discovery are optional machine "
-"data. Output remains pure XML."
+"The URL is mandatory. Last-modified and image discovery are optional machine"
+" data. Output remains pure XML."
 msgstr ""
 "URL mandatory ہے۔ Last-modified اور image discovery optional machine data "
 "ہیں۔ Output pure XML رہتا ہے۔"
@@ -9584,29 +9620,29 @@ msgstr ""
 #: src/Admin/AdminController.php:721
 msgid ""
 "The XML sitemap keeps canonical HTML in <loc>. When enabled, a custom "
-"namespace advertises agent alternates; standard consumers keep normal sitemap"
-" semantics while compatible consumers can also read the extension."
+"namespace advertises agent alternates; standard consumers keep normal "
+"sitemap semantics while compatible consumers can also read the extension."
 msgstr ""
 "XML sitemap canonical HTML کو <loc> میں رکھتا ہے۔ Enabled ہونے پر custom "
 "namespace agent alternates advertise کرتا ہے; standard consumers normal "
-"sitemap semantics رکھتے ہیں جبکہ compatible consumers extension بھی پڑھ سکتے "
-"ہیں۔"
+"sitemap semantics رکھتے ہیں جبکہ compatible consumers extension بھی پڑھ سکتے"
+" ہیں۔"
 
 #: src/Admin/AdminController.php:550
 msgid ""
 "The Yablonsky SEO editor is attached to every public post type except "
 "attachments. Taxonomies and author archives have their own SEO fields."
 msgstr ""
-"Yablonsky SEO editor attachments چھوڑ کر ہر public post type سے attached ہے۔ "
-"Taxonomies اور author archives کے اپنے SEO fields ہیں۔"
+"Yablonsky SEO editor attachments چھوڑ کر ہر public post type سے attached ہے۔"
+" Taxonomies اور author archives کے اپنے SEO fields ہیں۔"
 
 #: src/Admin/AdminController.php:658
 msgid ""
 "The active profile changes editor heuristics only. A bounded recent-content "
 "sample provides scoped operational evidence for those heuristics."
 msgstr ""
-"Active profile صرف editor heuristics بدلتا ہے۔ Bounded recent-content sample "
-"ان heuristics کے لیے scoped operational evidence دیتا ہے۔"
+"Active profile صرف editor heuristics بدلتا ہے۔ Bounded recent-content sample"
+" ان heuristics کے لیے scoped operational evidence دیتا ہے۔"
 
 #: src/Admin/AdminController.php:748
 msgid ""
@@ -9627,8 +9663,8 @@ msgid ""
 "alternate discoverable from the page, the applicable llms.txt scope and "
 "optionally the XML sitemap agent extension."
 msgstr ""
-"Canonical HTML authoritative رہتا ہے۔ Agent-readable Markdown enabled ہو اور "
-"YSEO authority own کرے تو resource کو clean .md alternate بھی ملتا ہے, جو "
+"Canonical HTML authoritative رہتا ہے۔ Agent-readable Markdown enabled ہو اور"
+" YSEO authority own کرے تو resource کو clean .md alternate بھی ملتا ہے, جو "
 "page, applicable llms.txt scope اور optional XML sitemap agent extension سے "
 "discoverable ہے۔"
 
@@ -9663,13 +9699,13 @@ msgid ""
 "The detected provider is inventoried. Executable portability becomes "
 "available when a verified contract exists for its current storage surface."
 msgstr ""
-"Detected provider inventoried ہے۔ Executable portability تب available ہوتی ہے"
-" جب current storage surface کے لیے verified contract موجود ہو۔"
+"Detected provider inventoried ہے۔ Executable portability تب available ہوتی "
+"ہے جب current storage surface کے لیے verified contract موجود ہو۔"
 
 #: src/Admin/AdminController.php:639
 msgid ""
-"The editor checks whether the saved opening gives enough context and whether "
-"a concise summary can be extracted directly from it."
+"The editor checks whether the saved opening gives enough context and whether"
+" a concise summary can be extracted directly from it."
 msgstr ""
 "Editor check کرتا ہے کہ saved opening کافی context دیتی ہے یا نہیں اور "
 "concise summary براہ راست extract ہو سکتی ہے یا نہیں۔"
@@ -9718,8 +9754,8 @@ msgstr "Focus keyphrase rendered SEO title میں جلدی نظر آتا ہے۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:176
 msgid ""
-"The focus keyphrase appears in the SEO title, but moving it earlier may make "
-"the topic clearer to searchers."
+"The focus keyphrase appears in the SEO title, but moving it earlier may make"
+" the topic clearer to searchers."
 msgstr ""
 "Focus keyphrase SEO title میں ہے, لیکن ایسے پہلے لانے سے searchers کے لیے "
 "topic زیادہ clear ہو سکتا ہے۔"
@@ -9734,8 +9770,8 @@ msgstr ""
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:218
 msgid ""
-"The focus keyphrase appears multiple times in the meta description. Keep the "
-"snippet natural and avoid repetition."
+"The focus keyphrase appears multiple times in the meta description. Keep the"
+" snippet natural and avoid repetition."
 msgstr ""
 "Focus keyphrase meta description میں کئی بار ہے۔ Snippet natural رکھیں اور "
 "repetition سے بچیں۔"
@@ -9764,11 +9800,11 @@ msgstr "Focus topic پہلے meaningful paragraph میں explicit ہے۔"
 #: src/Admin/AdminController.php:617
 msgid ""
 "The key is stored. Verification is pending for account, workspace and model "
-"capabilities. Open SEO Settings and run Test / refresh connection before bulk"
-" generation."
+"capabilities. Open SEO Settings and run Test / refresh connection before "
+"bulk generation."
 msgstr ""
-"Key stored ہے۔ Account, workspace اور model capabilities کے لیے verification "
-"pending ہے۔ Bulk generation سے پہلے SEO Settings کھولیں اور Test / refresh "
+"Key stored ہے۔ Account, workspace اور model capabilities کے لیے verification"
+" pending ہے۔ Bulk generation سے پہلے SEO Settings کھولیں اور Test / refresh "
 "connection چلائیں۔"
 
 #: src/Admin/AdminController.php:1106
@@ -9776,8 +9812,8 @@ msgid ""
 "The local HTTP probe could not complete. Retry after checking loopback HTTP "
 "connectivity."
 msgstr ""
-"Local HTTP probe complete نہیں ہو سکا۔ Loopback HTTP connectivity check کرنے "
-"کے بعد retry کریں۔"
+"Local HTTP probe complete نہیں ہو سکا۔ Loopback HTTP connectivity check کرنے"
+" کے بعد retry کریں۔"
 
 #: src/Analysis/SentenceFlowAnalyzer.php:52
 #, python-format
@@ -9798,11 +9834,11 @@ msgstr ""
 
 #: src/Admin/AdminController.php:1309
 msgid ""
-"The migration workspace is collecting or validating the gates required before"
-" any shadow import."
+"The migration workspace is collecting or validating the gates required "
+"before any shadow import."
 msgstr ""
-"Migration workspace shadow import سے پہلے required gates collect یا validate "
-"کر رہا ہے۔"
+"Migration workspace shadow import سے پہلے required gates collect یا validate"
+" کر رہا ہے۔"
 
 #: src/Visibility/ReadinessAudit.php:185
 msgid ""
@@ -9810,9 +9846,9 @@ msgid ""
 "changes can still queue; inspect the stored status before relying on push "
 "delivery."
 msgstr ""
-"Most recent IndexNow batch remote endpoint کے ذریعے rejected ہوا۔ New changes"
-" پھر بھی queue ہو سکتے ہیں; push delivery پر rely کرنے سے پہلے stored status "
-"inspect کریں۔"
+"Most recent IndexNow batch remote endpoint کے ذریعے rejected ہوا۔ New "
+"changes پھر بھی queue ہو سکتے ہیں; push delivery پر rely کرنے سے پہلے stored"
+" status inspect کریں۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:227
 msgid ""
@@ -9829,30 +9865,36 @@ msgid "The operation stopped safely. Public SEO output remains unchanged."
 msgstr "Operation محفوظ طور پر روک دی گئی۔ Public SEO output unchanged رہتا ہے۔"
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:37
-msgid "The packaged SHA256 manifest should be present for support/release provenance."
-msgstr "Support/release provenance کے لیے packaged SHA256 manifest present ہونا چاہیے۔"
+msgid ""
+"The packaged SHA256 manifest should be present for support/release "
+"provenance."
+msgstr ""
+"Support/release provenance کے لیے packaged SHA256 manifest present ہونا "
+"چاہیے۔"
 
 #: src/Admin/SeoEditorController.php:1069
 msgid ""
 "The preview uses your explicit title/description when present and safe "
 "WordPress fallbacks otherwise. The focus keyphrase guides analysis while "
-"output follows current SEO metadata standards. Content-body checks follow the"
-" current editor draft and confirm again after Update."
+"output follows current SEO metadata standards. Content-body checks follow "
+"the current editor draft and confirm again after Update."
 msgstr ""
 "Preview explicit title/description ہونے پر انہیں استعمال کرتا ہے اور ورنہ "
-"safe WordPress fallbacks۔ Focus keyphrase analysis guide کرتا ہے جبکہ output "
-"current SEO metadata standards follow کرتا ہے۔ Content-body checks current "
+"safe WordPress fallbacks۔ Focus keyphrase analysis guide کرتا ہے جبکہ output"
+" current SEO metadata standards follow کرتا ہے۔ Content-body checks current "
 "editor draft follow کرتے ہیں اور Update کے بعد پھر confirm ہوتے ہیں۔"
 
 #: src/Admin/AdminController.php:919
 msgid ""
 "The previous stopped run is preserved for diagnosis. Start the safe "
 "preparation again; YSEO will run a fresh dry-run, seal a fresh rollback "
-"backup and retry shadow import while preserving current public SEO authority."
+"backup and retry shadow import while preserving current public SEO "
+"authority."
 msgstr ""
-"Previous stopped run diagnosis کے لیے preserved ہے۔ Safe preparation پھر شروع"
-" کریں; YSEO fresh dry-run چلائے گا, fresh rollback backup seal کرے گا اور "
-"current public SEO authority preserve کرتے ہوئے shadow import retry کرے گا۔"
+"Previous stopped run diagnosis کے لیے preserved ہے۔ Safe preparation پھر "
+"شروع کریں; YSEO fresh dry-run چلائے گا, fresh rollback backup seal کرے گا "
+"اور current public SEO authority preserve کرتے ہوئے shadow import retry کرے "
+"گا۔"
 
 #: src/Admin/SeoEditorController.php:1959
 msgid ""
@@ -9860,9 +9902,9 @@ msgid ""
 "phrases so YSEO can review topical coverage while keeping title wording "
 "editorially natural."
 msgstr ""
-"Primary keyphrase scoring anchor رہتا ہے۔ چار تک supporting phrases شامل کریں"
-" تاکہ YSEO topical coverage review کر سکے, title wording editorially natural "
-"رکھتے ہوئے۔"
+"Primary keyphrase scoring anchor رہتا ہے۔ چار تک supporting phrases شامل "
+"کریں تاکہ YSEO topical coverage review کر سکے, title wording editorially "
+"natural رکھتے ہوئے۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:406
 msgid "The product has both category context and structured WooCommerce attributes."
@@ -9912,8 +9954,8 @@ msgid ""
 "Consider aligning the resource URL with the focus keyphrase when the "
 "editorial benefit justifies the redirect."
 msgstr ""
-"Editorial benefit redirect justify کرے تو resource URL کو focus keyphrase کے "
-"ساتھ align کرنے پر غور کریں۔"
+"Editorial benefit redirect justify کرے تو resource URL کو focus keyphrase کے"
+" ساتھ align کرنے پر غور کریں۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:465
 msgid "The resource is eligible for normal search discovery."
@@ -9934,8 +9976,8 @@ msgid ""
 "with 2.70.1 diagnostics."
 msgstr ""
 "Saved migration state conflicts report کرتا ہے۔ یہ older run field-level "
-"evidence persistence سے پہلے کا ہے۔ 2.70.1 diagnostics کے ساتھ reproduce کرنے"
-" کے لیے fresh safe preparation چلائیں۔"
+"evidence persistence سے پہلے کا ہے۔ 2.70.1 diagnostics کے ساتھ reproduce "
+"کرنے کے لیے fresh safe preparation چلائیں۔"
 
 #: src/Admin/AdminController.php:1599
 msgid "Selected verified portability source: activation required."
@@ -9962,52 +10004,52 @@ msgid ""
 "The source scan completed and preserved public output. Create the rollback "
 "backup while this verification is fresh."
 msgstr ""
-"Source scan complete ہوا اور public output preserved رہا۔ Verification fresh "
-"رہتے ہوئے rollback backup بنائیں۔"
+"Source scan complete ہوا اور public output preserved رہا۔ Verification fresh"
+" رہتے ہوئے rollback backup بنائیں۔"
 
 #: src/Admin/SeoEditorController.php:140
 msgid ""
 "The staged AI draft was discarded. Saved YSEO and Yoast metadata remain "
 "unchanged."
 msgstr ""
-"Staged AI draft discard کیا گیا۔ Saved YSEO اور Yoast metadata unchanged رہتے"
-" ہیں۔"
+"Staged AI draft discard کیا گیا۔ Saved YSEO اور Yoast metadata unchanged "
+"رہتے ہیں۔"
 
 #: src/Admin/SeoEditorController.php:139
 msgid ""
 "The staged AI draft was loaded into the form only. Review it and Update the "
 "post to save."
 msgstr ""
-"Staged AI draft صرف form میں load ہوا۔ Review کریں اور save کرنے کے لیے post "
-"Update کریں۔"
+"Staged AI draft صرف form میں load ہوا۔ Review کریں اور save کرنے کے لیے post"
+" Update کریں۔"
 
 #: src/Visibility/ReadinessAudit.php:82
 msgid ""
-"The static front page includes the local YSEO Preferred Sources link helper. "
-"Selection remains a user decision in Google."
+"The static front page includes the local YSEO Preferred Sources link helper."
+" Selection remains a user decision in Google."
 msgstr ""
 "Static front page local YSEO Preferred Sources link helper شامل کرتا ہے۔ "
 "Selection Google میں user decision رہتی ہے۔"
 
 #: src/Migration/Diagnostics/MigrationConflictInspector.php:50
 msgid ""
-"The stopped 2.70.0 import matches the partial-global-shadow merge regression "
-"fixed in 2.70.1. Existing mirrored global keys match Yoast; only additional "
-"verified keys were missing."
+"The stopped 2.70.0 import matches the partial-global-shadow merge regression"
+" fixed in 2.70.1. Existing mirrored global keys match Yoast; only additional"
+" verified keys were missing."
 msgstr ""
-"Stopped 2.70.0 import partial-global-shadow merge regression سے match کرتا ہے"
-" جو 2.70.1 میں fixed ہے۔ Existing mirrored global keys Yoast سے match کرتے "
-"ہیں; صرف additional verified keys missing تھے۔"
+"Stopped 2.70.0 import partial-global-shadow merge regression سے match کرتا "
+"ہے جو 2.70.1 میں fixed ہے۔ Existing mirrored global keys Yoast سے match کرتے"
+" ہیں; صرف additional verified keys missing تھے۔"
 
 #: src/Admin/AdminController.php:854
 msgid ""
-"The test stores only bounded HTTP evidence: status, MIME type, YSEO transport"
-" marker, XML body shape and known cache headers. The sitemap body stays "
-"outside stored evidence."
+"The test stores only bounded HTTP evidence: status, MIME type, YSEO "
+"transport marker, XML body shape and known cache headers. The sitemap body "
+"stays outside stored evidence."
 msgstr ""
 "Test صرف bounded HTTP evidence store کرتا ہے: status, MIME type, YSEO "
-"transport marker, XML body shape اور known cache headers۔ Sitemap body stored"
-" evidence سے باہر رہتا ہے۔"
+"transport marker, XML body shape اور known cache headers۔ Sitemap body "
+"stored evidence سے باہر رہتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:782
 msgid ""
@@ -10016,8 +10058,8 @@ msgid ""
 "keeping rendered HTML parsing unnecessary."
 msgstr ""
 "Themes اور plugins typed metadata surface سے current page, post, URL, term, "
-"author, homepage یا post-type archive metadata request کر سکتے ہیں, rendered "
-"HTML parsing کی ضرورت کے بغیر۔"
+"author, homepage یا post-type archive metadata request کر سکتے ہیں, rendered"
+" HTML parsing کی ضرورت کے بغیر۔"
 
 #: src/Admin/AdminController.php:894
 msgid "Yoast mirroring activates when a live Yoast source is detected."
@@ -10049,20 +10091,20 @@ msgstr ""
 
 #: src/Admin/AdminController.php:710
 msgid ""
-"These checks report local configuration and Yablonsky SEO contract evidence. "
-"Rankings, citations, crawler visits and remote index coverage require "
+"These checks report local configuration and Yablonsky SEO contract evidence."
+" Rankings, citations, crawler visits and remote index coverage require "
 "external evidence."
 msgstr ""
-"یہ checks local configuration اور Yablonsky SEO contract evidence report کرتے"
-" ہیں۔ Rankings, citations, crawler visits اور remote index coverage کو "
+"یہ checks local configuration اور Yablonsky SEO contract evidence report "
+"کرتے ہیں۔ Rankings, citations, crawler visits اور remote index coverage کو "
 "external evidence چاہیے۔"
 
 #: src/Admin/SeoEditorController.php:501
 msgid ""
 "These controls reduce duplicate or unused WordPress surfaces. They start in "
 "Standby. Keep every feed, REST or discovery surface that real users or "
-"integrations depend on; ranking outcomes remain determined by external search"
-" systems."
+"integrations depend on; ranking outcomes remain determined by external "
+"search systems."
 msgstr ""
 "یہ controls duplicate یا unused WordPress surfaces کم کرتے ہیں۔ Standby سے "
 "شروع ہوتے ہیں۔ ہر feed, REST یا discovery surface رکھیں جس پر real users یا "
@@ -10081,7 +10123,9 @@ msgstr ""
 msgid ""
 "Third-party/custom taxonomy: excluded until its search value is explicitly "
 "confirmed."
-msgstr "Third-party/custom taxonomy: search value explicitly confirm ہونے تک excluded۔"
+msgstr ""
+"Third-party/custom taxonomy: search value explicitly confirm ہونے تک "
+"excluded۔"
 
 #: src/Discovery/DiscoveryAdminController.php:183
 msgid ""
@@ -10089,8 +10133,8 @@ msgid ""
 "Performance can add acceleration, while Commerce Feeds works independently."
 msgstr ""
 "یہ catalog اتنا بڑا ہے کہ cache/origin delivery معنی رکھتا ہے۔ Yablonsky "
-"Performance acceleration شامل سکتا ہے, جبکہ Commerce Feeds independently کام "
-"کرتا ہے۔"
+"Performance acceleration شامل سکتا ہے, جبکہ Commerce Feeds independently کام"
+" کرتا ہے۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:341
 msgid ""
@@ -10115,29 +10159,29 @@ msgstr "یہ feed intentionally disabled ہے۔"
 #: src/SEO/NotFound/NotFoundAdminController.php:193
 msgid ""
 "This is YSEO’s local deterministic path triage policy for SEO, access-like, "
-"technical and probe-like 404s. The historical inventory is current and every "
-"new 404 is classified immediately when recorded. Security verdicts remain "
+"technical and probe-like 404s. The historical inventory is current and every"
+" new 404 is classified immediately when recorded. Security verdicts remain "
 "with the security layer."
 msgstr ""
 "یہ SEO, access-like, technical اور probe-like 404s کے لیے YSEO کی local "
 "deterministic path triage policy ہے۔ Historical inventory current ہے اور ہر "
-"نیا 404 record ہوتے ہی classify ہوتا ہے۔ Security verdicts security layer کے "
-"پاس رہتے ہیں۔"
+"نیا 404 record ہوتے ہی classify ہوتا ہے۔ Security verdicts security layer کے"
+" پاس رہتے ہیں۔"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:368
 msgid ""
-"This is a coarse referrer-engine breakdown of local organic entrances. Query "
-"and user-profile analytics remain outside this local view."
+"This is a coarse referrer-engine breakdown of local organic entrances. Query"
+" and user-profile analytics remain outside this local view."
 msgstr ""
-"یہ local organic entrances کا coarse referrer-engine breakdown ہے۔ Query اور "
-"user-profile analytics local view سے باہر رہتے ہیں۔"
+"یہ local organic entrances کا coarse referrer-engine breakdown ہے۔ Query اور"
+" user-profile analytics local view سے باہر رہتے ہیں۔"
 
 #: src/Admin/AdminController.php:1006
 msgid ""
 "This local operational audit reports local readiness evidence. The "
 "downloadable JSON contains bounded diagnostics while sensitive API keys, "
-"content bodies, email addresses, raw SEO values and database credentials stay"
-" out of the export."
+"content bodies, email addresses, raw SEO values and database credentials "
+"stay out of the export."
 msgstr ""
 "یہ local operational audit local readiness evidence report کرتا ہے۔ "
 "Downloadable JSON bounded diagnostics رکھتا ہے, جبکہ sensitive API keys, "
@@ -10146,15 +10190,15 @@ msgstr ""
 
 #: src/Admin/AdminController.php:891
 msgid ""
-"This is intentionally separate from takeover evidence. It copies exact Yoast "
-"values only into empty YSEO shadow fields in bounded batches, preserves "
+"This is intentionally separate from takeover evidence. It copies exact Yoast"
+" values only into empty YSEO shadow fields in bounded batches, preserves "
 "existing YSEO edits and Yoast source data, and keeps public authority "
 "unchanged. Use it to compare both editors long before takeover."
 msgstr ""
-"یہ takeover evidence سے جان بوجھ کر الگ ہے۔ Exact Yoast values صرف empty YSEO"
-" shadow fields میں bounded batches سے copy کرتا ہے, existing YSEO edits اور "
-"Yoast source data preserve کرتا ہے اور public authority unchanged رکھتا ہے۔ "
-"Takeover سے بہت پہلے دونوں editors compare کرنے کے لیے استعمال کریں۔"
+"یہ takeover evidence سے جان بوجھ کر الگ ہے۔ Exact Yoast values صرف empty "
+"YSEO shadow fields میں bounded batches سے copy کرتا ہے, existing YSEO edits "
+"اور Yoast source data preserve کرتا ہے اور public authority unchanged رکھتا "
+"ہے۔ Takeover سے بہت پہلے دونوں editors compare کرنے کے لیے استعمال کریں۔"
 
 #: src/Analysis/ReadabilityAnalyzer.php:138
 msgid ""
@@ -10179,8 +10223,8 @@ msgid ""
 "This local wording analysis leaves content unchanged and runs entirely on-"
 "site."
 msgstr ""
-"یہ local wording analysis content unchanged چھوڑتی ہے اور مکمل طور پر on-site"
-" چلتی ہے۔"
+"یہ local wording analysis content unchanged چھوڑتی ہے اور مکمل طور پر on-"
+"site چلتی ہے۔"
 
 #: src/Admin/SeoEditorController.php:1083
 msgid "This page as an AI-readable resource"
@@ -10193,24 +10237,24 @@ msgstr "یہ page primary entity declare کرتا ہے۔"
 #: src/Admin/SeoEditorController.php:1025
 msgid ""
 "This proposal was staged while source authority was protected. Loading it "
-"changes only the open form; nothing is saved until you review and Update the "
-"post."
+"changes only the open form; nothing is saved until you review and Update the"
+" post."
 msgstr ""
-"یہ proposal source authority protected رہتے staged ہوا۔ Load کرنے سے صرف open"
-" form بدلتا ہے; review اور post Update کرنے تک کچھ save نہیں ہوتا۔"
+"یہ proposal source authority protected رہتے staged ہوا۔ Load کرنے سے صرف "
+"open form بدلتا ہے; review اور post Update کرنے تک کچھ save نہیں ہوتا۔"
 
 #: src/Visibility/ReadinessAudit.php:213
 msgid ""
-"This request shows Cloudflare edge evidence while local intent allows Search "
-"and disallows Training. Verify Cloudflare uses Disallow AI Training rather "
-"than Training=Block or Block on pages with ads, because those modes can also "
-"block mixed-use Googlebot, Bingbot and Applebot search crawling."
+"This request shows Cloudflare edge evidence while local intent allows Search"
+" and disallows Training. Verify Cloudflare uses Disallow AI Training rather "
+"than Training=Block or Block on pages with ads, because those modes can also"
+" block mixed-use Googlebot, Bingbot and Applebot search crawling."
 msgstr ""
-"یہ request Cloudflare edge evidence دکھاتی ہے جبکہ local intent Search allow "
-"اور Training disallow کرتا ہے۔ Verify کریں کہ Cloudflare Disallow AI Training"
-" استعمال کرتا ہے, Training=Block یا Block نہیں, کیونکہ ads والے pages پر وہ "
-"mixed-use Googlebot, Bingbot اور Applebot search crawling بھی block کر سکتے "
-"ہیں۔"
+"یہ request Cloudflare edge evidence دکھاتی ہے جبکہ local intent Search allow"
+" اور Training disallow کرتا ہے۔ Verify کریں کہ Cloudflare Disallow AI "
+"Training استعمال کرتا ہے, Training=Block یا Block نہیں, کیونکہ ads والے "
+"pages پر وہ mixed-use Googlebot, Bingbot اور Applebot search crawling بھی "
+"block کر سکتے ہیں۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:480
 msgid "This resource is eligible for normal search and retrieval discovery."
@@ -10229,8 +10273,8 @@ msgid ""
 "This saved resource is queued for the local link index. It will be indexed "
 "automatically in a bounded background batch or on the next Update."
 msgstr ""
-"یہ saved resource local link index کے لیے queued ہے۔ Bounded background batch"
-" یا next Update پر automatically index ہوگا۔"
+"یہ saved resource local link index کے لیے queued ہے۔ Bounded background "
+"batch یا next Update پر automatically index ہوگا۔"
 
 #: src/AI/Settings/SocialTemplateSuggestionService.php:30
 msgid "This social template family is retired."
@@ -10238,12 +10282,12 @@ msgstr "یہ سوشل ٹیمپلیٹ خاندان ریٹائر ہو چکا ہے�
 
 #: src/Admin/AdminController.php:901
 msgid ""
-"This surface activates only when a supported competing provider is detected. "
-"Only verified explicit source storage is eligible for preserve-only "
+"This surface activates only when a supported competing provider is detected."
+" Only verified explicit source storage is eligible for preserve-only "
 "portability."
 msgstr ""
-"یہ surface صرف supported competing provider detect ہونے پر activate ہوتی ہے۔ "
-"صرف verified explicit source storage preserve-only portability کے لیے "
+"یہ surface صرف supported competing provider detect ہونے پر activate ہوتی ہے۔"
+" صرف verified explicit source storage preserve-only portability کے لیے "
 "eligible ہے۔"
 
 #: src/Admin/AdminController.php:450
@@ -10257,8 +10301,8 @@ msgstr ""
 #: src/Admin/SeoEditorController.php:452
 msgid ""
 "Three separate sources serve different jobs: the preferred page image can "
-"influence search thumbnails, the Site Icon supplies favicon identity, and the"
-" Organization logo represents the publisher/entity."
+"influence search thumbnails, the Site Icon supplies favicon identity, and "
+"the Organization logo represents the publisher/entity."
 msgstr ""
 "تین الگ sources الگ jobs کرتے ہیں: preferred page image search thumbnails "
 "متاثر کر سکتی ہے, Site Icon favicon identity دیتا ہے, اور Organization logo "
@@ -10266,9 +10310,9 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:996
 msgid ""
-"Three working layers in one familiar editor: SEO for search presentation, AEO"
-" for answer extraction, and GEO for AI understanding and retrieval. Scores "
-"are transparent local readiness heuristics."
+"Three working layers in one familiar editor: SEO for search presentation, "
+"AEO for answer extraction, and GEO for AI understanding and retrieval. "
+"Scores are transparent local readiness heuristics."
 msgstr ""
 "ایک familiar editor میں تین working layers: search presentation کے لیے SEO, "
 "answer extraction کے لیے AEO, AI understanding اور retrieval کے لیے GEO۔ "
@@ -10288,11 +10332,12 @@ msgstr "عنوانات اور تفصیلات"
 
 #: src/Admin/AdminController.php:497
 msgid ""
-"Titles, descriptions, canonical URLs, robots, social/search images, redirects"
-" and sitemaps. This is the classic search layer users already know."
+"Titles, descriptions, canonical URLs, robots, social/search images, "
+"redirects and sitemaps. This is the classic search layer users already know."
 msgstr ""
-"Titles, descriptions, canonical URLs, robots, social/search images, redirects"
-" اور sitemaps۔ یہ classic search layer ہے جسے users پہلے سے جانتے ہیں۔"
+"Titles, descriptions, canonical URLs, robots, social/search images, "
+"redirects اور sitemaps۔ یہ classic search layer ہے جسے users پہلے سے جانتے "
+"ہیں۔"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:227
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:169
@@ -10351,8 +10396,8 @@ msgstr "منتقلی-لفظ ثبوت"
 
 #: src/Admin/SeoEditorController.php:407
 msgid ""
-"Translation coverage is release evidence. Yablonsky Multilingual remains the "
-"language and URL authority for public content."
+"Translation coverage is release evidence. Yablonsky Multilingual remains the"
+" language and URL authority for public content."
 msgstr ""
 "Translation coverage release evidence ہے۔ Yablonsky Multilingual public "
 "content کے لیے language اور URL authority رہتا ہے۔"
@@ -10467,8 +10512,8 @@ msgid ""
 "Up to 100 selected rows. Redirect/410 is limited to SEO candidates; non-SEO "
 "evidence can only be dismissed."
 msgstr ""
-"زیادہ سے زیادہ 100 selected rows۔ Redirect/410 SEO candidates تک limited ہے; "
-"non-SEO evidence صرف dismiss کیا جا سکتا ہے۔"
+"زیادہ سے زیادہ 100 selected rows۔ Redirect/410 SEO candidates تک limited ہے;"
+" non-SEO evidence صرف dismiss کیا جا سکتا ہے۔"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:186
 msgid "Update policy"
@@ -10498,16 +10543,16 @@ msgstr "Editors یا bounded jobs میں AI استعمال کریں۔"
 
 #: src/Admin/AdminController.php:614
 msgid ""
-"Use Bulk SEO Editor for every site-wide AI metadata campaign. That workspace "
-"makes the resource-language scope explicit, supports one/several/all "
-"languages, shows durable progress with elapsed time and ETA, and can pause or"
-" resume after browser closure, PHP timeout or a transient provider error."
+"Use Bulk SEO Editor for every site-wide AI metadata campaign. That workspace"
+" makes the resource-language scope explicit, supports one/several/all "
+"languages, shows durable progress with elapsed time and ETA, and can pause "
+"or resume after browser closure, PHP timeout or a transient provider error."
 msgstr ""
 "ہر site-wide AI metadata campaign کے لیے Bulk SEO Editor استعمال کریں۔ "
-"Workspace resource-language scope explicit کرتا ہے, one/several/all languages"
-" support کرتا ہے, elapsed time اور ETA کے ساتھ durable progress دکھاتا ہے اور"
-" browser closure, PHP timeout یا transient provider error کے بعد pause/resume"
-" کر سکتا ہے۔"
+"Workspace resource-language scope explicit کرتا ہے, one/several/all "
+"languages support کرتا ہے, elapsed time اور ETA کے ساتھ durable progress "
+"دکھاتا ہے اور browser closure, PHP timeout یا transient provider error کے "
+"بعد pause/resume کر سکتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:462
 msgid ""
@@ -10561,8 +10606,8 @@ msgid ""
 "access and infrastructure probes to review or discard instead."
 msgstr ""
 "Redirects صرف genuine content URLs کے لیے استعمال کریں جو move ہوئے ہوں۔ "
-"Security, access اور infrastructure probes کو review یا discard کی طرف route "
-"کریں۔"
+"Security, access اور infrastructure probes کو review یا discard کی طرف route"
+" کریں۔"
 
 #: src/Admin/SeoEditorController.php:710
 msgid "Use text model"
@@ -10574,8 +10619,8 @@ msgstr "جہاں invitation meaningful ہو وہاں shortcode استعمال ک
 
 #: src/Admin/SeoEditorController.php:780
 msgid ""
-"Use typed resources for homepage, posts page, posts/products, terms, authors "
-"and post-type archives with explicit resource identity."
+"Use typed resources for homepage, posts page, posts/products, terms, authors"
+" and post-type archives with explicit resource identity."
 msgstr ""
 "Homepage, posts page, posts/products, terms, authors اور post-type archives "
 "کے لیے explicit resource identity والے typed resources استعمال کریں۔"
@@ -10586,8 +10631,8 @@ msgstr "جب XML-RPC pingbacks publishing workflow سے باہر ہوں تب ا�
 
 #: src/Admin/SeoEditorController.php:709
 msgid ""
-"Used for content planning, summaries and optimization guidance. Auto uses the"
-" workspace Writer model."
+"Used for content planning, summaries and optimization guidance. Auto uses "
+"the workspace Writer model."
 msgstr ""
 "Content planning, summaries اور optimization guidance کے لیے استعمال۔ Auto "
 "workspace Writer model استعمال کرتا ہے۔"
@@ -10625,8 +10670,8 @@ msgid ""
 "Useful when date archives duplicate normal article discovery and editorial "
 "value resides in the primary articles."
 msgstr ""
-"جب date archives normal article discovery duplicate کریں اور editorial value "
-"primary articles میں ہو تب useful۔"
+"جب date archives normal article discovery duplicate کریں اور editorial value"
+" primary articles میں ہو تب useful۔"
 
 #: src/Admin/SeoEditorController.php:514
 msgid ""
@@ -10655,8 +10700,8 @@ msgid ""
 "HTML."
 msgstr ""
 "Namespaced sitemap extension سے ہر canonical URL کو اس کے .md alternate اور "
-"covering llms.txt سے attach کرتا ہے۔ Standard sitemap loc URLs canonical HTML"
-" رہتے ہیں۔"
+"covering llms.txt سے attach کرتا ہے۔ Standard sitemap loc URLs canonical "
+"HTML رہتے ہیں۔"
 
 #: src/Admin/SeoEditorController.php:455
 msgid "Using the native WordPress Site Icon."
@@ -10681,11 +10726,13 @@ msgid ""
 "Complete the variable product structure with differentiating variation "
 "attributes."
 msgstr ""
-"Differentiating variation attributes کے ساتھ variable product structure مکمل "
-"کریں۔"
+"Differentiating variation attributes کے ساتھ variable product structure مکمل"
+" کریں۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:411
-msgid "Variation count and differentiating attributes are available from WooCommerce."
+msgid ""
+"Variation count and differentiating attributes are available from "
+"WooCommerce."
 msgstr "Variation count اور differentiating attributes WooCommerce سے available ہیں۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:411
@@ -10718,12 +10765,12 @@ msgstr "تصدیق شدہ cutover complete"
 #: src/Admin/AdminController.php:1296
 msgid ""
 "Verified explicit source fields can be mirrored preserve-only while the "
-"current provider remains public authority. Automatic takeover activates only "
-"after a full parity and rollback contract."
+"current provider remains public authority. Automatic takeover activates only"
+" after a full parity and rollback contract."
 msgstr ""
 "Verified explicit source fields preserve-only mirror کیے جا سکتے ہیں جبکہ "
-"current provider public authority رہتا ہے۔ Automatic takeover صرف full parity"
-" اور rollback contract کے بعد activate ہوتا ہے۔"
+"current provider public authority رہتا ہے۔ Automatic takeover صرف full "
+"parity اور rollback contract کے بعد activate ہوتا ہے۔"
 
 #: src/Admin/AdminController.php:256
 msgid "Verified records"
@@ -10771,10 +10818,10 @@ msgstr "ویڈیو & News SEO"
 
 #: src/Admin/SeoEditorController.php:1128
 msgid ""
-"Video SEO emits VideoObject and a dedicated video sitemap only when a usable "
-"video and thumbnail are available. News SEO includes only explicitly enabled,"
-" recent public posts with a proven resource language in the Google News "
-"sitemap."
+"Video SEO emits VideoObject and a dedicated video sitemap only when a usable"
+" video and thumbnail are available. News SEO includes only explicitly "
+"enabled, recent public posts with a proven resource language in the Google "
+"News sitemap."
 msgstr ""
 "Video SEO صرف usable video اور thumbnail دستیاب ہونے پر VideoObject اور "
 "dedicated video sitemap emit کرتا ہے۔ News SEO Google News sitemap میں صرف "
@@ -10843,16 +10890,16 @@ msgid ""
 "Owner identity can carry description, external sameAs and Person expertise; "
 "content can add Article, Service or SoftwareApplication entities."
 msgstr ""
-"جب Yablonsky SEO public authority own کرتا ہے تب WebSite اور WebPage generate"
-" ہوتے ہیں۔ Owner identity description, external sameAs اور Person expertise "
-"رکھ سکتی ہے; content Article, Service یا SoftwareApplication entities شامل "
-"سکتا ہے۔"
+"جب Yablonsky SEO public authority own کرتا ہے تب WebSite اور WebPage "
+"generate ہوتے ہیں۔ Owner identity description, external sameAs اور Person "
+"expertise رکھ سکتی ہے; content Article, Service یا SoftwareApplication "
+"entities شامل سکتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:1745
 msgid ""
-"Weighted readiness is %1$d/100, but the displayed score is capped at %2$d/100"
-" until the critical prerequisite below is fixed. The cap represents a "
-"readiness gate across prerequisites."
+"Weighted readiness is %1$d/100, but the displayed score is capped at "
+"%2$d/100 until the critical prerequisite below is fixed. The cap represents "
+"a readiness gate across prerequisites."
 msgstr ""
 "Weighted readiness %1$d/100 ہے, لیکن نیچے critical prerequisite fix ہونے تک "
 "displayed score %2$d/100 پر capped ہے۔ یہ cap prerequisites کے درمیان "
@@ -10877,14 +10924,14 @@ msgstr ""
 #: src/Admin/AdminController.php:808
 msgid ""
 "When Yablonsky SEO owns authority, membership is materialized locally and "
-"updated on content/meta events. In Shadow mode background sitemap indexing is"
-" paused. Old ready-state buckets stay cold; only affected buckets and the "
+"updated on content/meta events. In Shadow mode background sitemap indexing "
+"is paused. Old ready-state buckets stay cold; only affected buckets and the "
 "root manifest are invalidated."
 msgstr ""
 "جب Yablonsky SEO authority own کرتا ہے تب membership locally materialized "
-"ہوتی ہے اور content/meta events پر update ہوتی ہے۔ Shadow mode میں background"
-" sitemap indexing paused رہتی ہے۔ Old ready-state buckets cold رہتے ہیں; صرف "
-"affected buckets اور root manifest invalidate ہوتے ہیں۔"
+"ہوتی ہے اور content/meta events پر update ہوتی ہے۔ Shadow mode میں "
+"background sitemap indexing paused رہتی ہے۔ Old ready-state buckets cold "
+"رہتے ہیں; صرف affected buckets اور root manifest invalidate ہوتے ہیں۔"
 
 #: src/Admin/SeoEditorController.php:648
 msgid ""
@@ -10920,12 +10967,12 @@ msgstr "Search visibility کہاں concentrated ہے"
 msgid ""
 "While Yoast remains public authority, bulk replacement stays locked. Fill-"
 "missing first preserves the existing indexed title or description by "
-"mirroring exact Yoast metadata. Replacement becomes available after verified "
-"takeover."
+"mirroring exact Yoast metadata. Replacement becomes available after verified"
+" takeover."
 msgstr ""
 "Yoast public authority رہتے bulk replacement locked رہتا ہے۔ Fill-missing "
-"پہلے exact Yoast metadata mirror کر کے existing indexed title یا description "
-"preserve کرتا ہے۔ Verified takeover کے بعد replacement available ہوتا ہے۔"
+"پہلے exact Yoast metadata mirror کر کے existing indexed title یا description"
+" preserve کرتا ہے۔ Verified takeover کے بعد replacement available ہوتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:349
 msgid "Who is this site?"
@@ -10940,10 +10987,12 @@ msgid "Within automatic operating range"
 msgstr "Automatic operating range کے اندر"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:390
-msgid "WooCommerce exposes at least one stable product identifier (SKU, GTIN or MPN)."
+msgid ""
+"WooCommerce exposes at least one stable product identifier (SKU, GTIN or "
+"MPN)."
 msgstr ""
-"WooCommerce کم از کم ایک stable product identifier (SKU, GTIN یا MPN) expose "
-"کرتا ہے۔"
+"WooCommerce کم از کم ایک stable product identifier (SKU, GTIN یا MPN) expose"
+" کرتا ہے۔"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:395
 msgid ""
@@ -10955,13 +11004,13 @@ msgstr ""
 
 #: src/Visibility/ReadinessAudit.php:115
 msgid ""
-"WooCommerce is present. Reference a public standard store return-policy page "
-"from the Organization entity when that policy is managed on-site instead of "
-"through Merchant Center."
+"WooCommerce is present. Reference a public standard store return-policy page"
+" from the Organization entity when that policy is managed on-site instead of"
+" through Merchant Center."
 msgstr ""
-"WooCommerce present ہے۔ Policy Merchant Center کے بجائے on-site managed ہو تو"
-" Organization entity سے public standard store return-policy page reference "
-"کریں۔"
+"WooCommerce present ہے۔ Policy Merchant Center کے بجائے on-site managed ہو "
+"تو Organization entity سے public standard store return-policy page reference"
+" کریں۔"
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:19
 msgid "WordPress 6.8 or newer is required."
@@ -10995,11 +11044,11 @@ msgstr "WordPress مطابقت"
 
 #: src/Visibility/ReadinessAudit.php:45
 msgid ""
-"WordPress core sitemap remains the safe fallback until the materialized index"
-" is complete."
+"WordPress core sitemap remains the safe fallback until the materialized "
+"index is complete."
 msgstr ""
-"Materialized index complete ہونے تک WordPress core sitemap safe fallback رہتا"
-" ہے۔"
+"Materialized index complete ہونے تک WordPress core sitemap safe fallback "
+"رہتا ہے۔"
 
 #: src/Visibility/ReadinessAudit.php:26
 msgid "WordPress is configured to allow normal public indexing decisions."
@@ -11023,9 +11072,9 @@ msgid ""
 "least 8×8 and recommends an icon larger than 48×48 for robust search "
 "presentation."
 msgstr ""
-"WordPress site icon %1$d×%2$d px ہے۔ Google کم از کم 8×8 square icon required"
-" کرتا ہے اور robust search presentation کے لیے 48×48 سے بڑا icon recommend "
-"کرتا ہے۔"
+"WordPress site icon %1$d×%2$d px ہے۔ Google کم از کم 8×8 square icon "
+"required کرتا ہے اور robust search presentation کے لیے 48×48 سے بڑا icon "
+"recommend کرتا ہے۔"
 
 #: src/Visibility/ReadinessAudit.php:33
 msgid "WordPress virtual"
@@ -11033,19 +11082,20 @@ msgstr "WordPress ورچوئل"
 
 #: src/Admin/AdminController.php:117
 msgid ""
-"WordPress.org keeps plugin activation status and deletion under administrator"
-" control. Deactivate or delete the historical plugin manually from Plugins "
-"when you are ready; administrator action remains authoritative."
+"WordPress.org keeps plugin activation status and deletion under "
+"administrator control. Deactivate or delete the historical plugin manually "
+"from Plugins when you are ready; administrator action remains authoritative."
 msgstr ""
-"WordPress.org plugin activation status اور deletion administrator control میں"
-" رکھتا ہے۔ Ready ہونے پر historical plugin کو Plugins سے manually deactivate "
-"یا delete کریں; administrator action authoritative رہتا ہے۔"
+"WordPress.org plugin activation status اور deletion administrator control "
+"میں رکھتا ہے۔ Ready ہونے پر historical plugin کو Plugins سے manually "
+"deactivate یا delete کریں; administrator action authoritative رہتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:134
 msgid "Working…"
 msgstr "کام جاری…"
 
-#: src/Admin/AdminController.php:367 src/Admin/Bulk/BulkSeoEditorController.php:136
+#: src/Admin/AdminController.php:367
+#: src/Admin/Bulk/BulkSeoEditorController.php:136
 #: src/Admin/SeoEditorController.php:686
 msgid "Workspace"
 msgstr "ورک اسپیس"
@@ -11056,9 +11106,9 @@ msgstr "Writer compute نے unexpected canary payload واپس کیا۔"
 
 #: src/Admin/SeoEditorController.php:1246
 msgid ""
-"Writer compute verified through structured SSE recovery. The live stream did "
-"not expose the expected final document marker, but the complete JSON payload "
-"was recovered and validated without a second AI request."
+"Writer compute verified through structured SSE recovery. The live stream did"
+" not expose the expected final document marker, but the complete JSON "
+"payload was recovered and validated without a second AI request."
 msgstr ""
 "Writer compute structured SSE recovery سے verified ہوا۔ Live stream نے "
 "expected final document marker expose نہیں کیا, لیکن complete JSON payload "
@@ -11070,8 +11120,8 @@ msgstr "Writer compute verified۔ Structured AI generation ready ہے۔"
 
 #: src/Admin/SeoEditorController.php:1248
 msgid ""
-"Writer compute verified. The final document resource and structured JSON path"
-" both passed."
+"Writer compute verified. The final document resource and structured JSON "
+"path both passed."
 msgstr ""
 "Writer compute verified۔ Final document resource اور structured JSON path "
 "دونوں pass ہوئے۔"
@@ -11123,8 +11173,8 @@ msgstr ""
 
 #: src/Admin/AdminController.php:1002
 msgid ""
-"YPS remains only as a legacy compatibility prefix for existing options, meta,"
-" hooks and migration state."
+"YPS remains only as a legacy compatibility prefix for existing options, "
+"meta, hooks and migration state."
 msgstr ""
 "YPS صرف existing options, meta, hooks اور migration state کے legacy "
 "compatibility prefix کے طور پر رہتا ہے۔"
@@ -11132,8 +11182,8 @@ msgstr ""
 #: src/Admin/AdminController.php:1271
 msgid ""
 "YSEO 2.70.0 compared the entire global shadow option after Stage 0 had "
-"intentionally mirrored only a subset. 2.70.1 merges verified missing keys per"
-" field and does not overwrite differing YSEO values."
+"intentionally mirrored only a subset. 2.70.1 merges verified missing keys "
+"per field and does not overwrite differing YSEO values."
 msgstr ""
 "YSEO 2.70.0 نے entire global shadow option compare کیا جبکہ Stage 0 نے جان "
 "بوجھ کر صرف subset mirror کیا تھا۔ 2.70.1 verified missing keys per-field "
@@ -11153,15 +11203,15 @@ msgstr ""
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:149
 msgid ""
-"YSEO counts privacy-minimised organic landing entrances locally using cookie-"
-"free, IP-free local evidence. Search impressions, query text and average "
-"ranking position live on the search-engine side and therefore use an "
-"authorized connector such as Search Console or another future provider."
+"YSEO counts privacy-minimised organic landing entrances locally using "
+"cookie-free, IP-free local evidence. Search impressions, query text and "
+"average ranking position live on the search-engine side and therefore use an"
+" authorized connector such as Search Console or another future provider."
 msgstr ""
-"YSEO cookie-free, IP-free local evidence سے privacy-minimised organic landing"
-" entrances locally count کرتا ہے۔ Search impressions, query text اور average "
-"ranking position search-engine side پر رہتے ہیں, اس لیے authorized connector "
-"جیسے Search Console یا future provider استعمال ہوتا ہے۔"
+"YSEO cookie-free, IP-free local evidence سے privacy-minimised organic "
+"landing entrances locally count کرتا ہے۔ Search impressions, query text اور "
+"average ranking position search-engine side پر رہتے ہیں, اس لیے authorized "
+"connector جیسے Search Console یا future provider استعمال ہوتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:618
 msgid ""
@@ -11170,15 +11220,15 @@ msgid ""
 "normal HTML URL remains canonical."
 msgstr ""
 "YSEO root /llms.txt plus optional scoped /section/llms.txt files publish کر "
-"سکتا ہے۔ ہر eligible resource اپنا clean .md alternate رکھتا ہے, جبکہ normal "
-"HTML URL canonical رہتا ہے۔"
+"سکتا ہے۔ ہر eligible resource اپنا clean .md alternate رکھتا ہے, جبکہ normal"
+" HTML URL canonical رہتا ہے۔"
 
 #: src/Admin/SeoEditorController.php:616
 msgid ""
 "External CDN/WAF policy remains an edge-layer source of truth. If this site "
-"uses Cloudflare and you want Search allowed while Training is refused, verify"
-" Cloudflare uses Disallow AI Training instead of Training=Block or Block on "
-"pages with ads."
+"uses Cloudflare and you want Search allowed while Training is refused, "
+"verify Cloudflare uses Disallow AI Training instead of Training=Block or "
+"Block on pages with ads."
 msgstr ""
 "External CDN/WAF policy edge-layer source of truth رہتی ہے۔ Site Cloudflare "
 "استعمال کرے اور Search allow اور Training refuse کرنا ہو تو verify کریں کہ "
@@ -11204,9 +11254,9 @@ msgstr ""
 #: src/SEO/NotFound/NotFoundAdminController.php:164
 msgid ""
 "YSEO emits privacy-light non-SEO evidence for a security provider. A "
-"connected provider can consume new observations and historical batches, then "
-"assume evidence ownership locally. Blocking, CAPTCHA and rate limits remain "
-"security responsibilities."
+"connected provider can consume new observations and historical batches, then"
+" assume evidence ownership locally. Blocking, CAPTCHA and rate limits remain"
+" security responsibilities."
 msgstr ""
 "YSEO security provider کے لیے privacy-light non-SEO evidence emit کرتا ہے۔ "
 "Connected provider نئی observations اور historical batches consume کر کے "
@@ -11236,8 +11286,8 @@ msgstr "YSEO فیلڈ"
 
 #: src/Admin/SeoEditorController.php:396
 msgid ""
-"YSEO follows your WordPress user language. Language selection remains aligned"
-" with WordPress."
+"YSEO follows your WordPress user language. Language selection remains "
+"aligned with WordPress."
 msgstr ""
 "YSEO آپ کی WordPress user language follow کرتا ہے۔ Language selection "
 "WordPress کے ساتھ aligned رہتی ہے۔"
@@ -11253,14 +11303,14 @@ msgstr ""
 #: src/Admin/AdminController.php:781
 msgid ""
 "YSEO indexes links found in saved public post/page/product content, counts "
-"inbound and outbound relationships, surfaces orphaned resources and suggests "
-"unused contextual targets from shared taxonomy and title evidence. Link "
+"inbound and outbound relationships, surfaces orphaned resources and suggests"
+" unused contextual targets from shared taxonomy and title evidence. Link "
 "insertion remains editor-controlled."
 msgstr ""
-"YSEO saved public post/page/product content میں links index کرتا ہے, inbound "
-"اور outbound relationships count کرتا ہے, orphaned resources surface کرتا ہے "
-"اور shared taxonomy اور title evidence سے unused contextual targets suggest "
-"کرتا ہے۔ Link insertion editor-controlled رہتی ہے۔"
+"YSEO saved public post/page/product content میں links index کرتا ہے, inbound"
+" اور outbound relationships count کرتا ہے, orphaned resources surface کرتا "
+"ہے اور shared taxonomy اور title evidence سے unused contextual targets "
+"suggest کرتا ہے۔ Link insertion editor-controlled رہتی ہے۔"
 
 #: src/Admin/AdminController.php:308
 msgid "YSEO is changing the public authority only after verified shadow parity."
@@ -11283,8 +11333,8 @@ msgid ""
 "YSEO needs complete sentence-level text before it can evaluate sentence "
 "structure."
 msgstr ""
-"Sentence structure evaluate کرنے سے پہلے YSEO کو complete sentence-level text"
-" چاہیے۔"
+"Sentence structure evaluate کرنے سے پہلے YSEO کو complete sentence-level "
+"text چاہیے۔"
 
 #: src/Analysis/ReadabilityAnalyzer.php:93
 msgid ""
@@ -11323,8 +11373,8 @@ msgstr ""
 #: src/Admin/SeoEditorController.php:608
 msgid ""
 "YSEO stores four separate policy intents. robots.txt tokens, provider "
-"consoles, meta/X-Robots controls, CDN/WAF policy and future standards can map"
-" onto those intents while the administrator-facing model remains stable."
+"consoles, meta/X-Robots controls, CDN/WAF policy and future standards can "
+"map onto those intents while the administrator-facing model remains stable."
 msgstr ""
 "YSEO چار separate policy intents store کرتا ہے۔ robots.txt tokens, provider "
 "consoles, meta/X-Robots controls, CDN/WAF policy اور future standards ان "
@@ -11363,7 +11413,9 @@ msgid "Yablonsky AI connection steps"
 msgstr "Yablonsky AI کنکشن مراحل"
 
 #: src/Admin/SeoEditorController.php:1276
-msgid "Yablonsky AI connection verified. Account capabilities were refreshed locally."
+msgid ""
+"Yablonsky AI connection verified. Account capabilities were refreshed "
+"locally."
 msgstr "Yablonsky AI connection verified۔ Account capabilities locally refresh ہوئیں۔"
 
 #: src/AI/Content/ContentAssistService.php:82
@@ -11379,8 +11431,8 @@ msgid ""
 "Yablonsky AI did not confirm the requested planning language. No plan was "
 "accepted."
 msgstr ""
-"Yablonsky AI نے requested planning language confirm نہیں کی۔ کوئی plan accept"
-" نہیں ہوا۔"
+"Yablonsky AI نے requested planning language confirm نہیں کی۔ کوئی plan "
+"accept نہیں ہوا۔"
 
 #: src/AI/Metadata/MetadataSuggestionService.php:141
 msgid ""
@@ -11420,11 +11472,11 @@ msgstr "Yablonsky AI نے valid SEO metadata fields نہیں واپس کرے۔"
 
 #: src/AI/Settings/SiteSettingsSuggestionService.php:119
 msgid ""
-"Yablonsky AI returned site setup suggestions in a different language. Nothing"
-" was accepted."
+"Yablonsky AI returned site setup suggestions in a different language. "
+"Nothing was accepted."
 msgstr ""
-"Yablonsky AI نے الگ language میں site setup suggestions واپس کیں۔ کچھ accept "
-"نہیں ہوا۔"
+"Yablonsky AI نے الگ language میں site setup suggestions واپس کیں۔ کچھ accept"
+" نہیں ہوا۔"
 
 #: src/AI/Settings/SocialTemplateSuggestionService.php:89
 msgid ""
@@ -11460,8 +11512,8 @@ msgstr "Yablonsky SEO سیٹنگز"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:484
 msgid ""
-"Yablonsky SEO can emit a connected WebPage graph; explicit page/entity types "
-"add detail when appropriate."
+"Yablonsky SEO can emit a connected WebPage graph; explicit page/entity types"
+" add detail when appropriate."
 msgstr ""
 "Yablonsky SEO connected WebPage graph emit کر سکتا ہے; appropriate ہونے پر "
 "explicit page/entity types detail شامل کرتے ہیں۔"
@@ -11488,8 +11540,8 @@ msgstr "وسیلہ سطح کی انڈیکسنگ فعال رہتی ہے۔"
 
 #: src/Visibility/ReadinessAudit.php:202
 msgid ""
-"Yablonsky SEO leaves existing crawler/content-use policy untouched until the "
-"administrator explicitly enables verified adapters."
+"Yablonsky SEO leaves existing crawler/content-use policy untouched until the"
+" administrator explicitly enables verified adapters."
 msgstr ""
 "Administrator explicit verified adapters enable کرے تب تک Yablonsky SEO "
 "existing crawler/content-use policy untouched چھوڑتا ہے۔"
@@ -11497,8 +11549,8 @@ msgstr ""
 #: src/Admin/AdminController.php:310
 msgid "Yablonsky SEO now owns public SEO authority. Reloading the admin state once."
 msgstr ""
-"Yablonsky SEO اب public SEO authority own کرتا ہے۔ Admin state ایک بار reload"
-" ہو رہی ہے۔"
+"Yablonsky SEO اب public SEO authority own کرتا ہے۔ Admin state ایک بار "
+"reload ہو رہی ہے۔"
 
 #: src/Admin/AdminController.php:417 src/Admin/AdminController.php:935
 #: src/Admin/AdminController.php:1289
@@ -11511,8 +11563,8 @@ msgstr "Yablonsky SEO سیٹنگز سیکشنز"
 
 #: yablonsky-seo.php:89
 msgid ""
-"Yablonsky SEO trapped a boot-time error and paused part of its startup so the"
-" site stays reachable."
+"Yablonsky SEO trapped a boot-time error and paused part of its startup so "
+"the site stays reachable."
 msgstr ""
 "Yablonsky SEO نے boot-time error trap کیا اور startup کا حصہ pause کیا تاکہ "
 "site reachable رہے۔"
@@ -11530,8 +11582,8 @@ msgstr ""
 
 #: src/SEO/NotFound/NotFoundAdminController.php:172
 msgid ""
-"Yablonsky Security: activation required. YSEO continues bounded local cleanup"
-" until security enforcement is delegated."
+"Yablonsky Security: activation required. YSEO continues bounded local "
+"cleanup until security enforcement is delegated."
 msgstr ""
 "Yablonsky Security: activation required۔ Security enforcement delegate ہونے "
 "تک YSEO bounded local cleanup جاری رکھتا ہے۔"
@@ -11555,8 +11607,8 @@ msgstr "Yoast SEO: live source migration کے لیے activation required۔"
 
 #: src/Admin/AdminController.php:1301
 msgid ""
-"Yoast is detected. Start with a bounded lossless dry-run; source data remains"
-" unchanged."
+"Yoast is detected. Start with a bounded lossless dry-run; source data "
+"remains unchanged."
 msgstr ""
 "Yoast detected ہے۔ Bounded lossless dry-run سے شروع کریں; source data "
 "unchanged رہتا ہے۔"
@@ -11586,7 +11638,9 @@ msgstr "Yoast source values پہلے mirror ہوئے:"
 #: src/Admin/SeoEditorController.php:1480 src/Admin/SeoEditorController.php:1499
 #: src/Admin/SeoEditorController.php:1548
 msgid "Editing this content requires the corresponding WordPress capability."
-msgstr "اس content کو edit کرنے کے لیے corresponding WordPress capability required ہے۔"
+msgstr ""
+"اس content کو edit کرنے کے لیے corresponding WordPress capability required "
+"ہے۔"
 
 #: src/Admin/AdminController.php:346 src/Admin/SeoEditorController.php:165
 #: src/Admin/SeoEditorController.php:179 src/Admin/SeoEditorController.php:244
@@ -11607,15 +11661,15 @@ msgid ""
 "Changing search signal collection requires the corresponding WordPress "
 "capability."
 msgstr ""
-"Search signal collection تبدیل کرنے کے لیے corresponding WordPress capability"
-" required ہے۔"
+"Search signal collection تبدیل کرنے کے لیے corresponding WordPress "
+"capability required ہے۔"
 
 #: src/Admin/SeoEditorController.php:192 src/Admin/SeoEditorController.php:211
 #: src/Admin/SeoEditorController.php:796
 msgid "Changing these settings requires the corresponding WordPress capability."
 msgstr ""
-"ان settings کو تبدیل کرنے کے لیے corresponding WordPress capability required "
-"ہے۔"
+"ان settings کو تبدیل کرنے کے لیے corresponding WordPress capability required"
+" ہے۔"
 
 #: src/Admin/AdminController.php:130
 msgid ""
@@ -11640,22 +11694,22 @@ msgstr ""
 #: src/SEO/Inspector/FrontEndSeoInspector.php:79
 msgid "Inspecting SEO evidence requires the corresponding WordPress capability."
 msgstr ""
-"SEO evidence inspect کرنے کے لیے corresponding WordPress capability required "
-"ہے۔"
+"SEO evidence inspect کرنے کے لیے corresponding WordPress capability required"
+" ہے۔"
 
 #: src/Discovery/DiscoveryAdminController.php:63
 msgid "Managing commerce feeds requires the corresponding WordPress capability."
 msgstr ""
-"Commerce feeds manage کرنے کے لیے corresponding WordPress capability required"
-" ہے۔"
+"Commerce feeds manage کرنے کے لیے corresponding WordPress capability "
+"required ہے۔"
 
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:54
 msgid ""
 "Managing internal link workflows requires the corresponding WordPress "
 "capability."
 msgstr ""
-"Internal link workflows manage کرنے کے لیے corresponding WordPress capability"
-" required ہے۔"
+"Internal link workflows manage کرنے کے لیے corresponding WordPress "
+"capability required ہے۔"
 
 #: src/SEO/Redirects/RedirectAdminController.php:335
 msgid "Managing redirects requires the corresponding WordPress capability."
@@ -11667,27 +11721,29 @@ msgstr "Sitemaps manage کرنے کے لیے corresponding WordPress capability 
 
 #: src/SEO/NotFound/NotFoundAdminController.php:279
 msgid "Managing the 404 monitor requires the corresponding WordPress capability."
-msgstr "404 monitor manage کرنے کے لیے corresponding WordPress capability required ہے۔"
+msgstr ""
+"404 monitor manage کرنے کے لیے corresponding WordPress capability required "
+"ہے۔"
 
 #: src/Admin/AdminController.php:165
 msgid "Purging sitemap caches requires the corresponding WordPress capability."
 msgstr ""
-"Sitemap caches purge کرنے کے لیے corresponding WordPress capability required "
-"ہے۔"
+"Sitemap caches purge کرنے کے لیے corresponding WordPress capability required"
+" ہے۔"
 
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:46
 msgid ""
 "Rebuilding internal link evidence requires the corresponding WordPress "
 "capability."
 msgstr ""
-"Internal link evidence rebuild کرنے کے لیے corresponding WordPress capability"
-" required ہے۔"
+"Internal link evidence rebuild کرنے کے لیے corresponding WordPress "
+"capability required ہے۔"
 
 #: src/Discovery/DiscoveryAdminController.php:87
 msgid "Rebuilding product feeds requires the corresponding WordPress capability."
 msgstr ""
-"Product feeds rebuild کرنے کے لیے corresponding WordPress capability required"
-" ہے۔"
+"Product feeds rebuild کرنے کے لیے corresponding WordPress capability "
+"required ہے۔"
 
 #: src/Admin/SeoEditorController.php:1524
 msgid ""
@@ -11717,12 +11773,14 @@ msgid ""
 "Requesting site setup suggestions requires the corresponding WordPress "
 "capability."
 msgstr ""
-"Site setup suggestions request کرنے کے لیے corresponding WordPress capability"
-" required ہے۔"
+"Site setup suggestions request کرنے کے لیے corresponding WordPress "
+"capability required ہے۔"
 
 #: src/Admin/SeoEditorController.php:1234
 msgid "Running this compute canary requires the corresponding WordPress capability."
-msgstr "یہ compute canary چلانے کے لیے corresponding WordPress capability required ہے۔"
+msgstr ""
+"یہ compute canary چلانے کے لیے corresponding WordPress capability required "
+"ہے۔"
 
 #: src/Admin/AdminController.php:142 src/Admin/AdminController.php:153
 msgid "Testing sitemap transport requires the corresponding WordPress capability."
@@ -11732,7 +11790,9 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:1266
 msgid "Testing this connection requires the corresponding WordPress capability."
-msgstr "یہ connection test کرنے کے لیے corresponding WordPress capability required ہے۔"
+msgstr ""
+"یہ connection test کرنے کے لیے corresponding WordPress capability required "
+"ہے۔"
 
 #: src/Discovery/DiscoveryAdminController.php:99
 msgid "Validating product feeds requires the corresponding WordPress capability."
@@ -11743,8 +11803,8 @@ msgstr ""
 #: src/Integrations/SiteKit/SearchPerformanceController.php:45
 msgid "Viewing search performance requires the corresponding WordPress capability."
 msgstr ""
-"Search performance دیکھنے کے لیے corresponding WordPress capability required "
-"ہے۔"
+"Search performance دیکھنے کے لیے corresponding WordPress capability required"
+" ہے۔"
 
 #: src/Discovery/DiscoveryAdminController.php:176
 msgid "Zoom in"
@@ -11953,8 +12013,8 @@ msgstr "Takeover سے پہلے migration state غائب ہو گیا۔"
 
 #: runtime-hardcode-audit
 msgid ""
-"Verified migration is ready. WordPress.org policy requires the administrator "
-"to deactivate Yoast SEO manually."
+"Verified migration is ready. WordPress.org policy requires the administrator"
+" to deactivate Yoast SEO manually."
 msgstr ""
 "Verified migration ready ہے۔ WordPress.org policy کے مطابق administrator کو "
 "Yoast SEO manually deactivate کرنا ہوگا۔"
@@ -11965,8 +12025,8 @@ msgid ""
 "Yablonsky SEO will finalize public authority after detecting that "
 "administrator action."
 msgstr ""
-"Migration verified ہے۔ Plugins screen پر Yoast SEO manually deactivate کریں; "
-"administrator action detect ہونے کے بعد Yablonsky SEO public authority "
+"Migration verified ہے۔ Plugins screen پر Yoast SEO manually deactivate کریں;"
+" administrator action detect ہونے کے بعد Yablonsky SEO public authority "
 "finalize کرے گا۔"
 
 #: runtime-hardcode-audit
@@ -12010,13 +12070,13 @@ msgid ""
 "Preserve-only metadata portability activates when a verified contract is "
 "available for this provider."
 msgstr ""
-"اس provider کے لیے verified contract available ہونے پر preserve-only metadata"
-" portability activate ہوتی ہے۔"
+"اس provider کے لیے verified contract available ہونے پر preserve-only "
+"metadata portability activate ہوتی ہے۔"
 
 #: runtime-hardcode-audit
 msgid ""
-"Copying only verified explicit source metadata into empty YSEO shadow fields."
-" Source data and public authority remain unchanged."
+"Copying only verified explicit source metadata into empty YSEO shadow "
+"fields. Source data and public authority remain unchanged."
 msgstr ""
 "صرف verified explicit source metadata کو empty YSEO shadow fields میں copy "
 "کیا جا رہا ہے۔ Source data اور public authority unchanged رہتے ہیں۔"
@@ -12031,11 +12091,11 @@ msgstr "Saved provider portability contract اب available نہیں ہے۔"
 
 #: runtime-hardcode-audit
 msgid ""
-"Preserve-only metadata portability completed while preserving source provider"
-" authority and source storage."
+"Preserve-only metadata portability completed while preserving source "
+"provider authority and source storage."
 msgstr ""
-"Source provider authority اور source storage preserve کرتے ہوئے preserve-only"
-" metadata portability مکمل ہوئی۔"
+"Source provider authority اور source storage preserve کرتے ہوئے preserve-"
+"only metadata portability مکمل ہوئی۔"
 
 #: runtime-hardcode-audit
 msgid "Yablonsky AI API key encryption failed."
@@ -12043,16 +12103,16 @@ msgstr "Yablonsky AI API key encryption failed۔"
 
 #: runtime-hardcode-audit
 msgid ""
-"This server does not provide a supported encryption primitive for storing the"
-" Yablonsky AI API key."
+"This server does not provide a supported encryption primitive for storing "
+"the Yablonsky AI API key."
 msgstr ""
-"یہ server Yablonsky AI API key safely store کرنے کے لیے supported encryption "
-"primitive نہیں دیتا۔"
+"یہ server Yablonsky AI API key safely store کرنے کے لیے supported encryption"
+" primitive نہیں دیتا۔"
 
 #: runtime-hardcode-audit
 msgid ""
-"WordPress security salts are unavailable; Yablonsky AI credentials cannot be "
-"stored safely."
+"WordPress security salts are unavailable; Yablonsky AI credentials cannot be"
+" stored safely."
 msgstr ""
 "WordPress security salts unavailable ہیں; Yablonsky AI credentials safely "
 "store نہیں ہو سکتے۔"
@@ -12062,10 +12122,12 @@ msgid "The requested WordPress content is not available for SEO image generation
 msgstr "Requested WordPress content SEO image generation کے لیے available نہیں ہے۔"
 
 #: runtime-hardcode-audit
-msgid "Connect and verify a Yablonsky AI User API key before generating an SEO image."
+msgid ""
+"Connect and verify a Yablonsky AI User API key before generating an SEO "
+"image."
 msgstr ""
-"SEO image generate کرنے سے پہلے Yablonsky AI User API key connect اور verify "
-"کریں۔"
+"SEO image generate کرنے سے پہلے Yablonsky AI User API key connect اور verify"
+" کریں۔"
 
 #: runtime-hardcode-audit
 msgid "Image-generation model: verification required for the current workspace."
@@ -12106,8 +12168,8 @@ msgid ""
 "Connect and verify a Yablonsky AI User API key in Yablonsky SEO Settings "
 "before starting remote compute."
 msgstr ""
-"Remote compute شروع کرنے سے پہلے Yablonsky SEO Settings میں Yablonsky AI User"
-" API key connect اور verify کریں۔"
+"Remote compute شروع کرنے سے پہلے Yablonsky SEO Settings میں Yablonsky AI "
+"User API key connect اور verify کریں۔"
 
 #: runtime-hardcode-audit
 msgid ""
@@ -12115,8 +12177,8 @@ msgid ""
 "source metadata and complete a verified takeover first, or review an "
 "individual AI suggestion inside the editor."
 msgstr ""
-"Yoast public authority own کرتے وقت bulk replacement locked ہے۔ Exact source "
-"metadata mirror کریں اور verified takeover مکمل کریں, یا editor میں "
+"Yoast public authority own کرتے وقت bulk replacement locked ہے۔ Exact source"
+" metadata mirror کریں اور verified takeover مکمل کریں, یا editor میں "
 "individual AI suggestion review کریں۔"
 
 #: runtime-hardcode-audit
@@ -12125,8 +12187,8 @@ msgstr "AI میٹا ڈیٹا مہم شروع کرنے کے لیے تیار ہے�
 
 #: runtime-hardcode-audit
 msgid ""
-"AI metadata campaign paused safely. Durable cursor and pending resources were"
-" preserved."
+"AI metadata campaign paused safely. Durable cursor and pending resources "
+"were preserved."
 msgstr ""
 "AI metadata campaign safely paused۔ Durable cursor اور pending resources "
 "preserved ہیں۔"
@@ -12145,19 +12207,19 @@ msgstr ""
 
 #: runtime-hardcode-audit
 msgid ""
-"Preparing multilingual scope in bounded batches. Content language is resolved"
-" per resource; administrator locale is ignored."
+"Preparing multilingual scope in bounded batches. Content language is "
+"resolved per resource; administrator locale is ignored."
 msgstr ""
 "Multilingual scope bounded batches میں prepare ہو رہا ہے۔ Content language "
 "per resource resolve ہوتی ہے; administrator locale ignored ہے۔"
 
 #: runtime-hardcode-audit
 msgid ""
-"Campaign checkpoint saved. Closing the browser or a PHP timeout between steps"
-" is safe; cron/browser resume continues from this cursor."
+"Campaign checkpoint saved. Closing the browser or a PHP timeout between "
+"steps is safe; cron/browser resume continues from this cursor."
 msgstr ""
-"Campaign checkpoint save ہوا۔ Browser بند کرنا یا steps کے درمیان PHP timeout"
-" safe ہے; cron/browser resume اسی cursor سے continue کرتا ہے۔"
+"Campaign checkpoint save ہوا۔ Browser بند کرنا یا steps کے درمیان PHP "
+"timeout safe ہے; cron/browser resume اسی cursor سے continue کرتا ہے۔"
 
 #: runtime-hardcode-audit
 msgid "Yablonsky AI account response did not contain a usable workspace."
@@ -12181,24 +12243,24 @@ msgstr "Text-compute workspace: verification required۔"
 
 #: runtime-hardcode-audit
 msgid ""
-"The upstream OpenAI provider has no API billing balance, while the Yablonsky "
-"AI workspace still reports spendable capacity. No alternate enabled text "
+"The upstream OpenAI provider has no API billing balance, while the Yablonsky"
+" AI workspace still reports spendable capacity. No alternate enabled text "
 "provider is available for automatic failover. Restore the OpenAI provider "
 "balance or enable another text provider. No SEO fields were changed."
 msgstr ""
 "Upstream OpenAI provider کے API billing balance میں funds نہیں ہیں, جبکہ "
 "Yablonsky AI workspace ابھی spendable capacity report کرتا ہے۔ Automatic "
 "failover کے لیے کوئی alternate enabled text provider available نہیں ہے۔ "
-"OpenAI provider balance restore کریں یا دوسرا text provider enable کریں۔ کوئی"
-" SEO fields نہیں بدلے۔"
+"OpenAI provider balance restore کریں یا دوسرا text provider enable کریں۔ "
+"کوئی SEO fields نہیں بدلے۔"
 
 #: runtime-hardcode-audit
 msgid ""
 "The primary OpenAI provider has no API billing balance and the single "
 "alternate-provider failover also failed. Primary: "
 msgstr ""
-"Primary OpenAI provider کے API billing balance میں funds نہیں ہیں اور single "
-"alternate-provider failover بھی fail ہوا۔ Primary: "
+"Primary OpenAI provider کے API billing balance میں funds نہیں ہیں اور single"
+" alternate-provider failover بھی fail ہوا۔ Primary: "
 
 #: runtime-hardcode-audit
 msgid "Yablonsky AI did not return a conversation identifier for text compute."
@@ -12220,11 +12282,11 @@ msgstr "Yablonsky AI نے اس text-compute request کو rate-limit کیا۔"
 
 #: runtime-hardcode-audit
 msgid ""
-"Yablonsky AI blocked this text-compute request because the selected workspace"
-" reached a billing, credit, quota, or session-usage boundary."
+"Yablonsky AI blocked this text-compute request because the selected "
+"workspace reached a billing, credit, quota, or session-usage boundary."
 msgstr ""
-"Selected workspace billing, credit, quota یا session-usage boundary پر رسائی "
-"گیا, اس لیے Yablonsky AI نے text-compute request block کیا۔"
+"Selected workspace billing, credit, quota یا session-usage boundary پر رسائی"
+" گیا, اس لیے Yablonsky AI نے text-compute request block کیا۔"
 
 #: runtime-hardcode-audit
 msgid ""
@@ -12252,11 +12314,11 @@ msgstr ""
 
 #: runtime-hardcode-audit
 msgid ""
-"Yablonsky AI rejected the text-compute authorization or workspace permission."
-" Refresh the connection before retrying."
+"Yablonsky AI rejected the text-compute authorization or workspace "
+"permission. Refresh the connection before retrying."
 msgstr ""
-"Yablonsky AI نے text-compute authorization یا workspace permission reject کی۔"
-" Retry سے پہلے connection refresh کریں۔"
+"Yablonsky AI نے text-compute authorization یا workspace permission reject "
+"کی۔ Retry سے پہلے connection refresh کریں۔"
 
 #: runtime-hardcode-audit
 msgid "Yablonsky AI rejected the text-compute request contract."
@@ -12279,8 +12341,8 @@ msgid ""
 "Yablonsky AI returned a response that could not be validated as structured "
 "JSON."
 msgstr ""
-"Yablonsky AI نے ایسا response واپس کیا جسے structured JSON کے طور پر validate"
-" نہیں کیا جا سکا۔"
+"Yablonsky AI نے ایسا response واپس کیا جسے structured JSON کے طور پر "
+"validate نہیں کیا جا سکا۔"
 
 #: runtime-hardcode-audit
 msgid "Yablonsky AI returned an unreadable JSON response."
@@ -12293,8 +12355,8 @@ msgstr "Yablonsky AI API base URL invalid ہے۔"
 #: runtime-hardcode-audit
 msgid "Yablonsky AI connection failed. Check network connectivity and try again."
 msgstr ""
-"Yablonsky AI connection failed۔ Network connectivity check کریں اور پھر کوشش "
-"کریں۔"
+"Yablonsky AI connection failed۔ Network connectivity check کریں اور پھر کوشش"
+" کریں۔"
 
 #: runtime-hardcode-audit
 msgid "Yablonsky AI rejected the API key."
@@ -12407,4 +12469,17 @@ msgstr "ChatGPT اشتہاری کرالر"
 
 msgid "Independent OAI-AdsBot policy for advertisement landing-page validation."
 msgstr "اشتہارات کے لینڈنگ صفحات کی تصدیق کے لیے علیحدہ OAI-AdsBot پالیسی۔"
+
+#: src/Admin/SeoEditorController.php:616
+msgid ""
+"Cloudflare edge identity is not verified by this local request. When Search "
+"is allowed and Training is disallowed, use Cloudflare Disallow AI Training. "
+"On pages with ads, Training=Block or Block can also block mixed-use "
+"Googlebot, Bingbot and Applebot and affect ordinary search crawling."
+msgstr ""
+"اس مقامی درخواست سے Cloudflare کے ایج نیٹ ورک کی شناخت کی تصدیق نہیں ہوتی۔ "
+"جب Search allowed اور Training disallowed ہو, Cloudflare Disallow AI "
+"Training استعمال کریں۔ Ads والے pages پر Training=Block یا Block mixed-use "
+"Googlebot, Bingbot اور Applebot کو بھی block کر سکتا ہے اور ordinary search "
+"crawling متاثر کر سکتا ہے۔"
 

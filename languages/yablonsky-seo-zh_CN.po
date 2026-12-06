@@ -5,7 +5,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Yablonsky SEO 5.80.2-positive\n"
+"Project-Id-Version: Yablonsky SEO 5.87.5\n"
 "Report-Msgid-Bugs-To: https://yablonsky.io/\n"
 "POT-Creation-Date: 2026-09-23 22:30+0300\n"
 "PO-Revision-Date: 2026-10-02 12:30+0000\n"
@@ -42,8 +42,9 @@ msgstr "%2$d 个核心产品语言中，目前有 %1$d 个具备完整的内置�
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:535
 msgid ""
-"%1$d of %2$d detected custom ARIA interactive roles use checkbox/radio/switch"
-" semantics without a valid aria-checked state in saved markup."
+"%1$d of %2$d detected custom ARIA interactive roles use "
+"checkbox/radio/switch semantics without a valid aria-checked state in saved "
+"markup."
 msgstr ""
 "检测到的 %2$d 个自定义 ARIA 交互角色中，有 %1$d 个使用 checkbox/radio/switch 语义，但保存的标记中没有有效的 "
 "aria-checked 状态。"
@@ -54,10 +55,10 @@ msgstr "检测到的 %2$d 个段落中，有 %1$d 个对于屏幕阅读而言异
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:522
 msgid ""
-"%1$d of %2$d detected saved-content interactive elements lack visible text or"
-" a local naming signal in saved markup. Review links, buttons and form fields"
-" for visible labels, aria-label/aria-labelledby, associated label elements, "
-"title text or other native naming."
+"%1$d of %2$d detected saved-content interactive elements lack visible text "
+"or a local naming signal in saved markup. Review links, buttons and form "
+"fields for visible labels, aria-label/aria-labelledby, associated label "
+"elements, title text or other native naming."
 msgstr ""
 "检测到的 %2$d 个已保存内容交互元素中，有 %1$d 个在保存的标记中缺少可见文本或本地命名信号。请检查链接、按钮和表单字段是否具有可见标签"
 "、aria-label/aria-labelledby、关联的 label 元素、title 文本或其他原生命名方式。"
@@ -80,14 +81,14 @@ msgstr "%2$d 个相关关键词中有 %1$d 个出现在当前内容中。当前�
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:498
 msgid ""
-"%1$d of %2$d saved content images have empty alt text. Decorative images may "
-"intentionally be empty."
+"%1$d of %2$d saved content images have empty alt text. Decorative images may"
+" intentionally be empty."
 msgstr "%2$d 张已保存内容图片中有 %1$d 张的 alt 文本为空。装饰性图片可以有意留空。"
 
 #: src/Analysis/SentenceFlowAnalyzer.php:68
 msgid ""
-"%1$d of %2$d sentences contain a conservative local transition marker. Treat "
-"this as optional flow evidence and keep connector wording natural."
+"%1$d of %2$d sentences contain a conservative local transition marker. Treat"
+" this as optional flow evidence and keep connector wording natural."
 msgstr "%2$d 个句子中有 %1$d 个包含保守的本地过渡标记。请将其视为可选的流畅度证据，并保持连接措辞自然。"
 
 #: src/Analysis/ReadabilityAnalyzer.php:80
@@ -96,8 +97,8 @@ msgstr "%2$d 个句子中有 %1$d 个超过本地 %3$d 词的长句阈值。"
 
 #: src/Visibility/ReadinessAudit.php:134
 msgid ""
-"%1$d of %3$d recent products expose price, currency and availability through "
-"the local WooCommerce truth adapter; %2$d of %3$d expose at least one SKU, "
+"%1$d of %3$d recent products expose price, currency and availability through"
+" the local WooCommerce truth adapter; %2$d of %3$d expose at least one SKU, "
 "WooCommerce global unique ID or MPN."
 msgstr ""
 "最近 %3$d 个产品中有 %1$d 个通过本地 WooCommerce 真值适配器公开价格、货币和库存状态；这 %3$d 个产品中有 %2$d "
@@ -128,7 +129,9 @@ msgid "%1$d text · %2$d image models"
 msgstr "%1$d 个文本模型 · %2$d 个图像模型"
 
 #: src/Admin/SeoEditorController.php:1490
-msgid "%1$d values copied, %2$d already matched, %3$d existing YSEO values preserved."
+msgid ""
+"%1$d values copied, %2$d already matched, %3$d existing YSEO values "
+"preserved."
 msgstr "已复制 %1$d 个值，%2$d 个已匹配，保留 %3$d 个现有 YSEO 值。"
 
 #: src/Analysis/InclusiveLanguageAnalyzer.php:97
@@ -142,8 +145,8 @@ msgstr "%1$s / %2$s 正在后台建立索引"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:634
 msgid ""
-"%1$s impressions · %2$s CTR · position %3$s. Review snippet relevance before "
-"changing metadata."
+"%1$s impressions · %2$s CTR · position %3$s. Review snippet relevance before"
+" changing metadata."
 msgstr "%1$s 次展示 · %2$s CTR · 排名 %3$s。修改元数据前请先检查摘要相关性。"
 
 #: src/Admin/AdminController.php:370
@@ -186,8 +189,8 @@ msgstr "%d 个检测到的自定义 ARIA 交互角色公开了 YSEO 可在本地
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:114
 #, python-format
 msgid ""
-"%d eligible resources remain. Saved content is indexed in bounded background "
-"batches and on every future update."
+"%d eligible resources remain. Saved content is indexed in bounded background"
+" batches and on every future update."
 msgstr "仍有 %d 个符合条件的资源。已保存内容会以受限后台批次建立索引，并在今后每次更新时同步处理。"
 
 #: src/Admin/AdminController.php:438
@@ -224,8 +227,8 @@ msgstr "%d 个标题采用直接提问形式。"
 #: src/Analysis/ContentOptimizationAnalyzer.php:269
 #, python-format
 msgid ""
-"%d image alt text(s) contain the focus keyphrase. Only use the phrase when it"
-" genuinely describes the image."
+"%d image alt text(s) contain the focus keyphrase. Only use the phrase when "
+"it genuinely describes the image."
 msgstr "%d 个图片 alt 文本包含焦点关键词。只有当该词确实描述图片时才使用。"
 
 #: src/Admin/SeoEditorController.php:1791
@@ -269,7 +272,9 @@ msgstr[0] "%d 个公开类型"
 
 #: src/Diagnostics/SeoTaskList.php:39
 #, python-format
-msgid "%d published resource currently has no observed inbound link in saved content."
+msgid ""
+"%d published resource currently has no observed inbound link in saved "
+"content."
 msgid_plural ""
 "%d published resources currently have no observed inbound links in saved "
 "content."
@@ -316,8 +321,8 @@ msgstr "平均 %dd"
 #: src/Admin/AdminController.php:1041
 #, python-format
 msgid ""
-"%s currently owns the live SEO surface. Yablonsky SEO is observing in Shadow "
-"mode."
+"%s currently owns the live SEO surface. Yablonsky SEO is observing in Shadow"
+" mode."
 msgstr "%s 当前拥有实时 SEO 输出权。Yablonsky SEO 正在 Shadow 模式下观察。"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:202
@@ -449,8 +454,8 @@ msgstr "90 天"
 
 #: src/SEO/Local/LocalSeoController.php:95
 msgid ""
-"A Location is a public page for a shop, office, restaurant, clinic, branch or"
-" other physical place. YSEO turns the saved address, contact details, "
+"A Location is a public page for a shop, office, restaurant, clinic, branch "
+"or other physical place. YSEO turns the saved address, contact details, "
 "coordinates and opening hours into LocalBusiness Schema and local discovery "
 "files."
 msgstr ""
@@ -476,8 +481,8 @@ msgstr "带缓存破坏参数的 sitemap 正确，但规范 URL 已过期。请�
 
 #: src/Admin/AdminController.php:685 src/Admin/SeoEditorController.php:785
 msgid ""
-"A cacheable XML discovery map points machines to bounded JSON-LD aggregation "
-"endpoints for each public post type. Canonical HTML remains the page-level "
+"A cacheable XML discovery map points machines to bounded JSON-LD aggregation"
+" endpoints for each public post type. Canonical HTML remains the page-level "
 "authority."
 msgstr "可缓存的 XML 发现地图会将机器指向各公开文章类型的受限 JSON-LD 聚合端点。规范 HTML 仍是页面级权威来源。"
 
@@ -518,7 +523,8 @@ msgstr "匹配仅是复核提示。上下文、引用、法律术语和目标受
 #: src/Visibility/ReadinessAudit.php:35
 msgid ""
 "A physical robots.txt file can bypass WordPress filters. Filesystem "
-"robots.txt policy remains administrator-managed; review that file separately."
+"robots.txt policy remains administrator-managed; review that file "
+"separately."
 msgstr "实体 robots.txt 文件可能绕过 WordPress 过滤器。文件系统 robots.txt 策略由管理员管理；请单独检查该文件。"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:505
@@ -528,7 +534,9 @@ msgid ""
 msgstr "已为 Open Graph 和结构化数据图片信号配置首选 Search/Social 图片。"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:397
-msgid "A product brand is available from the WooCommerce brand taxonomy or attribute."
+msgid ""
+"A product brand is available from the WooCommerce brand taxonomy or "
+"attribute."
 msgstr "可从 WooCommerce 品牌分类法或属性获取产品品牌。"
 
 #: src/AI/Content/ContentAssistService.php:44
@@ -541,8 +549,8 @@ msgid ""
 "structured data. Google chooses thumbnails automatically; treat this as a "
 "preferred signal while Google retains final thumbnail selection."
 msgstr ""
-"用于 Google Search/Discover 资格和结构化数据的代表性首页图片。Google 会自动选择缩略图；请将其视为首选信号，最终缩略图仍由 "
-"Google 决定。"
+"用于 Google Search/Discover 资格和结构化数据的代表性首页图片。Google 会自动选择缩略图；请将其视为首选信号，最终缩略图仍由"
+" Google 决定。"
 
 #: src/Visibility/ReadinessAudit.php:119
 msgid ""
@@ -618,8 +626,8 @@ msgstr "AEO 配置"
 #: src/Admin/AdminController.php:632
 msgid ""
 "AEO remains content-first, while global Settings hold transparent analysis "
-"defaults and guardrails. The goal is to make useful answers easy to identify "
-"and extract while keeping page formats natural."
+"defaults and guardrails. The goal is to make useful answers easy to identify"
+" and extract while keeping page formats natural."
 msgstr "AEO 仍以内容为先，全局设置只保留透明的分析默认值和防护栏。目标是让有用答案易于识别和提取，同时保持自然页面格式。"
 
 #: src/Admin/AdminController.php:510
@@ -815,9 +823,9 @@ msgstr "API 密钥已存储。运行“测试/刷新连接”以验证账户访�
 
 #: src/Admin/SeoEditorController.php:744
 msgid ""
-"API keys, output authority, migration state, content metadata, redirects, 404"
-" evidence, account/workspace bindings and background jobs stay local and are "
-"excluded from exports."
+"API keys, output authority, migration state, content metadata, redirects, "
+"404 evidence, account/workspace bindings and background jobs stay local and "
+"are excluded from exports."
 msgstr "API 密钥、输出权、迁移状态、内容元数据、重定向、404 证据、账户/工作区绑定和后台任务均保留在本地，并从导出中排除。"
 
 #: src/Admin/AdminController.php:1107
@@ -947,8 +955,8 @@ msgstr "添加第一个地点"
 
 #: src/Visibility/ReadinessAudit.php:103
 msgid ""
-"Add independently maintained profile URLs for useful corroboration beyond the"
-" primary website."
+"Add independently maintained profile URLs for useful corroboration beyond "
+"the primary website."
 msgstr "添加独立维护的资料 URL，在主网站之外提供有用佐证。"
 
 #: src/SEO/Local/LocalSeoController.php:49
@@ -973,14 +981,14 @@ msgstr "添加站点背后的组织或个人，使 Schema 和 GEO 实体解析�
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:483
 msgid ""
-"Add useful author description, role or external profile data when authorship "
-"matters."
+"Add useful author description, role or external profile data when authorship"
+" matters."
 msgstr "当作者身份重要时，添加有用的作者简介、角色或外部资料数据。"
 
 #: src/Admin/AdminController.php:617
 msgid ""
-"Add your account-scoped User API key in SEO Settings to enable on-demand and "
-"bounded remote metadata generation. Local analysis remains available "
+"Add your account-scoped User API key in SEO Settings to enable on-demand and"
+" bounded remote metadata generation. Local analysis remains available "
 "independently."
 msgstr "在 SEO 设置中添加账户范围的 User API key，以启用按需、受限的远程元数据生成。本地分析可独立使用。"
 
@@ -994,8 +1002,8 @@ msgstr "为 WordPress 内部搜索结果 URL 添加 noindex 和 robots.txt 提�
 
 #: src/Admin/SeoEditorController.php:651
 msgid ""
-"Adds path-level orientation such as /product/llms.txt, /services/llms.txt or "
-"/category/example/llms.txt where YSEO can resolve a real public scope."
+"Adds path-level orientation such as /product/llms.txt, /services/llms.txt or"
+" /category/example/llms.txt where YSEO can resolve a real public scope."
 msgstr ""
 "在 YSEO 可解析真实公开范围时，添加路径级指引，例如 /product/llms.txt、/services/llms.txt 或 "
 "/category/example/llms.txt。"
@@ -1122,8 +1130,8 @@ msgstr "所有内容类型"
 
 #: src/Admin/SeoEditorController.php:467
 msgid ""
-"All controls are opt-in. Apply them to surfaces your site can safely retire; "
-"the WordPress REST API remains available."
+"All controls are opt-in. Apply them to surfaces your site can safely retire;"
+" the WordPress REST API remains available."
 msgstr "所有控制项均为选择启用。仅应用于站点可安全停用的表面；WordPress REST API 仍保持可用。"
 
 #: src/Discovery/DiscoveryAdminController.php:46
@@ -1211,9 +1219,9 @@ msgstr "已配置明确的 meta description。"
 
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:155
 msgid ""
-"An orphan is a published, indexable resource with zero observed inbound links"
-" in saved post content. Menus, widgets and runtime-generated links remain "
-"outside this inference."
+"An orphan is a published, indexable resource with zero observed inbound "
+"links in saved post content. Menus, widgets and runtime-generated links "
+"remain outside this inference."
 msgstr "孤立资源是已发布、可索引且在已保存文章内容中观察到零个入站链接的资源。菜单、小工具和运行时生成的链接不在此推断范围内。"
 
 #: src/Admin/SeoEditorController.php:576
@@ -1321,8 +1329,8 @@ msgstr "在第一个完整快照发布后显示。"
 
 #: src/Admin/SeoEditorController.php:1164
 msgid ""
-"Apple AI answer opt-out emits an Applebot-specific nosnippet directive while "
-"preserving page indexability unless separate robots settings change it. "
+"Apple AI answer opt-out emits an Applebot-specific nosnippet directive while"
+" preserving page indexability unless separate robots settings change it. "
 "Redirect targets are restricted to the same site. Indexability changes also "
 "affect sitemap membership when Yablonsky SEO owns authority."
 msgstr ""
@@ -1350,12 +1358,13 @@ msgstr ""
 #: src/Admin/SeoEditorController.php:647
 msgid ""
 "Applebot follows the Search policy. Applebot-Extended follows the training "
-"policy and controls foundation-model data use while Apple Search eligibility "
-"remains unchanged. A page-level Apple AI answer-context opt-out is available "
-"in each content editor and emits an Applebot-specific nosnippet directive."
+"policy and controls foundation-model data use while Apple Search eligibility"
+" remains unchanged. A page-level Apple AI answer-context opt-out is "
+"available in each content editor and emits an Applebot-specific nosnippet "
+"directive."
 msgstr ""
-"Applebot 遵循 Search 策略。Applebot-Extended 遵循训练策略，并控制基础模型数据使用，同时保持 Apple Search "
-"资格不变。每个内容编辑器都提供页面级 Apple AI 答案上下文退出项，并发出 Applebot 专用 nosnippet 指令。"
+"Applebot 遵循 Search 策略。Applebot-Extended 遵循训练策略，并控制基础模型数据使用，同时保持 Apple Search"
+" 资格不变。每个内容编辑器都提供页面级 Apple AI 答案上下文退出项，并发出 Applebot 专用 nosnippet 指令。"
 
 #: src/Admin/SeoEditorController.php:1676
 msgid "Application category"
@@ -1514,9 +1523,9 @@ msgstr "自动"
 #: src/SEO/Sitemap/SitemapsAdminController.php:129
 msgid ""
 "Auto follows the YSEO recommendation shown in the previous column. Always "
-"include / Always exclude are explicit overrides. A family can be effectively "
-"included but absent from the published list until it has at least one public "
-"URL."
+"include / Always exclude are explicit overrides. A family can be effectively"
+" included but absent from the published list until it has at least one "
+"public URL."
 msgstr ""
 "“自动”遵循上一列显示的 YSEO 建议。“始终包含 / 始终排除”是明确覆盖。一个系列可以被有效包含，但在至少拥有一个公开 URL "
 "前不会出现在已发布列表中。"
@@ -1556,7 +1565,9 @@ msgid "Automatic protection ON"
 msgstr "自动保护已开启"
 
 #: src/Admin/SeoEditorController.php:708
-msgid "Availability depends on the selected text model. Auto lets the service choose."
+msgid ""
+"Availability depends on the selected text model. Auto lets the service "
+"choose."
 msgstr "可用性取决于所选文本模型。“自动”允许服务自行选择。"
 
 #: src/Admin/AdminController.php:290 src/Admin/AdminController.php:958
@@ -1664,7 +1675,9 @@ msgid "Benelux marketplace; partner catalog/API rules apply."
 msgstr "Benelux 市场平台；适用合作伙伴目录/API 规则。"
 
 #: data/commerce-platforms.php:287
-msgid "Benelux technology price comparison; shop data integration uses its own rules."
+msgid ""
+"Benelux technology price comparison; shop data integration uses its own "
+"rules."
 msgstr "Benelux 科技价格比较服务；店铺数据集成使用其自身规则。"
 
 #: src/Admin/SeoEditorController.php:373
@@ -1779,8 +1792,8 @@ msgstr "已内置且完整"
 
 #: src/Admin/SeoEditorController.php:787
 msgid ""
-"Bundled developer docs cover REST, PHP Surfaces, metadata projection, schema,"
-" social templates, language, analysis adapters and sitemap examples."
+"Bundled developer docs cover REST, PHP Surfaces, metadata projection, "
+"schema, social templates, language, analysis adapters and sitemap examples."
 msgstr "内置开发者文档涵盖 REST、PHP Surfaces、元数据投影、Schema、社交模板、语言、分析适配器和 sitemap 示例。"
 
 #: src/Admin/SeoEditorController.php:623
@@ -1863,8 +1876,8 @@ msgstr "规范公开页面"
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:40
 msgid ""
-"Canonical runtime is yablonsky-seo; an old inactive folder is only a cleanup "
-"item."
+"Canonical runtime is yablonsky-seo; an old inactive folder is only a cleanup"
+" item."
 msgstr "规范运行时是 yablonsky-seo；旧的非活动目录仅是清理项。"
 
 #: src/Visibility/ReadinessAudit.php:169
@@ -1875,8 +1888,8 @@ msgstr "规范 sitemap URL 可通过实验性自定义 XML 命名空间声明 .m
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:512
 msgid ""
-"Canonical sitemap entries can advertise their Markdown alternate and covering"
-" llms.txt through the experimental namespaced agent extension."
+"Canonical sitemap entries can advertise their Markdown alternate and "
+"covering llms.txt through the experimental namespaced agent extension."
 msgstr "规范 sitemap 条目可通过实验性带命名空间的代理扩展声明其 Markdown 替代版本和覆盖它的 llms.txt。"
 
 #: src/Visibility/ReadinessAudit.php:45
@@ -1995,17 +2008,6 @@ msgstr "关闭 SEO 检查器"
 msgid "Cloudflare crawler interoperability"
 msgstr "Cloudflare 爬虫互操作性"
 
-#: src/Admin/SeoEditorController.php:616
-msgid ""
-"Cloudflare edge evidence is visible on this admin request. When Search is "
-"allowed and Training is disallowed, use Cloudflare Disallow AI Training. On "
-"pages with ads, Training=Block or Block can also block mixed-use Googlebot, "
-"Bingbot and Applebot and affect ordinary search crawling."
-msgstr ""
-"此管理员请求中可见 Cloudflare 边缘证据。当允许 Search 且禁止 Training 时，请使用 Cloudflare 的 Disallow"
-" AI Training。在含广告的页面上，Training=Block 或 Block 也可能阻止混合用途 Googlebot、Bingbot 和 "
-"Applebot，并影响普通搜索抓取。"
-
 #: src/Visibility/ReadinessAudit.php:215
 msgid ""
 "Cloudflare is visible on this request. YSEO can audit local intent, but "
@@ -2064,14 +2066,14 @@ msgstr "紧凑结构指导"
 #: src/Integrations/SiteKit/SearchPerformanceController.php:737
 msgid ""
 "Compact visual ranking from the same bounded Search Console sample shown "
-"below. Bars are relative inside each card, and each card keeps its metric on "
-"a separate scale."
+"below. Bars are relative inside each card, and each card keeps its metric on"
+" a separate scale."
 msgstr "基于下方同一受限 Search Console 样本的紧凑可视排名。每张卡片内的条形图按相对比例显示，各卡片的指标使用独立尺度。"
 
 #: data/commerce-platforms.php:224
 msgid ""
-"Comparison channel in the UK and Nordics; validate its current merchant feed "
-"contract."
+"Comparison channel in the UK and Nordics; validate its current merchant feed"
+" contract."
 msgstr "英国和北欧的比较渠道；请验证其当前商家 feed 合同。"
 
 #: src/Admin/AdminController.php:787
@@ -2257,8 +2259,8 @@ msgstr "Connexity 商家 Feed 2.0 文档明确说明接受 Google 产品 feed。
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:221
 msgid ""
-"Consider using the focus keyphrase naturally in the meta description when it "
-"accurately reflects the page."
+"Consider using the focus keyphrase naturally in the meta description when it"
+" accurately reflects the page."
 msgstr "当焦点关键词准确反映页面时，可考虑在 meta description 中自然使用它。"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:200
@@ -2333,14 +2335,14 @@ msgstr "将低层级 WordPress SEO 表面与文章特定元数据分开控制。
 
 #: src/Admin/SeoEditorController.php:529
 msgid ""
-"Control the title, description and image used when the homepage is shared on "
-"Facebook, X and other Open Graph consumers."
+"Control the title, description and image used when the homepage is shared on"
+" Facebook, X and other Open Graph consumers."
 msgstr "控制首页分享到 Facebook、X 和其他 Open Graph 使用方时采用的标题、描述和图片。"
 
 #: src/Admin/SeoEditorController.php:512
 msgid ""
-"Controls the human-visible title for WordPress post-format archives when the "
-"theme exposes them."
+"Controls the human-visible title for WordPress post-format archives when the"
+" theme exposes them."
 msgstr "控制主题公开文章格式归档时对用户可见的标题。"
 
 #: src/Discovery/DiscoveryAdminController.php:45
@@ -2411,8 +2413,8 @@ msgstr "核心回退 · 分类成员关系"
 
 #: src/Discovery/DiscoveryAdminController.php:163
 msgid ""
-"Core fields required by the canonical preset stay locked. Optional fields can"
-" be removed to keep the feed smaller."
+"Core fields required by the canonical preset stay locked. Optional fields "
+"can be removed to keep the feed smaller."
 msgstr "规范预设要求的核心字段保持锁定。可删除可选字段以缩小 feed。"
 
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:121
@@ -2474,9 +2476,9 @@ msgstr "先创建已验证的回滚锚点，然后在 Yoast 仍在线时导入�
 
 #: src/Admin/AdminController.php:757
 msgid ""
-"Create plain or REGEX redirects, choose 301/302/307/410/451, import or export"
-" Yoast-compatible CSV, and keep automatically created move redirects in one "
-"indexed inventory."
+"Create plain or REGEX redirects, choose 301/302/307/410/451, import or "
+"export Yoast-compatible CSV, and keep automatically created move redirects "
+"in one indexed inventory."
 msgstr ""
 "创建普通或 REGEX 重定向，选择 301/302/307/410/451，导入或导出 Yoast 兼容 "
 "CSV，并将自动创建的移动重定向统一保存在一个已索引清单中。"
@@ -2565,8 +2567,8 @@ msgstr "当前步骤：导入影子存储。公开 SEO 仍由 Yoast 提供。"
 
 #: src/Admin/AdminController.php:1223
 msgid ""
-"Current step: review the result, then choose whether to take over public SEO "
-"authority."
+"Current step: review the result, then choose whether to take over public SEO"
+" authority."
 msgstr "当前步骤：复核结果，然后选择是否接管公开 SEO 输出权。"
 
 #: src/Admin/AdminController.php:314 src/Admin/AdminController.php:1174
@@ -2642,8 +2644,8 @@ msgstr "已声明"
 
 #: src/Admin/AdminController.php:587
 msgid ""
-"Dedicated titles, descriptions and image URLs are available per resource with"
-" safe fallbacks."
+"Dedicated titles, descriptions and image URLs are available per resource "
+"with safe fallbacks."
 msgstr "每个资源都可使用专用标题、描述和图片 URL，并带安全回退。"
 
 #: src/Admin/SeoEditorController.php:1097
@@ -2784,10 +2786,12 @@ msgstr "待命"
 
 #: src/Admin/SeoEditorController.php:609
 msgid ""
-"Starts inactive. Existing named robots.txt blocks retain priority; Yablonsky "
-"SEO preserves them and leaves external provider/CDN settings under their "
+"Starts inactive. Existing named robots.txt blocks retain priority; Yablonsky"
+" SEO preserves them and leaves external provider/CDN settings under their "
 "existing authority."
-msgstr "默认保持未启用。现有具名 robots.txt 块继续拥有优先级；Yablonsky SEO 会保留它们，并让外部提供商/CDN 设置继续受其现有权威控制。"
+msgstr ""
+"默认保持未启用。现有具名 robots.txt 块继续拥有优先级；Yablonsky SEO 会保留它们，并让外部提供商/CDN "
+"设置继续受其现有权威控制。"
 
 #: src/Admin/SeoEditorController.php:611 src/Admin/SeoEditorController.php:613
 #: src/Admin/SeoEditorController.php:614
@@ -2844,8 +2848,8 @@ msgstr "使用 Yablonsky AI 草拟 SEO 标题"
 
 #: src/Admin/SeoEditorController.php:351
 msgid ""
-"Draft identity fields that are ready for completion from saved site evidence."
-" Suggestions stay in this form until you review and save them."
+"Draft identity fields that are ready for completion from saved site "
+"evidence. Suggestions stay in this form until you review and save them."
 msgstr "根据已保存站点证据，为已准备完成的身份字段生成草稿。建议会保留在此表单中，直到你复核并保存。"
 
 #: src/Admin/SeoEditorController.php:119
@@ -2864,8 +2868,8 @@ msgstr "使用 Yablonsky AI 草拟 meta description"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:158
 msgid ""
-"Draft metadata for fields ready for completion on the visible page in bounded"
-" batches of five. Saving remains editor-controlled."
+"Draft metadata for fields ready for completion on the visible page in "
+"bounded batches of five. Saving remains editor-controlled."
 msgstr "对可见页面上已准备完成的字段，以每批最多五个的受限批次草拟元数据。保存仍由编辑器控制。"
 
 #: src/Admin/SeoEditorController.php:1957
@@ -3145,8 +3149,8 @@ msgstr "证据视图 · 重定向单独管理"
 #: src/Analysis/ContentOptimizationAnalyzer.php:246
 #, python-format
 msgid ""
-"Exact keyphrase evidence: %1$d occurrence(s), about %2$s%% of content words. "
-"Treat this as a topical and repetition guardrail; ranking outcomes remain "
+"Exact keyphrase evidence: %1$d occurrence(s), about %2$s%% of content words."
+" Treat this as a topical and repetition guardrail; ranking outcomes remain "
 "external."
 msgstr "精确关键词证据：出现 %1$d 次，约占内容词数的 %2$s%%。请将其作为主题和重复度防护栏；排名结果仍由外部决定。"
 
@@ -3172,8 +3176,8 @@ msgstr "从 Google News sitemap 中排除"
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:128
 msgid ""
-"Exclude low-value archives while robots indexability stays unchanged. System "
-"and service routes remain hard-excluded before this layer."
+"Exclude low-value archives while robots indexability stays unchanged. System"
+" and service routes remain hard-excluded before this layer."
 msgstr "排除低价值归档，同时 robots 可索引性保持不变。系统和服务路由会在此层之前硬排除。"
 
 #: src/Admin/SeoEditorController.php:1681
@@ -3485,16 +3489,16 @@ msgstr "对于平均排名，数字越低越好；图表已反转，因此改善
 
 #: src/Analysis/ReadabilityAnalyzer.php:143
 msgid ""
-"For longer content, consider headings and lists where they genuinely improve "
-"scanning. Keep them purposeful and reader-led."
+"For longer content, consider headings and lists where they genuinely improve"
+" scanning. Keep them purposeful and reader-led."
 msgstr "对于较长内容，可在确实改善浏览体验时考虑使用标题和列表。保持其有目的且以读者为中心。"
 
 #: src/SEO/Redirects/RedirectAdminController.php:184
 msgid ""
 "Format: Origin,Target,Type,Format,Language. Language is optional on import "
-"and defaults to any for backward compatibility. Compatible status codes: 301,"
-" 302, 307, 410, 451. Import is bounded to 1000 rows per operation; export "
-"includes the complete redirect inventory."
+"and defaults to any for backward compatibility. Compatible status codes: "
+"301, 302, 307, 410, 451. Import is bounded to 1000 rows per operation; "
+"export includes the complete redirect inventory."
 msgstr ""
 "格式：Origin,Target,Type,Format,Language。Language 在导入时可选，默认为 any "
 "以保持向后兼容。兼容状态码：301、302、307、410、451。每次导入最多 1000 行；导出包含完整重定向清单。"
@@ -3562,8 +3566,8 @@ msgstr "GEO"
 #: src/Admin/SeoEditorController.php:1085
 msgid ""
 "GEO checks identity, structured context, evidence paths, image semantics, "
-"machine-readable alternates and discoverability. Citation and indexing status"
-" remain external evidence."
+"machine-readable alternates and discoverability. Citation and indexing "
+"status remain external evidence."
 msgstr "GEO 检查身份、结构化上下文、证据路径、图片语义、机器可读替代版本和可发现性。引用和索引状态仍属于外部证据。"
 
 #: src/Discovery/DiscoveryAdminController.php:173
@@ -3581,8 +3585,8 @@ msgstr "生成"
 #: src/Admin/SeoEditorController.php:1074
 msgid ""
 "Generate a concise summary or practical optimization guidance in the proven "
-"resource language. Results remain review-only; WordPress content changes only"
-" after editor action."
+"resource language. Results remain review-only; WordPress content changes "
+"only after editor action."
 msgstr "使用已验证的资源语言生成简明摘要或实用优化指导。结果仅供复核；只有编辑器操作后 WordPress 内容才会更改。"
 
 #: src/Admin/SeoEditorController.php:1094
@@ -3706,8 +3710,8 @@ msgstr "Google Preferred Sources"
 
 #: src/Admin/SeoEditorController.php:1134
 msgid ""
-"Google Search rich results are limited to eligible well-known government and "
-"health sites."
+"Google Search rich results are limited to eligible well-known government and"
+" health sites."
 msgstr "Google Search 富媒体结果仅限符合条件且知名的政府和健康网站。"
 
 #: src/Admin/SeoEditorController.php:1133
@@ -3728,8 +3732,8 @@ msgstr "HEADER 重写"
 
 #: src/Visibility/ReadinessAudit.php:165
 msgid ""
-"HTML remains the canonical machine-readable page. Enable Markdown alternates "
-"only if you want an additional agent-oriented representation."
+"HTML remains the canonical machine-readable page. Enable Markdown alternates"
+" only if you want an additional agent-oriented representation."
 msgstr "HTML 仍是规范的机器可读页面。仅在需要额外面向代理的表示时启用 Markdown 替代版本。"
 
 #: src/Admin/AdminController.php:1091
@@ -3758,8 +3762,8 @@ msgstr "标题结构"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:539
 msgid ""
-"Headings, short paragraphs, lists and tables can make visible content easier "
-"to parse without changing its meaning."
+"Headings, short paragraphs, lists and tables can make visible content easier"
+" to parse without changing its meaning."
 msgstr "标题、短段落、列表和表格可在不改变含义的情况下，让可见内容更易解析。"
 
 #: src/Admin/AdminController.php:689
@@ -3900,8 +3904,8 @@ msgstr "身份"
 
 #: src/SEO/Local/LocalSeoController.php:96
 msgid ""
-"Customer-facing physical locations use this section. Other sites can leave it"
-" empty while ordinary site SEO remains complete."
+"Customer-facing physical locations use this section. Other sites can leave "
+"it empty while ordinary site SEO remains complete."
 msgstr "面向客户的实体地点使用此部分。其他站点可留空，普通站点 SEO 仍保持完整。"
 
 #: src/Admin/AdminController.php:243
@@ -3922,8 +3926,8 @@ msgstr "图片简报"
 
 #: src/Admin/SeoEditorController.php:1375
 msgid ""
-"Image generated and copied into the WordPress Media Library. Review it, then "
-"Update the post to save it as the preferred image."
+"Image generated and copied into the WordPress Media Library. Review it, then"
+" Update the post to save it as the preferred image."
 msgstr "图片已生成并复制到 WordPress 媒体库。请复核，然后更新文章以保存为首选图片。"
 
 #: src/Admin/SeoEditorController.php:147
@@ -4030,8 +4034,8 @@ msgstr "包含"
 
 #: src/Admin/SeoEditorController.php:580
 msgid ""
-"Include direct-question headings as an optional positive AEO signal when they"
-" fit the content naturally."
+"Include direct-question headings as an optional positive AEO signal when "
+"they fit the content naturally."
 msgstr "当适合内容且读起来自然时，将直接提问式标题作为可选的正向 AEO 信号。"
 
 #: src/Admin/SeoEditorController.php:1688
@@ -4213,9 +4217,9 @@ msgstr "将 Search 发现、AI 答案、用户定向代理和模型训练分开�
 #: src/Admin/AdminController.php:879
 msgid ""
 "Keep Yoast active through metadata mirror, dry-run, rollback backup and "
-"shadow import. After the safety gates pass, WordPress.org policy requires the"
-" administrator to deactivate Yoast manually in Plugins before YSEO can become"
-" public authority."
+"shadow import. After the safety gates pass, WordPress.org policy requires "
+"the administrator to deactivate Yoast manually in Plugins before YSEO can "
+"become public authority."
 msgstr ""
 "在元数据镜像、演练、回滚备份和影子导入期间保持 Yoast 启用。安全门通过后，WordPress.org 策略要求管理员在“插件”中手动停用 "
 "Yoast，YSEO 才能成为公开权威。"
@@ -4226,8 +4230,8 @@ msgstr "保持爬虫输出精简"
 
 #: src/Admin/SeoEditorController.php:382
 msgid ""
-"Keep stable store-level policies attached to the Organization entity instead "
-"of repeating them across every product."
+"Keep stable store-level policies attached to the Organization entity instead"
+" of repeating them across every product."
 msgstr "将稳定的商店级策略附加到 Organization 实体，而不是在每个产品上重复。"
 
 #: src/Admin/AdminController.php:1187
@@ -4238,8 +4242,8 @@ msgstr "请保持此页面打开。工作被拆分为小型服务器步骤，公
 
 #: src/Admin/AdminController.php:1156
 msgid ""
-"Keep this page open. YSEO is exporting and independently verifying a private "
-"rollback anchor."
+"Keep this page open. YSEO is exporting and independently verifying a private"
+" rollback anchor."
 msgstr "请保持此页面打开。YSEO 正在导出并独立验证私有回滚锚点。"
 
 #: src/Admin/AdminController.php:725
@@ -4338,8 +4342,8 @@ msgstr "语言感知编辑复核"
 #: src/SEO/Redirects/RedirectAdminController.php:179
 msgid ""
 "Language-specific rules are used only when a multilingual request-language "
-"authority proves the current request language. Otherwise YSEO fails closed to"
-" Any language rules."
+"authority proves the current request language. Otherwise YSEO fails closed "
+"to Any language rules."
 msgstr "仅当多语言请求语言权威证明当前请求语言时，才使用语言特定规则。否则 YSEO 会安全回退到“任意语言”规则。"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:168
@@ -4348,14 +4352,14 @@ msgstr "语言"
 
 #: data/commerce-platforms.php:779
 msgid ""
-"Large marketplace with a separate listings/catalog integration contract; use "
-"its dedicated integration instead of this Google XML URL."
+"Large marketplace with a separate listings/catalog integration contract; use"
+" its dedicated integration instead of this Google XML URL."
 msgstr "大型市场平台，具有独立的 listing/catalog 集成合同；请使用其专用集成，而不是此 Google XML URL。"
 
 #: data/commerce-platforms.php:328
 msgid ""
-"Large regional marketplace; listing/catalog APIs and integrators are separate"
-" from Google XML."
+"Large regional marketplace; listing/catalog APIs and integrators are "
+"separate from Google XML."
 msgstr "大型区域市场平台；listing/catalog API 和集成商与 Google XML 分开。"
 
 #: src/Admin/AdminController.php:862
@@ -4432,8 +4436,8 @@ msgid ""
 "preferred image is distinct from the organization logo and favicon; Social "
 "can override Open Graph and X images."
 msgstr ""
-"空标题或描述字段使用安全的 WordPress/站点回退。首选图片与组织 logo 和 favicon 不同；Social 可覆盖 Open Graph "
-"和 X 图片。"
+"空标题或描述字段使用安全的 WordPress/站点回退。首选图片与组织 logo 和 favicon 不同；Social 可覆盖 Open Graph"
+" 和 X 图片。"
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:40
 msgid "Legacy plugin folder"
@@ -4539,8 +4543,8 @@ msgstr "本地答案检查"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:152
 msgid ""
-"Local daily aggregates are retained for up to 180 days. Choose a preset or an"
-" exact date range above; raw visitor logs stay outside this storage model."
+"Local daily aggregates are retained for up to 180 days. Choose a preset or "
+"an exact date range above; raw visitor logs stay outside this storage model."
 msgstr "本地每日汇总最多保留 180 天。可在上方选择预设或精确日期范围；原始访客日志不属于此存储模型。"
 
 #: src/Admin/SeoEditorController.php:588
@@ -4574,8 +4578,8 @@ msgstr "使用站内分析提供本地链接证据、入站/出站计数、孤�
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:90
 msgid ""
-"Local organic trends first; external search-engine metrics when an authorized"
-" connector is available."
+"Local organic trends first; external search-engine metrics when an "
+"authorized connector is available."
 msgstr "优先显示本地自然搜索趋势；授权连接器可用时再显示外部搜索引擎指标。"
 
 #: src/Admin/AdminController.php:518
@@ -4604,8 +4608,8 @@ msgstr "LocalBusiness 系列 Schema 通过 YSEO 的共享 Schema 图谱添加。
 
 #: src/Admin/AdminController.php:864
 msgid ""
-"Locally sampled at most once every five minutes to avoid a database write on "
-"every crawler request."
+"Locally sampled at most once every five minutes to avoid a database write on"
+" every crawler request."
 msgstr "本地抽样最多每五分钟一次，避免每次爬虫请求都写入数据库。"
 
 #: src/SEO/Local/LocalSeoController.php:48
@@ -4658,10 +4662,10 @@ msgstr "低价值"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:158
 msgid ""
-"Low-value scanner churn expires automatically. If non-SEO storage crosses the"
-" soft cap, YSEO trims old low-value rows. A separate hard ceiling runs during"
-" live scanner traffic even when WP-Cron is delayed. SEO candidates remain "
-"protected by both guards."
+"Low-value scanner churn expires automatically. If non-SEO storage crosses "
+"the soft cap, YSEO trims old low-value rows. A separate hard ceiling runs "
+"during live scanner traffic even when WP-Cron is delayed. SEO candidates "
+"remain protected by both guards."
 msgstr ""
 "低价值扫描器噪音会自动过期。如果非 SEO 存储超过软上限，YSEO 会裁剪旧的低价值行。即使 WP-Cron "
 "延迟，实时扫描器流量期间也会执行单独的硬上限。SEO 候选项受到两层防护保护。"
@@ -4774,8 +4778,8 @@ msgid ""
 "resource truth and the materialized document cache. They operate "
 "independently of Yablonsky AI and API credentials."
 msgstr ""
-"Markdown 和 llms.txt 由 YSEO 根据已保存的 WordPress 资源真值和物化文档缓存在本地生成。它们独立于 Yablonsky "
-"AI 和 API 凭据运行。"
+"Markdown 和 llms.txt 由 YSEO 根据已保存的 WordPress 资源真值和物化文档缓存在本地生成。它们独立于 Yablonsky"
+" AI 和 API 凭据运行。"
 
 #: src/Discovery/DiscoveryAdminController.php:175
 msgid "Market"
@@ -4867,8 +4871,8 @@ msgstr "Meta description 显示适配"
 #: src/Analysis/ContentOptimizationAnalyzer.php:204
 #, python-format
 msgid ""
-"Meta description is %d characters. Google adapts snippet length to the device"
-" and may truncate the displayed text."
+"Meta description is %d characters. Google adapts snippet length to the "
+"device and may truncate the displayed text."
 msgstr "Meta description 长度为 %d 个字符。Google 会根据设备调整摘要长度，并可能截断显示文本。"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:200
@@ -5070,20 +5074,20 @@ msgstr "原生自然搜索落地信号"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:137
 msgid ""
-"Native organic landing signals above continue to work independently of Google"
-" Site Kit. Connect an authorized provider to add search-engine-side "
+"Native organic landing signals above continue to work independently of "
+"Google Site Kit. Connect an authorized provider to add search-engine-side "
 "impressions, queries, CTR and average position. Site Kit is supported today "
 "as a convenience bridge; the Search Performance architecture is provider-"
 "independent."
 msgstr ""
-"上方原生自然搜索落地信号独立于 Google Site Kit 持续工作。连接授权提供商可添加搜索引擎侧展示、查询、CTR 和平均排名。当前支持 Site"
-" Kit 作为便捷桥接；Search Performance 架构与提供商无关。"
+"上方原生自然搜索落地信号独立于 Google Site Kit 持续工作。连接授权提供商可添加搜索引擎侧展示、查询、CTR 和平均排名。当前支持 "
+"Site Kit 作为便捷桥接；Search Performance 架构与提供商无关。"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:348
 msgid ""
 "Native search signals start accumulating after this release observes real "
-"organic landing entrances. Historical Search Console evidence remains in its "
-"existing source and the local counter starts from observed traffic."
+"organic landing entrances. Historical Search Console evidence remains in its"
+" existing source and the local counter starts from observed traffic."
 msgstr "此版本观察到真实自然搜索落地入口后，原生搜索信号开始累积。历史 Search Console 证据仍保留在现有来源中，本地计数器从实际观察到的流量开始。"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:143
@@ -5163,8 +5167,8 @@ msgstr "子 sitemap 发布正在等待受限后台重建。随着重建完成，
 
 #: src/Analysis/InclusiveLanguageAnalyzer.php:76
 msgid ""
-"Inclusive-language analysis supports the bundled resource-language lexicons. "
-"This resource language currently reports its unsupported state explicitly."
+"Inclusive-language analysis supports the bundled resource-language lexicons."
+" This resource language currently reports its unsupported state explicitly."
 msgstr "包容性语言分析支持内置的资源语言词典。此资源语言目前会明确报告其不受支持状态。"
 
 #: src/Discovery/DiscoveryAdminController.php:176
@@ -5218,8 +5222,8 @@ msgstr "当存在权威资料时，为所有者或作者添加外部 sameAs 身�
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:435
 msgid ""
-"Native local search signals remain active independently. Connect an external "
-"search provider when additional search-engine evidence is useful."
+"Native local search signals remain active independently. Connect an external"
+" search provider when additional search-engine evidence is useful."
 msgstr "原生本地搜索信号继续独立运行。在额外搜索引擎证据有用时连接外部搜索提供商。"
 
 #: src/Discovery/DiscoveryAdminController.php:181
@@ -5228,8 +5232,8 @@ msgstr "第一次发布事件后，此处会显示 feed 发布事件。"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:434
 msgid ""
-"A direct-question heading is optional. Use one for answer-oriented resources "
-"when it reads naturally."
+"A direct-question heading is optional. Use one for answer-oriented resources"
+" when it reads naturally."
 msgstr "直接提问式标题为可选。适用于面向答案且读起来自然的资源。"
 
 #: src/Admin/AdminController.php:653
@@ -5244,12 +5248,14 @@ msgstr "当前受限本地候选集没有高置信度的未使用内部目标。
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:502
 msgid ""
-"Inline content images are optional. Add them where they genuinely improve the"
-" page."
+"Inline content images are optional. Add them where they genuinely improve "
+"the page."
 msgstr "内嵌内容图片为可选。在确实改善页面的位置添加。"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:316
-msgid "Add internal links where they genuinely help readers navigate related content."
+msgid ""
+"Add internal links where they genuinely help readers navigate related "
+"content."
 msgstr "在确实帮助读者浏览相关内容时添加内部链接。"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:71
@@ -5369,8 +5375,8 @@ msgstr "当前操作保持本地。"
 
 #: src/Admin/SeoEditorController.php:677
 msgid ""
-"Activation, dashboard load, frontend rendering, sitemap generation, migration"
-" mirror and local content analysis stay local."
+"Activation, dashboard load, frontend rendering, sitemap generation, "
+"migration mirror and local content analysis stay local."
 msgstr "激活、仪表板加载、前端渲染、sitemap 生成、迁移镜像和本地内容分析均保持本地运行。"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:768
@@ -5564,7 +5570,8 @@ msgstr "当前提供商技术栈无需迁移。"
 msgid "Notify IndexNow when public resources materially change"
 msgstr "公开资源发生重大变化时通知 IndexNow"
 
-#: src/Admin/AdminController.php:718 src/Discovery/DiscoveryAdminController.php:145
+#: src/Admin/AdminController.php:718
+#: src/Discovery/DiscoveryAdminController.php:145
 msgid "OFF"
 msgstr "关闭"
 
@@ -5631,9 +5638,9 @@ msgstr "官方来源"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:181
 msgid ""
-"Older stored paths are being reclassified in bounded background batches. New "
-"requests already use the current policy. Continue normal operation while the "
-"background pass completes."
+"Older stored paths are being reclassified in bounded background batches. New"
+" requests already use the current policy. Continue normal operation while "
+"the background pass completes."
 msgstr "较旧的已存储路径正在受限后台批次中重新分类。新请求已使用当前策略。后台处理完成期间可继续正常运行。"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:203
@@ -5647,8 +5654,8 @@ msgstr "最早修改"
 #: src/Admin/AdminController.php:622
 msgid ""
 "On explicit request, YSEO sends a bounded sample of recent titles/excerpts "
-"plus site identity to Yablonsky AI. It returns up to eight ideas for review; "
-"draft creation and publishing remain editor-controlled."
+"plus site identity to Yablonsky AI. It returns up to eight ideas for review;"
+" draft creation and publishing remain editor-controlled."
 msgstr "在明确请求时，YSEO 会向 Yablonsky AI 发送最近标题/摘要的受限样本及站点身份。它最多返回八个供复核的创意；草稿创建和发布仍由编辑器控制。"
 
 #: src/SEO/Local/LocalSeoController.php:379
@@ -5669,8 +5676,8 @@ msgstr "一个意图模型，提供商专用适配器"
 
 #: src/Migration/Diagnostics/MigrationConflictInspector.php:53
 msgid ""
-"One or more bounded migration conflicts have field-level evidence. Review the"
-" listed locators before retrying shadow import."
+"One or more bounded migration conflicts have field-level evidence. Review "
+"the listed locators before retrying shadow import."
 msgstr "一个或多个受限迁移冲突具有字段级证据。重试影子导入前，请检查列出的定位信息。"
 
 #: src/Admin/SeoEditorController.php:1956
@@ -5691,8 +5698,8 @@ msgstr "仅配置了根 llms.txt 指引文件。"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:511
 msgid ""
-"Only the root llms.txt orientation is configured. Scoped indexes are optional"
-" for larger or strongly segmented sites."
+"Only the root llms.txt orientation is configured. Scoped indexes are "
+"optional for larger or strongly segmented sites."
 msgstr "仅配置了根 llms.txt 指引。对于较大或高度分段的站点，可选使用范围索引。"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:205
@@ -5872,8 +5879,9 @@ msgstr "开头答案窗口"
 
 #: src/Admin/AdminController.php:503
 msgid ""
-"Opening clarity, answerable sections, question structure, concise paragraphs,"
-" lists and tables. AEO works primarily inside each piece of content."
+"Opening clarity, answerable sections, question structure, concise "
+"paragraphs, lists and tables. AEO works primarily inside each piece of "
+"content."
 msgstr "清晰开头、可回答章节、问题结构、简洁段落、列表和表格。AEO 主要在每一篇内容内部工作。"
 
 #: src/SEO/Local/LocalSeoController.php:379
@@ -5906,24 +5914,24 @@ msgstr "可选"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:510
 msgid ""
-"Optional Markdown alternates are inactive. HTML remains fully usable; enable "
-"them when you want a dedicated agent-readable representation."
+"Optional Markdown alternates are inactive. HTML remains fully usable; enable"
+" them when you want a dedicated agent-readable representation."
 msgstr "可选 Markdown 替代版本当前未启用。HTML 仍完全可用；当你需要专门面向代理的表示时启用。"
 
 #: src/Admin/SeoEditorController.php:524
 msgid ""
-"Optional attributes: label for custom link text and class for one additional "
-"CSS class. Selection is completed by the reader on Google; ranking, Top "
+"Optional attributes: label for custom link text and class for one additional"
+" CSS class. Selection is completed by the reader on Google; ranking, Top "
 "Stories inclusion and AI visibility remain under external platform control."
 msgstr ""
-"可选属性：label 用于自定义链接文本，class 用于一个额外 CSS 类。选择由读者在 Google 端完成；排名、Top Stories 收录和 "
-"AI 可见性仍由外部平台控制。"
+"可选属性：label 用于自定义链接文本，class 用于一个额外 CSS 类。选择由读者在 Google 端完成；排名、Top Stories 收录和"
+" AI 可见性仍由外部平台控制。"
 
 #: src/Admin/SeoEditorController.php:517
 #, python-format
 msgid ""
-"Optional attribution. Supported: %%POSTLINK%%, %%BLOGLINK%%, %%AUTHORLINK%%, "
-"%%BLOGDESCLINK%%."
+"Optional attribution. Supported: %%POSTLINK%%, %%BLOGLINK%%, %%AUTHORLINK%%,"
+" %%BLOGDESCLINK%%."
 msgstr "可选署名。支持：%%POSTLINK%%、%%BLOGLINK%%、%%AUTHORLINK%%、%%BLOGDESCLINK%%。"
 
 #: src/Discovery/DiscoveryAdminController.php:162
@@ -5960,8 +5968,8 @@ msgstr "自然搜索入口"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:102
 msgid ""
-"Organic entrances, search-engine mix and landing-page demand for the selected"
-" period."
+"Organic entrances, search-engine mix and landing-page demand for the "
+"selected period."
 msgstr "所选期间的自然搜索入口、搜索引擎组合和落地页需求。"
 
 #: src/Admin/SeoEditorController.php:357
@@ -6049,8 +6057,8 @@ msgid ""
 "entity resolution. Individual pages can declare a primary Service or "
 "SoftwareApplication using the structured YSEO schema controls."
 msgstr ""
-"所有者描述、外部 sameAs、职位和 knowsAbout 可增强实体解析。各页面可使用结构化 YSEO Schema 控制声明主要 Service 或"
-" SoftwareApplication。"
+"所有者描述、外部 sameAs、职位和 knowsAbout 可增强实体解析。各页面可使用结构化 YSEO Schema 控制声明主要 Service "
+"或 SoftwareApplication。"
 
 #: src/Admin/AdminController.php:694 src/Admin/AdminController.php:1120
 msgid "Owner identity"
@@ -6182,8 +6190,8 @@ msgstr "路径"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:511
 msgid ""
-"Path-level llms.txt indexes can guide agents into resolvable site sections in"
-" addition to the root orientation file."
+"Path-level llms.txt indexes can guide agents into resolvable site sections "
+"in addition to the root orientation file."
 msgstr "除根指引文件外，路径级 llms.txt 索引还可引导代理进入可解析的站点区域。"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:111
@@ -6248,8 +6256,8 @@ msgstr "Person · Organization · Service · SoftwareApplication"
 msgid ""
 "Person, Service and SoftwareApplication primary entities are optional. Mark "
 "access restricted only when the whole page is genuinely behind a paywall, "
-"meter or subscription; YSEO then emits page-level isAccessibleForFree=false. "
-"Entity data should match visible page content."
+"meter or subscription; YSEO then emits page-level isAccessibleForFree=false."
+" Entity data should match visible page content."
 msgstr ""
 "Person、Service 和 SoftwareApplication "
 "主要实体均为可选。仅当整个页面确实位于付费墙、计量访问或订阅之后时才标记访问受限；YSEO 随后会发出页面级 "
@@ -6362,8 +6370,8 @@ msgstr "已导入可移植设置。%d 个值发生变化。"
 
 #: data/commerce-platforms.php:444
 msgid ""
-"Portuguese comparison/marketplace channel; merchant integration uses its own "
-"contract."
+"Portuguese comparison/marketplace channel; merchant integration uses its own"
+" contract."
 msgstr "葡萄牙比较/市场渠道；商家集成使用其自身合同。"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:769
@@ -6433,8 +6441,8 @@ msgstr "已扫描文章："
 
 #: src/Admin/AdminController.php:597
 msgid ""
-"Posts, pages and products get a familiar Search Preview plus Search, Answer, "
-"AI, Social, Schema and Advanced workspaces. Search/AEO/GEO readiness uses "
+"Posts, pages and products get a familiar Search Preview plus Search, Answer,"
+" AI, Social, Schema and Advanced workspaces. Search/AEO/GEO readiness uses "
 "local red/amber/green checks with explicit reasons; taxonomies and author "
 "archives retain dedicated SEO controls."
 msgstr ""
@@ -6506,8 +6514,8 @@ msgstr "首选搜索图片"
 
 #: src/Admin/AdminController.php:259
 msgid ""
-"Prepare the verified handoff? WordPress.org requires you to deactivate Yoast "
-"SEO manually on the Plugins screen."
+"Prepare the verified handoff? WordPress.org requires you to deactivate Yoast"
+" SEO manually on the Plugins screen."
 msgstr "准备已验证交接？WordPress.org 要求你在“插件”页面手动停用 Yoast SEO。"
 
 #: src/Admin/AdminController.php:941
@@ -6542,8 +6550,8 @@ msgstr "美化固定链接"
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:35
 msgid ""
-"Pretty permalinks provide the expected canonical route surface for production"
-" SEO."
+"Pretty permalinks provide the expected canonical route surface for "
+"production SEO."
 msgstr "美化固定链接为生产 SEO 提供预期的规范路由表面。"
 
 #: src/Admin/SeoEditorController.php:488
@@ -6580,8 +6588,8 @@ msgstr "WooCommerce 可提供价格、货币和库存状态，用于搜索和 Sc
 
 #: src/Discovery/DiscoveryAdminController.php:159
 msgid ""
-"Price, stock and product changes are queued automatically; this schedule only"
-" catches changes made by importers that bypass normal WooCommerce hooks."
+"Price, stock and product changes are queued automatically; this schedule "
+"only catches changes made by importers that bypass normal WooCommerce hooks."
 msgstr "价格、库存和产品更改会自动排队；此计划仅捕获绕过普通 WooCommerce hooks 的导入器更改。"
 
 #: src/Admin/SeoEditorController.php:1667
@@ -6597,8 +6605,8 @@ msgstr "仅主要（推荐）"
 #: src/Admin/SeoEditorController.php:1514
 #, python-format
 msgid ""
-"Primary provider billing was unavailable, so YSEO used the enabled alternate "
-"model %s for this draft."
+"Primary provider billing was unavailable, so YSEO used the enabled alternate"
+" model %s for this draft."
 msgstr "主要提供商计费不可用，因此 YSEO 为此草稿使用已启用的备用模型 %s。"
 
 #: src/Admin/SeoEditorController.php:1682
@@ -6607,8 +6615,8 @@ msgstr "主要视频 URL"
 
 #: src/Admin/AdminController.php:524
 msgid ""
-"Prioritized from local YSEO evidence only. Remote ranking, Search Console and"
-" citation data stay outside this inference."
+"Prioritized from local YSEO evidence only. Remote ranking, Search Console "
+"and citation data stay outside this inference."
 msgstr "仅依据本地 YSEO 证据确定优先级。远程排名、Search Console 和引用数据不在此推断范围内。"
 
 #: src/Admin/AdminController.php:1809
@@ -6743,8 +6751,8 @@ msgstr "提供商拥有"
 #: src/SEO/NotFound/NotFoundAdminController.php:167
 #, python-format
 msgid ""
-"Provider: %s. Live observations and bounded history can be consumed while IP,"
-" user-agent, referrer and query-string data stay private."
+"Provider: %s. Live observations and bounded history can be consumed while "
+"IP, user-agent, referrer and query-string data stay private."
 msgstr "提供商：%s。可使用实时观察和受限历史，同时 IP、user-agent、referrer 和 query-string 数据保持私密。"
 
 #: src/Visibility/ReadinessAudit.php:24
@@ -6803,8 +6811,8 @@ msgstr "符合公开接管条件"
 
 #: src/Admin/AdminController.php:691
 msgid ""
-"Public, read-only SEO projection exposes canonical metadata and the same YSEO"
-" schema graph for decoupled WordPress frontends using direct internal "
+"Public, read-only SEO projection exposes canonical metadata and the same "
+"YSEO schema graph for decoupled WordPress frontends using direct internal "
 "projection instead of self-HTTP rendering."
 msgstr ""
 "公开、只读 SEO 投影为解耦 WordPress 前端公开 canonical 元数据和同一 YSEO Schema 图谱，使用直接内部投影而不是自 "
@@ -6828,8 +6836,8 @@ msgstr "发布一个轻量产品 feed，在后台保持价格和库存新鲜，�
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:88
 msgid ""
-"Publish only intentional search inventory, keep XML lean, and copy or inspect"
-" every live sitemap from one workspace."
+"Publish only intentional search inventory, keep XML lean, and copy or "
+"inspect every live sitemap from one workspace."
 msgstr "仅发布有意的搜索清单，保持 XML 精简，并在一个工作区复制或检查所有实时 sitemap。"
 
 #: src/Admin/SeoEditorController.php:651
@@ -6842,8 +6850,8 @@ msgstr "已发布 URL"
 
 #: src/Discovery/DiscoveryAdminController.php:142
 msgid ""
-"Published commerce XML validation failed. Regenerate the feed and review the "
-"activity journal."
+"Published commerce XML validation failed. Regenerate the feed and review the"
+" activity journal."
 msgstr "已发布商业 XML 验证失败。请重新生成 feed 并检查活动日志。"
 
 #: src/Discovery/DiscoveryAdminController.php:142
@@ -6886,8 +6894,9 @@ msgstr "问题引导章节"
 
 #: src/Admin/AdminController.php:644
 msgid ""
-"Question-oriented headings, useful sections and compact list/table structures"
-" make individual facts and procedures easier to retrieve as answers."
+"Question-oriented headings, useful sections and compact list/table "
+"structures make individual facts and procedures easier to retrieve as "
+"answers."
 msgstr "问题导向标题、有用章节和紧凑列表/表格结构可让单个事实和流程更容易作为答案检索。"
 
 #: src/Admin/AdminController.php:643
@@ -6943,12 +6952,12 @@ msgstr "运行中"
 
 #: src/Admin/AdminController.php:899
 msgid ""
-"Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO and SureRank"
-" can expose a verified preserve-only portability surface. YSEO reads "
-"documented or runtime-verified storage, copies values into available YSEO "
+"Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO and "
+"SureRank can expose a verified preserve-only portability surface. YSEO reads"
+" documented or runtime-verified storage, copies values into available YSEO "
 "shadow fields, preserves the source provider and keeps public authority "
-"unchanged. Full automatic takeover activates only after a separate parity and"
-" rollback contract is verified."
+"unchanged. Full automatic takeover activates only after a separate parity "
+"and rollback contract is verified."
 msgstr ""
 "Rank Math、All in One SEO、SEOPress、The SEO Framework、Slim SEO 和 SureRank "
 "可公开已验证的仅保留可移植性表面。YSEO 读取有文档或运行时验证的存储，将值复制到可用 YSEO shadow "
@@ -6960,8 +6969,9 @@ msgstr "重新启用 Yoast SEO 并让 Yablonsky SEO 返回 Shadow 模式？"
 
 #: src/Admin/SeoEditorController.php:775
 msgid ""
-"Read SEO metadata headlessly through public read-only REST, PHP Surfaces and "
-"versioned extension hooks. Public metadata reads use credential-free access."
+"Read SEO metadata headlessly through public read-only REST, PHP Surfaces and"
+" versioned extension hooks. Public metadata reads use credential-free "
+"access."
 msgstr "通过公开只读 REST、PHP Surfaces 和版本化扩展 hooks 以 headless 方式读取 SEO 元数据。公开元数据读取使用无凭据访问。"
 
 #: src/Admin/ContentListSignalsController.php:47
@@ -7240,14 +7250,14 @@ msgstr "不使用时移除低价值作者专用 feed 端点。"
 
 #: src/Admin/SeoEditorController.php:476
 msgid ""
-"Removes the PHP technology disclosure header when the server allows WordPress"
-" to remove it."
+"Removes the PHP technology disclosure header when the server allows "
+"WordPress to remove it."
 msgstr "服务器允许 WordPress 移除时，去除 PHP 技术披露响应头。"
 
 #: src/Admin/AdminController.php:336
 msgid ""
-"Generate site-wide AI values for existing YSEO Search metadata? Yoast source "
-"data remains unchanged; active YSEO output may change."
+"Generate site-wide AI values for existing YSEO Search metadata? Yoast source"
+" data remains unchanged; active YSEO output may change."
 msgstr "为现有 YSEO Search 元数据生成全站 AI 值？Yoast 来源数据保持不变；活动 YSEO 输出可能变化。"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:222
@@ -7304,8 +7314,8 @@ msgstr "重置：%s"
 
 #: src/Visibility/ReadinessAudit.php:168
 msgid ""
-"Resolvable sections can publish their own llms.txt orientation files, and the"
-" most specific scope can describe pages beneath it."
+"Resolvable sections can publish their own llms.txt orientation files, and "
+"the most specific scope can describe pages beneath it."
 msgstr "可解析章节可发布自己的 llms.txt 指引文件，最具体的范围可描述其下页面。"
 
 #: src/Diagnostics/SeoTaskList.php:25
@@ -7365,8 +7375,8 @@ msgstr "继续可移植性任务"
 
 #: data/commerce-platforms.php:70
 msgid ""
-"Retail catalogs support XML RSS 2.0 / Atom data sources with Google-like core"
-" fields."
+"Retail catalogs support XML RSS 2.0 / Atom data sources with Google-like "
+"core fields."
 msgstr "零售目录支持 XML RSS 2.0 / Atom 数据源及类似 Google 的核心字段。"
 
 #: src/Admin/SeoEditorController.php:485
@@ -7557,8 +7567,8 @@ msgstr "正在运行小型 Writer 计算金丝雀…"
 
 #: src/Admin/AdminController.php:942
 msgid ""
-"Runs fresh dry-run → verified rollback backup → shadow import. Yoast remains "
-"live. Public takeover requires explicit approval."
+"Runs fresh dry-run → verified rollback backup → shadow import. Yoast remains"
+" live. Public takeover requires explicit approval."
 msgstr "运行新的演练 → 已验证回滚备份 → 影子导入。Yoast 保持在线。公开接管需要明确批准。"
 
 #: src/Admin/AdminController.php:1252 src/Admin/AdminController.php:1309
@@ -7581,7 +7591,8 @@ msgstr "SEO"
 msgid "SEO AEO GEO visibility model"
 msgstr "SEO AEO GEO 可见性模型"
 
-#: src/Admin/AdminController.php:453 src/Admin/ContentListSignalsController.php:142
+#: src/Admin/AdminController.php:453
+#: src/Admin/ContentListSignalsController.php:142
 msgid "SEO Settings"
 msgstr "SEO 设置"
 
@@ -7611,9 +7622,9 @@ msgstr "SEO 候选项"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:148
 msgid ""
-"SEO candidates are work for you. Scanner and infrastructure noise is work for"
-" YSEO and the security layer. Automatic protection stays active independently"
-" of this screen."
+"SEO candidates are work for you. Scanner and infrastructure noise is work "
+"for YSEO and the security layer. Automatic protection stays active "
+"independently of this screen."
 msgstr "SEO 候选项是需要你处理的工作。扫描器和基础设施噪音由 YSEO 和安全层处理。自动保护独立于此界面持续启用。"
 
 #: src/Admin/AdminController.php:599
@@ -7777,17 +7788,18 @@ msgstr "已保存内容约有 %1$d 个词；当前 AEO 指导目标为 %2$d 个�
 
 #: src/Admin/SeoEditorController.php:463
 msgid ""
-"Saves only local canonical URLs to a deduplicated queue. A later WP-Cron job "
-"sends bounded URL-only batches to the official IndexNow endpoint; opening or "
-"saving Settings remains local."
+"Saves only local canonical URLs to a deduplicated queue. A later WP-Cron job"
+" sends bounded URL-only batches to the official IndexNow endpoint; opening "
+"or saving Settings remains local."
 msgstr ""
 "仅将本地 canonical URL 保存到去重队列。之后的 WP-Cron 任务会向官方 IndexNow 端点发送受限的仅 URL "
 "批次；打开或保存设置保持本地。"
 
 #: src/Admin/SeoEditorController.php:723
 msgid ""
-"Saving is local. IndexNow runs later only after content changes when enabled;"
-" remote AI requests still require an explicit test or generation action."
+"Saving is local. IndexNow runs later only after content changes when "
+"enabled; remote AI requests still require an explicit test or generation "
+"action."
 msgstr "保存操作保持本地。启用后，IndexNow 仅在内容更改后稍后运行；远程 AI 请求仍需要明确测试或生成操作。"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:159
@@ -8054,8 +8066,8 @@ msgstr "搜索、归档、媒体与 RSS 控制"
 
 #: src/Admin/AdminController.php:732
 msgid ""
-"Search, user-directed retrieval and training are purpose-separated. Existing "
-"named robots.txt rules take precedence over generated directives."
+"Search, user-directed retrieval and training are purpose-separated. Existing"
+" named robots.txt rules take precedence over generated directives."
 msgstr "搜索、用户定向检索和训练按用途分离。现有具名 robots.txt 规则优先于生成的指令。"
 
 #: src/SEO/Breadcrumbs/BreadcrumbsController.php:92
@@ -8116,9 +8128,9 @@ msgstr "选择图片"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:165
 msgid ""
-"Select one, several or all resource languages. YSEO inventories the scope in "
-"bounded batches, checkpoints every step and can resume after browser closure,"
-" PHP timeout or a transient provider error."
+"Select one, several or all resource languages. YSEO inventories the scope in"
+" bounded batches, checkpoints every step and can resume after browser "
+"closure, PHP timeout or a transient provider error."
 msgstr "选择一种、多种或全部资源语言。YSEO 以受限批次清点范围，每一步建立 checkpoint，并可在浏览器关闭、PHP 超时或暂时性提供商错误后恢复。"
 
 #: src/SEO/Redirects/RedirectAdminController.php:233
@@ -8207,13 +8219,13 @@ msgstr "这里只设置全站分析默认值。页面特定的答案质量、Sch
 #: src/Admin/SeoEditorController.php:564
 #, python-format
 msgid ""
-"Set reusable Open Graph and X defaults for public content types and archives."
-" Per-resource Social fields still win. Template variables such as %%title%%, "
-"%%sitename%% and taxonomy variables use the same local resolver as Search "
-"metadata."
+"Set reusable Open Graph and X defaults for public content types and "
+"archives. Per-resource Social fields still win. Template variables such as "
+"%%title%%, %%sitename%% and taxonomy variables use the same local resolver "
+"as Search metadata."
 msgstr ""
-"为公开内容类型和归档设置可复用 Open Graph 和 X 默认值。每个资源的 Social 字段仍优先。%%title%%、%%sitename%% "
-"和分类法变量等模板变量使用与 Search 元数据相同的本地解析器。"
+"为公开内容类型和归档设置可复用 Open Graph 和 X 默认值。每个资源的 Social 字段仍优先。%%title%%、%%sitename%%"
+" 和分类法变量等模板变量使用与 Search 元数据相同的本地解析器。"
 
 #: src/Admin/SeoEditorController.php:425
 msgid ""
@@ -8273,8 +8285,8 @@ msgstr "影子导入阻塞项："
 
 #: src/Admin/AdminController.php:1475
 msgid ""
-"Shadow import is locked until the provider adapter is verified, a successful "
-"lossless dry-run exists, and a durable backup/export anchor is ready."
+"Shadow import is locked until the provider adapter is verified, a successful"
+" lossless dry-run exists, and a durable backup/export anchor is ready."
 msgstr "在提供商适配器验证、存在成功无损演练且持久备份/导出锚点就绪之前，影子导入保持锁定。"
 
 #: src/Admin/AdminController.php:300 src/Admin/AdminController.php:1186
@@ -8321,8 +8333,8 @@ msgstr "单篇内容"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:461
 msgid ""
-"Site Kit Analytics: setup required. Search Console evidence remains available"
-" independently."
+"Site Kit Analytics: setup required. Search Console evidence remains "
+"available independently."
 msgstr "Site Kit Analytics：需要设置。Search Console 证据可独立使用。"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:443
@@ -8439,7 +8451,8 @@ msgstr "Sitemap 物化"
 msgid "Sitemap settings saved. Membership rebuild is queued when required."
 msgstr "Sitemap 设置已保存。需要时会排队成员关系重建。"
 
-#: src/Admin/AdminController.php:205 src/SEO/Sitemap/SitemapsAdminController.php:30
+#: src/Admin/AdminController.php:205
+#: src/SEO/Sitemap/SitemapsAdminController.php:30
 #: src/SEO/Sitemap/SitemapsAdminController.php:31
 #: src/SEO/Sitemap/SitemapsAdminController.php:88
 msgid "Sitemaps"
@@ -8518,8 +8531,8 @@ msgstr "南非比较服务；应验证商家 feed 要求。"
 
 #: data/commerce-platforms.php:579
 msgid ""
-"Southeast Asian price-comparison network; merchant feed integration should be"
-" validated."
+"Southeast Asian price-comparison network; merchant feed integration should "
+"be validated."
 msgstr "东南亚价格比较网络；应验证商家 feed 集成。"
 
 #: src/Admin/SeoEditorController.php:2147
@@ -8572,7 +8585,8 @@ msgstr "启动全站活动"
 msgid "State"
 msgstr "状态"
 
-#: src/Admin/AdminController.php:235 src/Admin/Bulk/BulkSeoEditorController.php:147
+#: src/Admin/AdminController.php:235
+#: src/Admin/Bulk/BulkSeoEditorController.php:147
 #: src/SEO/Redirects/RedirectAdminController.php:178
 #: src/SEO/Redirects/RedirectAdminController.php:204
 msgid "Status"
@@ -8668,7 +8682,9 @@ msgstr "支持：%%archive%%、%%sitename%%、%%sitedesc%%、%%sep%% 和 %%page%
 
 #: src/Admin/SeoEditorController.php:508
 #, python-format
-msgid "Supported: %%searchphrase%%, %%sitename%%, %%sitedesc%%, %%sep%% and %%page%%."
+msgid ""
+"Supported: %%searchphrase%%, %%sitename%%, %%sitedesc%%, %%sep%% and "
+"%%page%%."
 msgstr "支持：%%searchphrase%%、%%sitename%%、%%sitedesc%%、%%sep%% 和 %%page%%。"
 
 #: data/commerce-platforms.php:58
@@ -8787,8 +8803,8 @@ msgstr "文本模型"
 
 #: src/Admin/SeoEditorController.php:672
 msgid ""
-"The API key authenticates optional paid remote compute. Local SEO, AEO, GEO, "
-"schema and migration features remain available independently."
+"The API key authenticates optional paid remote compute. Local SEO, AEO, GEO,"
+" schema and migration features remain available independently."
 msgstr "API key 用于验证可选的付费远程计算。本地 SEO、AEO、GEO、Schema 和迁移功能可独立使用。"
 
 #: src/Admin/SeoEditorController.php:617
@@ -8800,30 +8816,30 @@ msgstr "IETF AI Preferences 工作仍在发展。YSEO 当前保留供应商中�
 
 #: src/Admin/SeoEditorController.php:743
 msgid ""
-"The JSON contains global SEO, AEO, GEO and crawl settings, the native Search "
-"Performance signal toggle, and non-secret AI generation preferences."
+"The JSON contains global SEO, AEO, GEO and crawl settings, the native Search"
+" Performance signal toggle, and non-secret AI generation preferences."
 msgstr "JSON 包含全局 SEO、AEO、GEO 和抓取设置、原生 Search Performance 信号开关，以及非机密 AI 生成偏好。"
 
 #: src/Visibility/ReadinessAudit.php:121
 msgid ""
-"The Organization graph can reference the standard return-policy page through "
-"MerchantReturnPolicy. Product-specific exceptions and Merchant Center remain "
-"separate authorities."
+"The Organization graph can reference the standard return-policy page through"
+" MerchantReturnPolicy. Product-specific exceptions and Merchant Center "
+"remain separate authorities."
 msgstr ""
 "Organization 图谱可通过 MerchantReturnPolicy 引用标准退货政策页面。产品特定例外和 Merchant Center "
 "仍是独立权威。"
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:148
 msgid ""
-"The URL is mandatory. Last-modified and image discovery are optional machine "
-"data. Output remains pure XML."
+"The URL is mandatory. Last-modified and image discovery are optional machine"
+" data. Output remains pure XML."
 msgstr "URL 为必填。Last-modified 和图片发现是可选机器数据。输出保持纯 XML。"
 
 #: src/Admin/AdminController.php:721
 msgid ""
 "The XML sitemap keeps canonical HTML in <loc>. When enabled, a custom "
-"namespace advertises agent alternates; standard consumers keep normal sitemap"
-" semantics while compatible consumers can also read the extension."
+"namespace advertises agent alternates; standard consumers keep normal "
+"sitemap semantics while compatible consumers can also read the extension."
 msgstr ""
 "XML sitemap 在 <loc> 中保留规范 HTML。启用时，自定义命名空间会声明代理替代版本；标准使用方继续使用普通 sitemap "
 "语义，兼容使用方还可读取该扩展。"
@@ -8888,8 +8904,8 @@ msgstr "已清点检测到的提供商。当其当前存储表面存在已验证
 
 #: src/Admin/AdminController.php:639
 msgid ""
-"The editor checks whether the saved opening gives enough context and whether "
-"a concise summary can be extracted directly from it."
+"The editor checks whether the saved opening gives enough context and whether"
+" a concise summary can be extracted directly from it."
 msgstr "编辑器会检查已保存开头是否提供足够上下文，以及是否能直接从中提取简明摘要。"
 
 #: src/Admin/AdminController.php:605
@@ -8927,8 +8943,8 @@ msgstr "焦点关键词出现在渲染后的 SEO 标题靠前位置。"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:176
 msgid ""
-"The focus keyphrase appears in the SEO title, but moving it earlier may make "
-"the topic clearer to searchers."
+"The focus keyphrase appears in the SEO title, but moving it earlier may make"
+" the topic clearer to searchers."
 msgstr "焦点关键词出现在 SEO 标题中，但将其前移可能让搜索用户更清楚主题。"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:170
@@ -8939,8 +8955,8 @@ msgstr "焦点关键词在渲染后的 SEO 标题中出现多次。保持标题�
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:218
 msgid ""
-"The focus keyphrase appears multiple times in the meta description. Keep the "
-"snippet natural and avoid repetition."
+"The focus keyphrase appears multiple times in the meta description. Keep the"
+" snippet natural and avoid repetition."
 msgstr "焦点关键词在 meta description 中出现多次。保持摘要自然并避免重复。"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:215
@@ -8967,8 +8983,8 @@ msgstr "第一个有意义的段落明确表达了焦点主题。"
 #: src/Admin/AdminController.php:617
 msgid ""
 "The key is stored. Verification is pending for account, workspace and model "
-"capabilities. Open SEO Settings and run Test / refresh connection before bulk"
-" generation."
+"capabilities. Open SEO Settings and run Test / refresh connection before "
+"bulk generation."
 msgstr "密钥已存储。账户、工作区和模型能力仍待验证。批量生成前，请打开 SEO 设置并运行“测试 / 刷新连接”。"
 
 #: src/Admin/AdminController.php:1106
@@ -8992,8 +9008,8 @@ msgstr "物化 sitemap 索引仍在构建。受限回填完成期间，公开回
 
 #: src/Admin/AdminController.php:1309
 msgid ""
-"The migration workspace is collecting or validating the gates required before"
-" any shadow import."
+"The migration workspace is collecting or validating the gates required "
+"before any shadow import."
 msgstr "迁移工作区正在收集或验证任何影子导入前所需的门槛。"
 
 #: src/Visibility/ReadinessAudit.php:185
@@ -9018,15 +9034,17 @@ msgid "The operation stopped safely. Public SEO output remains unchanged."
 msgstr "操作已安全停止。公开 SEO 输出保持不变。"
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:37
-msgid "The packaged SHA256 manifest should be present for support/release provenance."
+msgid ""
+"The packaged SHA256 manifest should be present for support/release "
+"provenance."
 msgstr "发布/支持溯源应包含打包的 SHA256 manifest。"
 
 #: src/Admin/SeoEditorController.php:1069
 msgid ""
 "The preview uses your explicit title/description when present and safe "
 "WordPress fallbacks otherwise. The focus keyphrase guides analysis while "
-"output follows current SEO metadata standards. Content-body checks follow the"
-" current editor draft and confirm again after Update."
+"output follows current SEO metadata standards. Content-body checks follow "
+"the current editor draft and confirm again after Update."
 msgstr ""
 "预览在存在明确标题/描述时使用它们，否则使用安全 WordPress 回退。焦点关键词用于指导分析，而输出遵循当前 SEO "
 "元数据标准。正文检查跟随当前编辑器草稿，并在更新后再次确认。"
@@ -9035,7 +9053,8 @@ msgstr ""
 msgid ""
 "The previous stopped run is preserved for diagnosis. Start the safe "
 "preparation again; YSEO will run a fresh dry-run, seal a fresh rollback "
-"backup and retry shadow import while preserving current public SEO authority."
+"backup and retry shadow import while preserving current public SEO "
+"authority."
 msgstr "之前停止的运行被保留用于诊断。再次启动安全准备；YSEO 会运行新的演练、封存新的回滚备份并重试影子导入，同时保留当前公开 SEO 输出权。"
 
 #: src/Admin/SeoEditorController.php:1959
@@ -9145,22 +9164,22 @@ msgstr "暂存 AI 草稿仅加载到表单。请复核并更新文章以保存�
 
 #: src/Visibility/ReadinessAudit.php:82
 msgid ""
-"The static front page includes the local YSEO Preferred Sources link helper. "
-"Selection remains a user decision in Google."
+"The static front page includes the local YSEO Preferred Sources link helper."
+" Selection remains a user decision in Google."
 msgstr "静态首页包含本地 YSEO Preferred Sources 链接助手。选择仍由用户在 Google 中决定。"
 
 #: src/Migration/Diagnostics/MigrationConflictInspector.php:50
 msgid ""
-"The stopped 2.70.0 import matches the partial-global-shadow merge regression "
-"fixed in 2.70.1. Existing mirrored global keys match Yoast; only additional "
-"verified keys were missing."
+"The stopped 2.70.0 import matches the partial-global-shadow merge regression"
+" fixed in 2.70.1. Existing mirrored global keys match Yoast; only additional"
+" verified keys were missing."
 msgstr "停止的 2.70.0 导入符合 2.70.1 已修复的部分全局影子合并回归。现有镜像全局键与 Yoast 匹配；仅缺少额外已验证键。"
 
 #: src/Admin/AdminController.php:854
 msgid ""
-"The test stores only bounded HTTP evidence: status, MIME type, YSEO transport"
-" marker, XML body shape and known cache headers. The sitemap body stays "
-"outside stored evidence."
+"The test stores only bounded HTTP evidence: status, MIME type, YSEO "
+"transport marker, XML body shape and known cache headers. The sitemap body "
+"stays outside stored evidence."
 msgstr "测试仅存储受限 HTTP 证据：状态、MIME 类型、YSEO 传输标记、XML 正文形态和已知缓存响应头。Sitemap 正文不会存入证据。"
 
 #: src/Admin/SeoEditorController.php:782
@@ -9196,8 +9215,8 @@ msgstr ""
 
 #: src/Admin/AdminController.php:710
 msgid ""
-"These checks report local configuration and Yablonsky SEO contract evidence. "
-"Rankings, citations, crawler visits and remote index coverage require "
+"These checks report local configuration and Yablonsky SEO contract evidence."
+" Rankings, citations, crawler visits and remote index coverage require "
 "external evidence."
 msgstr "这些检查报告本地配置和 Yablonsky SEO 合同证据。排名、引用、爬虫访问和远程索引覆盖需要外部证据。"
 
@@ -9205,8 +9224,8 @@ msgstr "这些检查报告本地配置和 Yablonsky SEO 合同证据。排名、
 msgid ""
 "These controls reduce duplicate or unused WordPress surfaces. They start in "
 "Standby. Keep every feed, REST or discovery surface that real users or "
-"integrations depend on; ranking outcomes remain determined by external search"
-" systems."
+"integrations depend on; ranking outcomes remain determined by external "
+"search systems."
 msgstr ""
 "这些控制减少重复或未使用的 WordPress 表面。它们默认处于待命。保留真实用户或集成依赖的所有 feed、REST "
 "或发现表面；排名结果仍由外部搜索系统决定。"
@@ -9250,8 +9269,8 @@ msgstr "此 feed 已有意禁用。"
 #: src/SEO/NotFound/NotFoundAdminController.php:193
 msgid ""
 "This is YSEO’s local deterministic path triage policy for SEO, access-like, "
-"technical and probe-like 404s. The historical inventory is current and every "
-"new 404 is classified immediately when recorded. Security verdicts remain "
+"technical and probe-like 404s. The historical inventory is current and every"
+" new 404 is classified immediately when recorded. Security verdicts remain "
 "with the security layer."
 msgstr ""
 "这是 YSEO 针对 SEO、访问类、技术类和探测类 404 的本地确定性路径分诊策略。历史清单保持最新，每个新 404 "
@@ -9259,22 +9278,22 @@ msgstr ""
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:368
 msgid ""
-"This is a coarse referrer-engine breakdown of local organic entrances. Query "
-"and user-profile analytics remain outside this local view."
+"This is a coarse referrer-engine breakdown of local organic entrances. Query"
+" and user-profile analytics remain outside this local view."
 msgstr "这是本地自然搜索入口的粗粒度来源引擎分布。查询和用户资料分析不属于此本地视图。"
 
 #: src/Admin/AdminController.php:1006
 msgid ""
 "This local operational audit reports local readiness evidence. The "
 "downloadable JSON contains bounded diagnostics while sensitive API keys, "
-"content bodies, email addresses, raw SEO values and database credentials stay"
-" out of the export."
+"content bodies, email addresses, raw SEO values and database credentials "
+"stay out of the export."
 msgstr "此本地运行审计报告本地就绪度证据。可下载 JSON 包含受限诊断，同时敏感 API 密钥、内容正文、邮箱地址、原始 SEO 值和数据库凭据不会导出。"
 
 #: src/Admin/AdminController.php:891
 msgid ""
-"This is intentionally separate from takeover evidence. It copies exact Yoast "
-"values only into empty YSEO shadow fields in bounded batches, preserves "
+"This is intentionally separate from takeover evidence. It copies exact Yoast"
+" values only into empty YSEO shadow fields in bounded batches, preserves "
 "existing YSEO edits and Yoast source data, and keeps public authority "
 "unchanged. Use it to compare both editors long before takeover."
 msgstr ""
@@ -9311,19 +9330,19 @@ msgstr "此页面声明了主要实体。"
 #: src/Admin/SeoEditorController.php:1025
 msgid ""
 "This proposal was staged while source authority was protected. Loading it "
-"changes only the open form; nothing is saved until you review and Update the "
-"post."
+"changes only the open form; nothing is saved until you review and Update the"
+" post."
 msgstr "此提议在来源权威受保护时暂存。加载它只更改打开的表单；在你复核并更新文章前不会保存任何内容。"
 
 #: src/Visibility/ReadinessAudit.php:213
 msgid ""
-"This request shows Cloudflare edge evidence while local intent allows Search "
-"and disallows Training. Verify Cloudflare uses Disallow AI Training rather "
-"than Training=Block or Block on pages with ads, because those modes can also "
-"block mixed-use Googlebot, Bingbot and Applebot search crawling."
+"This request shows Cloudflare edge evidence while local intent allows Search"
+" and disallows Training. Verify Cloudflare uses Disallow AI Training rather "
+"than Training=Block or Block on pages with ads, because those modes can also"
+" block mixed-use Googlebot, Bingbot and Applebot search crawling."
 msgstr ""
-"此请求显示 Cloudflare 边缘证据，同时本地意图允许 Search 并禁止 Training。请确认 Cloudflare 使用 Disallow"
-" AI Training，而不是在含广告页面上使用 Training=Block 或 Block，因为这些模式也可能阻止混合用途 "
+"此请求显示 Cloudflare 边缘证据，同时本地意图允许 Search 并禁止 Training。请确认 Cloudflare 使用 "
+"Disallow AI Training，而不是在含广告页面上使用 Training=Block 或 Block，因为这些模式也可能阻止混合用途 "
 "Googlebot、Bingbot 和 Applebot 的搜索抓取。"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:480
@@ -9350,8 +9369,8 @@ msgstr "此社交模板系列已停用。"
 
 #: src/Admin/AdminController.php:901
 msgid ""
-"This surface activates only when a supported competing provider is detected. "
-"Only verified explicit source storage is eligible for preserve-only "
+"This surface activates only when a supported competing provider is detected."
+" Only verified explicit source storage is eligible for preserve-only "
 "portability."
 msgstr "此表面仅在检测到受支持的竞争提供商时启用。只有已验证的明确来源存储才符合仅保留可移植性条件。"
 
@@ -9364,17 +9383,17 @@ msgstr "三个清晰的可见性层：SEO 面向搜索，AEO 面向答案，GEO 
 #: src/Admin/SeoEditorController.php:452
 msgid ""
 "Three separate sources serve different jobs: the preferred page image can "
-"influence search thumbnails, the Site Icon supplies favicon identity, and the"
-" Organization logo represents the publisher/entity."
+"influence search thumbnails, the Site Icon supplies favicon identity, and "
+"the Organization logo represents the publisher/entity."
 msgstr ""
 "三个独立来源承担不同任务：首选页面图片可影响搜索缩略图，Site Icon 提供 favicon 身份，Organization logo "
 "代表发布者/实体。"
 
 #: src/Admin/SeoEditorController.php:996
 msgid ""
-"Three working layers in one familiar editor: SEO for search presentation, AEO"
-" for answer extraction, and GEO for AI understanding and retrieval. Scores "
-"are transparent local readiness heuristics."
+"Three working layers in one familiar editor: SEO for search presentation, "
+"AEO for answer extraction, and GEO for AI understanding and retrieval. "
+"Scores are transparent local readiness heuristics."
 msgstr "在一个熟悉的编辑器中提供三个工作层：SEO 用于搜索呈现，AEO 用于答案提取，GEO 用于 AI 理解和检索。得分是透明的本地就绪度启发式指标。"
 
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:170
@@ -9391,8 +9410,8 @@ msgstr "标题与描述"
 
 #: src/Admin/AdminController.php:497
 msgid ""
-"Titles, descriptions, canonical URLs, robots, social/search images, redirects"
-" and sitemaps. This is the classic search layer users already know."
+"Titles, descriptions, canonical URLs, robots, social/search images, "
+"redirects and sitemaps. This is the classic search layer users already know."
 msgstr "标题、描述、canonical URL、robots、社交/搜索图片、重定向和 sitemaps。这是用户熟悉的经典搜索层。"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:227
@@ -9450,8 +9469,8 @@ msgstr "过渡词证据"
 
 #: src/Admin/SeoEditorController.php:407
 msgid ""
-"Translation coverage is release evidence. Yablonsky Multilingual remains the "
-"language and URL authority for public content."
+"Translation coverage is release evidence. Yablonsky Multilingual remains the"
+" language and URL authority for public content."
 msgstr "翻译覆盖是发布证据。Yablonsky Multilingual 仍是公开内容的语言和 URL 权威。"
 
 #: src/Admin/SeoEditorController.php:399
@@ -9591,10 +9610,10 @@ msgstr "在编辑器或受限任务中使用 AI。"
 
 #: src/Admin/AdminController.php:614
 msgid ""
-"Use Bulk SEO Editor for every site-wide AI metadata campaign. That workspace "
-"makes the resource-language scope explicit, supports one/several/all "
-"languages, shows durable progress with elapsed time and ETA, and can pause or"
-" resume after browser closure, PHP timeout or a transient provider error."
+"Use Bulk SEO Editor for every site-wide AI metadata campaign. That workspace"
+" makes the resource-language scope explicit, supports one/several/all "
+"languages, shows durable progress with elapsed time and ETA, and can pause "
+"or resume after browser closure, PHP timeout or a transient provider error."
 msgstr ""
 "所有全站 AI 元数据活动都使用批量 SEO 编辑器。该工作区明确资源语言范围，支持一种/多种/全部语言，显示持久进度、已用时间和 "
 "ETA，并可在浏览器关闭、PHP 超时或暂时性提供商错误后暂停或恢复。"
@@ -9650,8 +9669,8 @@ msgstr "在邀请合适的位置使用 shortcode"
 
 #: src/Admin/SeoEditorController.php:780
 msgid ""
-"Use typed resources for homepage, posts page, posts/products, terms, authors "
-"and post-type archives with explicit resource identity."
+"Use typed resources for homepage, posts page, posts/products, terms, authors"
+" and post-type archives with explicit resource identity."
 msgstr "对首页、文章页、文章/产品、术语、作者和文章类型归档使用带明确资源身份的类型化资源。"
 
 #: src/Admin/SeoEditorController.php:475
@@ -9660,8 +9679,8 @@ msgstr "当 XML-RPC pingbacks 不属于你的发布工作流时使用。"
 
 #: src/Admin/SeoEditorController.php:709
 msgid ""
-"Used for content planning, summaries and optimization guidance. Auto uses the"
-" workspace Writer model."
+"Used for content planning, summaries and optimization guidance. Auto uses "
+"the workspace Writer model."
 msgstr "用于内容规划、摘要和优化指导。“自动”使用工作区 Writer 模型。"
 
 #: src/Admin/SeoEditorController.php:711
@@ -9718,8 +9737,8 @@ msgid ""
 "alternate and covering llms.txt. Standard sitemap loc URLs stay canonical "
 "HTML."
 msgstr ""
-"使用带命名空间的 sitemap 扩展，将每个 canonical URL 关联到其 .md 替代版本和覆盖它的 llms.txt。标准 sitemap "
-"loc URL 仍保持规范 HTML。"
+"使用带命名空间的 sitemap 扩展，将每个 canonical URL 关联到其 .md 替代版本和覆盖它的 llms.txt。标准 sitemap"
+" loc URL 仍保持规范 HTML。"
 
 #: src/Admin/SeoEditorController.php:455
 msgid "Using the native WordPress Site Icon."
@@ -9746,7 +9765,9 @@ msgid ""
 msgstr "使用可区分的 variation 属性完善可变产品结构。"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:411
-msgid "Variation count and differentiating attributes are available from WooCommerce."
+msgid ""
+"Variation count and differentiating attributes are available from "
+"WooCommerce."
 msgstr "WooCommerce 可提供 variation 数量和区分属性。"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:411
@@ -9779,8 +9800,8 @@ msgstr "已验证切换完成"
 #: src/Admin/AdminController.php:1296
 msgid ""
 "Verified explicit source fields can be mirrored preserve-only while the "
-"current provider remains public authority. Automatic takeover activates only "
-"after a full parity and rollback contract."
+"current provider remains public authority. Automatic takeover activates only"
+" after a full parity and rollback contract."
 msgstr "已验证的明确来源字段可在当前提供商仍拥有公开输出权时以仅保留方式镜像。只有在完整一致性和回滚合同之后才启用自动接管。"
 
 #: src/Admin/AdminController.php:256
@@ -9829,10 +9850,10 @@ msgstr "Video 与 News SEO"
 
 #: src/Admin/SeoEditorController.php:1128
 msgid ""
-"Video SEO emits VideoObject and a dedicated video sitemap only when a usable "
-"video and thumbnail are available. News SEO includes only explicitly enabled,"
-" recent public posts with a proven resource language in the Google News "
-"sitemap."
+"Video SEO emits VideoObject and a dedicated video sitemap only when a usable"
+" video and thumbnail are available. News SEO includes only explicitly "
+"enabled, recent public posts with a proven resource language in the Google "
+"News sitemap."
 msgstr ""
 "只有存在可用视频和缩略图时，Video SEO 才发出 VideoObject 和专用视频 sitemap。News SEO "
 "仅将明确启用、近期公开且资源语言已验证的文章纳入 Google News sitemap。"
@@ -9904,9 +9925,9 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:1745
 msgid ""
-"Weighted readiness is %1$d/100, but the displayed score is capped at %2$d/100"
-" until the critical prerequisite below is fixed. The cap represents a "
-"readiness gate across prerequisites."
+"Weighted readiness is %1$d/100, but the displayed score is capped at "
+"%2$d/100 until the critical prerequisite below is fixed. The cap represents "
+"a readiness gate across prerequisites."
 msgstr "加权就绪度为 %1$d/100，但在下面的关键前置条件修复前，显示分数上限为 %2$d/100。该上限代表跨前置条件的就绪门槛。"
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:127
@@ -9926,12 +9947,12 @@ msgstr "选择 FAQPage 时，标记明显较弱的可见 FAQ 证据。FAQPage �
 #: src/Admin/AdminController.php:808
 msgid ""
 "When Yablonsky SEO owns authority, membership is materialized locally and "
-"updated on content/meta events. In Shadow mode background sitemap indexing is"
-" paused. Old ready-state buckets stay cold; only affected buckets and the "
+"updated on content/meta events. In Shadow mode background sitemap indexing "
+"is paused. Old ready-state buckets stay cold; only affected buckets and the "
 "root manifest are invalidated."
 msgstr ""
-"当 Yablonsky SEO 拥有输出权时，成员关系在本地物化，并在内容/meta 事件时更新。Shadow 模式下后台 sitemap 索引暂停。旧的"
-" ready-state buckets 保持冷态；只有受影响 buckets 和根 manifest 失效。"
+"当 Yablonsky SEO 拥有输出权时，成员关系在本地物化，并在内容/meta 事件时更新。Shadow 模式下后台 sitemap "
+"索引暂停。旧的 ready-state buckets 保持冷态；只有受影响 buckets 和根 manifest 失效。"
 
 #: src/Admin/SeoEditorController.php:648
 msgid ""
@@ -9964,8 +9985,8 @@ msgstr "搜索可见性集中在哪里"
 msgid ""
 "While Yoast remains public authority, bulk replacement stays locked. Fill-"
 "missing first preserves the existing indexed title or description by "
-"mirroring exact Yoast metadata. Replacement becomes available after verified "
-"takeover."
+"mirroring exact Yoast metadata. Replacement becomes available after verified"
+" takeover."
 msgstr "当 Yoast 仍拥有公开输出权时，批量替换保持锁定。“先填缺失项”通过镜像精确 Yoast 元数据保留现有已索引标题或描述。验证接管后才可替换。"
 
 #: src/Admin/SeoEditorController.php:349
@@ -9981,7 +10002,9 @@ msgid "Within automatic operating range"
 msgstr "处于自动运行范围内"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:390
-msgid "WooCommerce exposes at least one stable product identifier (SKU, GTIN or MPN)."
+msgid ""
+"WooCommerce exposes at least one stable product identifier (SKU, GTIN or "
+"MPN)."
 msgstr "WooCommerce 至少公开一个稳定产品标识符（SKU、GTIN 或 MPN）。"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:395
@@ -9992,9 +10015,9 @@ msgstr "完整 WooCommerce 产品报价需要价格、货币和库存状态。"
 
 #: src/Visibility/ReadinessAudit.php:115
 msgid ""
-"WooCommerce is present. Reference a public standard store return-policy page "
-"from the Organization entity when that policy is managed on-site instead of "
-"through Merchant Center."
+"WooCommerce is present. Reference a public standard store return-policy page"
+" from the Organization entity when that policy is managed on-site instead of"
+" through Merchant Center."
 msgstr ""
 "检测到 WooCommerce。当退货政策在站内而非 Merchant Center 管理时，从 Organization "
 "实体引用公开标准商店退货政策页面。"
@@ -10027,8 +10050,8 @@ msgstr "WordPress 兼容性"
 
 #: src/Visibility/ReadinessAudit.php:45
 msgid ""
-"WordPress core sitemap remains the safe fallback until the materialized index"
-" is complete."
+"WordPress core sitemap remains the safe fallback until the materialized "
+"index is complete."
 msgstr "在物化索引完成前，WordPress 核心 sitemap 保持安全回退。"
 
 #: src/Visibility/ReadinessAudit.php:26
@@ -10058,16 +10081,17 @@ msgstr "WordPress 虚拟"
 
 #: src/Admin/AdminController.php:117
 msgid ""
-"WordPress.org keeps plugin activation status and deletion under administrator"
-" control. Deactivate or delete the historical plugin manually from Plugins "
-"when you are ready; administrator action remains authoritative."
+"WordPress.org keeps plugin activation status and deletion under "
+"administrator control. Deactivate or delete the historical plugin manually "
+"from Plugins when you are ready; administrator action remains authoritative."
 msgstr "WordPress.org 将插件激活状态和删除保留给管理员控制。准备好后，请在“插件”中手动停用或删除历史插件；管理员操作仍具有权威性。"
 
 #: src/Admin/SeoEditorController.php:134
 msgid "Working…"
 msgstr "处理中…"
 
-#: src/Admin/AdminController.php:367 src/Admin/Bulk/BulkSeoEditorController.php:136
+#: src/Admin/AdminController.php:367
+#: src/Admin/Bulk/BulkSeoEditorController.php:136
 #: src/Admin/SeoEditorController.php:686
 msgid "Workspace"
 msgstr "工作区"
@@ -10078,9 +10102,9 @@ msgstr "Writer 计算返回了意外的金丝雀载荷。"
 
 #: src/Admin/SeoEditorController.php:1246
 msgid ""
-"Writer compute verified through structured SSE recovery. The live stream did "
-"not expose the expected final document marker, but the complete JSON payload "
-"was recovered and validated without a second AI request."
+"Writer compute verified through structured SSE recovery. The live stream did"
+" not expose the expected final document marker, but the complete JSON "
+"payload was recovered and validated without a second AI request."
 msgstr "Writer 计算已通过结构化 SSE 恢复验证。实时流未公开预期最终文档标记，但完整 JSON 载荷已恢复并验证，且未发起第二次 AI 请求。"
 
 #: src/Admin/SeoEditorController.php:110 src/Admin/SeoEditorController.php:1250
@@ -10089,8 +10113,8 @@ msgstr "Writer 计算已验证。结构化 AI 生成已就绪。"
 
 #: src/Admin/SeoEditorController.php:1248
 msgid ""
-"Writer compute verified. The final document resource and structured JSON path"
-" both passed."
+"Writer compute verified. The final document resource and structured JSON "
+"path both passed."
 msgstr "Writer 计算已验证。最终文档资源和结构化 JSON 路径均通过。"
 
 #: src/Admin/SeoEditorController.php:776
@@ -10137,15 +10161,15 @@ msgstr "XML 站点地图发现本身已经完整。若希望将重要的公开�
 
 #: src/Admin/AdminController.php:1002
 msgid ""
-"YPS remains only as a legacy compatibility prefix for existing options, meta,"
-" hooks and migration state."
+"YPS remains only as a legacy compatibility prefix for existing options, "
+"meta, hooks and migration state."
 msgstr "YPS 仅保留为旧版兼容前缀，用于现有选项、元数据、钩子和迁移状态。"
 
 #: src/Admin/AdminController.php:1271
 msgid ""
 "YSEO 2.70.0 compared the entire global shadow option after Stage 0 had "
-"intentionally mirrored only a subset. 2.70.1 merges verified missing keys per"
-" field and does not overwrite differing YSEO values."
+"intentionally mirrored only a subset. 2.70.1 merges verified missing keys "
+"per field and does not overwrite differing YSEO values."
 msgstr ""
 "YSEO 2.70.0 在阶段 0 有意仅镜像部分内容后，却比较了整个全局 Shadow 选项。2.70.1 "
 "会逐字段合并已验证的缺失键，并且不会覆盖不同的 YSEO 值。"
@@ -10162,14 +10186,14 @@ msgstr "YSEO 分析可见的已保存内容。答案块发布仍由编辑者控�
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:149
 msgid ""
-"YSEO counts privacy-minimised organic landing entrances locally using cookie-"
-"free, IP-free local evidence. Search impressions, query text and average "
-"ranking position live on the search-engine side and therefore use an "
-"authorized connector such as Search Console or another future provider."
+"YSEO counts privacy-minimised organic landing entrances locally using "
+"cookie-free, IP-free local evidence. Search impressions, query text and "
+"average ranking position live on the search-engine side and therefore use an"
+" authorized connector such as Search Console or another future provider."
 msgstr ""
 "YSEO 使用无 Cookie、无 IP "
-"的本地证据，在本地统计经过隐私最小化处理的自然搜索落地访问。搜索展示次数、查询文本和平均排名位置位于搜索引擎侧，因此需使用 Search Console "
-"等授权连接器或未来的其他提供商。"
+"的本地证据，在本地统计经过隐私最小化处理的自然搜索落地访问。搜索展示次数、查询文本和平均排名位置位于搜索引擎侧，因此需使用 Search Console"
+" 等授权连接器或未来的其他提供商。"
 
 #: src/Admin/SeoEditorController.php:618
 msgid ""
@@ -10183,9 +10207,9 @@ msgstr ""
 #: src/Admin/SeoEditorController.php:616
 msgid ""
 "External CDN/WAF policy remains an edge-layer source of truth. If this site "
-"uses Cloudflare and you want Search allowed while Training is refused, verify"
-" Cloudflare uses Disallow AI Training instead of Training=Block or Block on "
-"pages with ads."
+"uses Cloudflare and you want Search allowed while Training is refused, "
+"verify Cloudflare uses Disallow AI Training instead of Training=Block or "
+"Block on pages with ads."
 msgstr ""
 "外部 CDN/WAF 策略仍是边缘层的事实来源。如果此站点使用 Cloudflare，并希望允许 Search 但拒绝 Training，请确认 "
 "Cloudflare 使用 Disallow AI Training，而不是在含广告的页面上使用 Training=Block 或 Block。"
@@ -10205,9 +10229,9 @@ msgstr "永久移除语义保持明确。需要该语义时，请在重定向管
 #: src/SEO/NotFound/NotFoundAdminController.php:164
 msgid ""
 "YSEO emits privacy-light non-SEO evidence for a security provider. A "
-"connected provider can consume new observations and historical batches, then "
-"assume evidence ownership locally. Blocking, CAPTCHA and rate limits remain "
-"security responsibilities."
+"connected provider can consume new observations and historical batches, then"
+" assume evidence ownership locally. Blocking, CAPTCHA and rate limits remain"
+" security responsibilities."
 msgstr ""
 "YSEO 会为安全提供商生成轻量隐私保护的非 SEO 证据。已连接的提供商可以接收新观测和历史批次，并在本地接管证据所有权。封禁、CAPTCHA "
 "和速率限制仍属于安全系统职责。"
@@ -10230,8 +10254,8 @@ msgstr "YSEO 字段"
 
 #: src/Admin/SeoEditorController.php:396
 msgid ""
-"YSEO follows your WordPress user language. Language selection remains aligned"
-" with WordPress."
+"YSEO follows your WordPress user language. Language selection remains "
+"aligned with WordPress."
 msgstr "YSEO 跟随您的 WordPress 用户语言。语言选择始终与 WordPress 保持一致。"
 
 #: src/Admin/AdminController.php:1104
@@ -10243,8 +10267,8 @@ msgstr "YSEO 已处理请求，但最终 MIME 类型不是 XML。下游服务器
 #: src/Admin/AdminController.php:781
 msgid ""
 "YSEO indexes links found in saved public post/page/product content, counts "
-"inbound and outbound relationships, surfaces orphaned resources and suggests "
-"unused contextual targets from shared taxonomy and title evidence. Link "
+"inbound and outbound relationships, surfaces orphaned resources and suggests"
+" unused contextual targets from shared taxonomy and title evidence. Link "
 "insertion remains editor-controlled."
 msgstr ""
 "YSEO "
@@ -10302,8 +10326,8 @@ msgstr "YSEO Shadow 数据与已验证的来源证据一致。在您明确确认
 #: src/Admin/SeoEditorController.php:608
 msgid ""
 "YSEO stores four separate policy intents. robots.txt tokens, provider "
-"consoles, meta/X-Robots controls, CDN/WAF policy and future standards can map"
-" onto those intents while the administrator-facing model remains stable."
+"consoles, meta/X-Robots controls, CDN/WAF policy and future standards can "
+"map onto those intents while the administrator-facing model remains stable."
 msgstr ""
 "YSEO 分别存储四种策略意图。robots.txt 令牌、提供商控制台、meta/X-Robots 控制、CDN/WAF "
 "策略及未来标准都可映射到这些意图，而面向管理员的模型保持稳定。"
@@ -10337,7 +10361,9 @@ msgid "Yablonsky AI connection steps"
 msgstr "Yablonsky AI 连接步骤"
 
 #: src/Admin/SeoEditorController.php:1276
-msgid "Yablonsky AI connection verified. Account capabilities were refreshed locally."
+msgid ""
+"Yablonsky AI connection verified. Account capabilities were refreshed "
+"locally."
 msgstr "Yablonsky AI 连接已验证。账户能力已在本地刷新。"
 
 #: src/AI/Content/ContentAssistService.php:82
@@ -10386,8 +10412,8 @@ msgstr "Yablonsky AI 未返回有效的 SEO 元数据字段。"
 
 #: src/AI/Settings/SiteSettingsSuggestionService.php:119
 msgid ""
-"Yablonsky AI returned site setup suggestions in a different language. Nothing"
-" was accepted."
+"Yablonsky AI returned site setup suggestions in a different language. "
+"Nothing was accepted."
 msgstr "Yablonsky AI 返回的站点设置建议使用了不同语言。未接受任何内容。"
 
 #: src/AI/Settings/SocialTemplateSuggestionService.php:89
@@ -10422,8 +10448,8 @@ msgstr "Yablonsky SEO 设置"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:484
 msgid ""
-"Yablonsky SEO can emit a connected WebPage graph; explicit page/entity types "
-"add detail when appropriate."
+"Yablonsky SEO can emit a connected WebPage graph; explicit page/entity types"
+" add detail when appropriate."
 msgstr "Yablonsky SEO 可以输出关联的 WebPage 图谱；在合适情况下，显式页面/实体类型可补充更多细节。"
 
 #: src/Visibility/ReadinessAudit.php:163
@@ -10448,8 +10474,8 @@ msgstr "资源级索引保持启用。"
 
 #: src/Visibility/ReadinessAudit.php:202
 msgid ""
-"Yablonsky SEO leaves existing crawler/content-use policy untouched until the "
-"administrator explicitly enables verified adapters."
+"Yablonsky SEO leaves existing crawler/content-use policy untouched until the"
+" administrator explicitly enables verified adapters."
 msgstr "在管理员明确启用已验证适配器之前，Yablonsky SEO 不会更改现有爬虫/内容使用策略。"
 
 #: src/Admin/AdminController.php:310
@@ -10467,8 +10493,8 @@ msgstr "Yablonsky SEO 设置分区"
 
 #: yablonsky-seo.php:89
 msgid ""
-"Yablonsky SEO trapped a boot-time error and paused part of its startup so the"
-" site stays reachable."
+"Yablonsky SEO trapped a boot-time error and paused part of its startup so "
+"the site stays reachable."
 msgstr "Yablonsky SEO 捕获了启动阶段错误，并暂停了部分启动流程，以确保站点仍可访问。"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:170
@@ -10483,8 +10509,8 @@ msgstr ""
 
 #: src/SEO/NotFound/NotFoundAdminController.php:172
 msgid ""
-"Yablonsky Security: activation required. YSEO continues bounded local cleanup"
-" until security enforcement is delegated."
+"Yablonsky Security: activation required. YSEO continues bounded local "
+"cleanup until security enforcement is delegated."
 msgstr "Yablonsky Security：需要激活。在安全执行职责被委派之前，YSEO 将继续进行受限的本地清理。"
 
 #: src/Admin/SeoEditorController.php:375
@@ -10504,8 +10530,8 @@ msgstr "Yoast SEO：实时来源迁移需要激活。"
 
 #: src/Admin/AdminController.php:1301
 msgid ""
-"Yoast is detected. Start with a bounded lossless dry-run; source data remains"
-" unchanged."
+"Yoast is detected. Start with a bounded lossless dry-run; source data "
+"remains unchanged."
 msgstr "已检测到 Yoast。请先执行受限的无损试运行；来源数据保持不变。"
 
 #: src/Admin/AdminController.php:894
@@ -10862,8 +10888,8 @@ msgstr "迁移状态在接管前消失。"
 
 #: runtime-hardcode-audit
 msgid ""
-"Verified migration is ready. WordPress.org policy requires the administrator "
-"to deactivate Yoast SEO manually."
+"Verified migration is ready. WordPress.org policy requires the administrator"
+" to deactivate Yoast SEO manually."
 msgstr "已验证的迁移已就绪。根据 WordPress.org 政策，管理员需要手动停用 Yoast SEO。"
 
 #: runtime-hardcode-audit
@@ -10913,8 +10939,8 @@ msgstr "当此提供商存在已验证合同时，仅保留式元数据可移植
 
 #: runtime-hardcode-audit
 msgid ""
-"Copying only verified explicit source metadata into empty YSEO shadow fields."
-" Source data and public authority remain unchanged."
+"Copying only verified explicit source metadata into empty YSEO shadow "
+"fields. Source data and public authority remain unchanged."
 msgstr "仅将已验证的显式来源元数据复制到空的 YSEO Shadow 字段。来源数据和公开控制权保持不变。"
 
 #: runtime-hardcode-audit
@@ -10927,8 +10953,8 @@ msgstr "已保存的提供商可移植性合同已不可用。"
 
 #: runtime-hardcode-audit
 msgid ""
-"Preserve-only metadata portability completed while preserving source provider"
-" authority and source storage."
+"Preserve-only metadata portability completed while preserving source "
+"provider authority and source storage."
 msgstr "仅保留式元数据可移植性已完成，同时保留来源提供商控制权和来源存储。"
 
 #: runtime-hardcode-audit
@@ -10937,14 +10963,14 @@ msgstr "Yablonsky AI API 密钥加密失败。"
 
 #: runtime-hardcode-audit
 msgid ""
-"This server does not provide a supported encryption primitive for storing the"
-" Yablonsky AI API key."
+"This server does not provide a supported encryption primitive for storing "
+"the Yablonsky AI API key."
 msgstr "此服务器未提供受支持的加密原语，无法安全存储 Yablonsky AI API 密钥。"
 
 #: runtime-hardcode-audit
 msgid ""
-"WordPress security salts are unavailable; Yablonsky AI credentials cannot be "
-"stored safely."
+"WordPress security salts are unavailable; Yablonsky AI credentials cannot be"
+" stored safely."
 msgstr "WordPress 安全盐值不可用；无法安全存储 Yablonsky AI 凭据。"
 
 #: runtime-hardcode-audit
@@ -10952,7 +10978,9 @@ msgid "The requested WordPress content is not available for SEO image generation
 msgstr "请求的 WordPress 内容不适用于 SEO 图片生成。"
 
 #: runtime-hardcode-audit
-msgid "Connect and verify a Yablonsky AI User API key before generating an SEO image."
+msgid ""
+"Connect and verify a Yablonsky AI User API key before generating an SEO "
+"image."
 msgstr "生成 SEO 图片前，请先连接并验证 Yablonsky AI User API key。"
 
 #: runtime-hardcode-audit
@@ -11006,8 +11034,8 @@ msgstr "AI 元数据活动已准备启动。"
 
 #: runtime-hardcode-audit
 msgid ""
-"AI metadata campaign paused safely. Durable cursor and pending resources were"
-" preserved."
+"AI metadata campaign paused safely. Durable cursor and pending resources "
+"were preserved."
 msgstr "AI 元数据活动已安全暂停。持久游标和待处理资源已保留。"
 
 #: runtime-hardcode-audit
@@ -11022,14 +11050,14 @@ msgstr "AI 元数据活动已完成：0 个资源符合所选语言范围。"
 
 #: runtime-hardcode-audit
 msgid ""
-"Preparing multilingual scope in bounded batches. Content language is resolved"
-" per resource; administrator locale is ignored."
+"Preparing multilingual scope in bounded batches. Content language is "
+"resolved per resource; administrator locale is ignored."
 msgstr "正在以受限批次准备多语言范围。内容语言按资源解析，忽略管理员界面语言。"
 
 #: runtime-hardcode-audit
 msgid ""
-"Campaign checkpoint saved. Closing the browser or a PHP timeout between steps"
-" is safe; cron/browser resume continues from this cursor."
+"Campaign checkpoint saved. Closing the browser or a PHP timeout between "
+"steps is safe; cron/browser resume continues from this cursor."
 msgstr "活动检查点已保存。关闭浏览器或步骤间发生 PHP 超时都是安全的；cron/浏览器恢复会从此游标继续。"
 
 #: runtime-hardcode-audit
@@ -11054,8 +11082,8 @@ msgstr "文本计算工作区：需要验证。"
 
 #: runtime-hardcode-audit
 msgid ""
-"The upstream OpenAI provider has no API billing balance, while the Yablonsky "
-"AI workspace still reports spendable capacity. No alternate enabled text "
+"The upstream OpenAI provider has no API billing balance, while the Yablonsky"
+" AI workspace still reports spendable capacity. No alternate enabled text "
 "provider is available for automatic failover. Restore the OpenAI provider "
 "balance or enable another text provider. No SEO fields were changed."
 msgstr ""
@@ -11085,8 +11113,8 @@ msgstr "Yablonsky AI 对此文本计算请求进行了速率限制。"
 
 #: runtime-hardcode-audit
 msgid ""
-"Yablonsky AI blocked this text-compute request because the selected workspace"
-" reached a billing, credit, quota, or session-usage boundary."
+"Yablonsky AI blocked this text-compute request because the selected "
+"workspace reached a billing, credit, quota, or session-usage boundary."
 msgstr "Yablonsky AI 阻止了此文本计算请求，因为所选工作区已达到计费、积分、配额或会话用量边界。"
 
 #: runtime-hardcode-audit
@@ -11109,8 +11137,8 @@ msgstr "Yablonsky AI 报告所选工作区或方案无法运行此文本计算�
 
 #: runtime-hardcode-audit
 msgid ""
-"Yablonsky AI rejected the text-compute authorization or workspace permission."
-" Refresh the connection before retrying."
+"Yablonsky AI rejected the text-compute authorization or workspace "
+"permission. Refresh the connection before retrying."
 msgstr "Yablonsky AI 拒绝了文本计算授权或工作区权限。请刷新连接后重试。"
 
 #: runtime-hardcode-audit
@@ -11258,4 +11286,15 @@ msgstr "ChatGPT 广告抓取工具"
 
 msgid "Independent OAI-AdsBot policy for advertisement landing-page validation."
 msgstr "用于验证广告着陆页的独立 OAI-AdsBot 策略。"
+
+#: src/Admin/SeoEditorController.php:616
+msgid ""
+"Cloudflare edge identity is not verified by this local request. When Search "
+"is allowed and Training is disallowed, use Cloudflare Disallow AI Training. "
+"On pages with ads, Training=Block or Block can also block mixed-use "
+"Googlebot, Bingbot and Applebot and affect ordinary search crawling."
+msgstr ""
+"此本地请求无法验证 Cloudflare 边缘节点的身份。当允许 Search 且禁止 Training 时，请使用 Cloudflare 的 "
+"Disallow AI Training。在含广告的页面上，Training=Block 或 Block 也可能阻止混合用途 "
+"Googlebot、Bingbot 和 Applebot，并影响普通搜索抓取。"
 

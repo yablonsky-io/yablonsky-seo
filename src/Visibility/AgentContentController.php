@@ -563,15 +563,17 @@ final class AgentContentController {
 
     private function relativeRequestPath(): string {
         // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Bounded request target preserves encoded bytes; URL path is parsed for route matching.
-        $request = \Yablonsky\PerformanceSEO\Core\InputValidation::requestTarget( isset( $_SERVER['REQUEST_URI'] ) && is_string( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : null );
-        if ( ! is_string( $request ) || '' === $request ) { return ''; }
-        $path = wp_parse_url( $request, PHP_URL_PATH );
-        $path = is_string( $path ) ? $path : '';
+        $path = \Yablonsky\PerformanceSEO\Core\InputValidation::requestPath( isset( $_SERVER['REQUEST_URI'] ) && is_string( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : null );
+        if ( '' === $path ) { return ''; }
         $homePath = wp_parse_url( home_url( '/' ), PHP_URL_PATH );
         $homePath = is_string( $homePath ) ? '/' . trim( $homePath, '/' ) : '';
         if ( '/' === $homePath ) { $homePath = ''; }
-        if ( '' !== $homePath && 0 === strpos( $path, $homePath ) ) { $path = substr( $path, strlen( $homePath ) ); }
-        return trim( rawurldecode( $path ), '/' );
+        if ( '' !== $homePath ) {
+            if ( $path === $homePath ) { return ''; }
+            if ( 0 !== strpos( $path, $homePath . '/' ) ) { return ''; }
+            $path = substr( $path, strlen( $homePath ) );
+        }
+        return trim( \Yablonsky\PerformanceSEO\Core\InputValidation::decodedRoutePath( $path ), '/' );
     }
 
     private function urlWithinScope( string $url, string $scope ): bool {

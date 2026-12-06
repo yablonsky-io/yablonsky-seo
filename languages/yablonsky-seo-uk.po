@@ -5,7 +5,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Yablonsky SEO 5.80.1\n"
+"Project-Id-Version: Yablonsky SEO 5.87.5\n"
 "Report-Msgid-Bugs-To: https://yablonsky.io/\n"
 "POT-Creation-Date: 2026-09-23 22:30+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
@@ -49,12 +49,13 @@ msgstr ""
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:535
 msgid ""
-"%1$d of %2$d detected custom ARIA interactive roles use checkbox/radio/switch"
-" semantics without a valid aria-checked state in saved markup."
+"%1$d of %2$d detected custom ARIA interactive roles use "
+"checkbox/radio/switch semantics without a valid aria-checked state in saved "
+"markup."
 msgstr ""
-"%1$d із %2$d виявлених користувацьких інтерактивних ролей ARIA використовують"
-" семантику прапорця/перемикача/радіокнопки без коректного стану aria-checked "
-"у збереженій розмітці."
+"%1$d із %2$d виявлених користувацьких інтерактивних ролей ARIA "
+"використовують семантику прапорця/перемикача/радіокнопки без коректного "
+"стану aria-checked у збереженій розмітці."
 
 #: src/Analysis/ReadabilityAnalyzer.php:128
 msgid "%1$d of %2$d detected paragraphs are unusually long for screen reading."
@@ -62,15 +63,15 @@ msgstr "%1$d із %2$d виявлених абзаців незвично дов
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:522
 msgid ""
-"%1$d of %2$d detected saved-content interactive elements lack visible text or"
-" a local naming signal in saved markup. Review links, buttons and form fields"
-" for visible labels, aria-label/aria-labelledby, associated label elements, "
-"title text or other native naming."
+"%1$d of %2$d detected saved-content interactive elements lack visible text "
+"or a local naming signal in saved markup. Review links, buttons and form "
+"fields for visible labels, aria-label/aria-labelledby, associated label "
+"elements, title text or other native naming."
 msgstr ""
 "%1$d із %2$d виявлених інтерактивних елементів збереженого вмісту не мають "
-"видимого тексту або локального сигналу назви в збереженій розмітці. Перевірте"
-" посилання, кнопки й поля форм на видимі підписи, aria-label/aria-labelledby,"
-" пов’язані елементи label, текст title або інші нативні назви."
+"видимого тексту або локального сигналу назви в збереженій розмітці. "
+"Перевірте посилання, кнопки й поля форм на видимі підписи, aria-label/aria-"
+"labelledby, пов’язані елементи label, текст title або інші нативні назви."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:331
 msgid "%1$d of %2$d images have non-empty alt text."
@@ -94,16 +95,16 @@ msgstr ""
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:498
 msgid ""
-"%1$d of %2$d saved content images have empty alt text. Decorative images may "
-"intentionally be empty."
+"%1$d of %2$d saved content images have empty alt text. Decorative images may"
+" intentionally be empty."
 msgstr ""
 "%1$d із %2$d зображень у збереженому вмісті мають порожній альтернативний "
 "текст. Для декоративних зображень він може бути навмисно порожнім."
 
 #: src/Analysis/SentenceFlowAnalyzer.php:68
 msgid ""
-"%1$d of %2$d sentences contain a conservative local transition marker. Treat "
-"this as optional flow evidence and keep connector wording natural."
+"%1$d of %2$d sentences contain a conservative local transition marker. Treat"
+" this as optional flow evidence and keep connector wording natural."
 msgstr ""
 "%1$d із %2$d речень містять консервативний локальний маркер переходу. "
 "Сприймайте це як необов’язкову ознаку зв’язності й зберігайте природність "
@@ -115,8 +116,8 @@ msgstr "%1$d із %2$d речень перевищують локальний п
 
 #: src/Visibility/ReadinessAudit.php:134
 msgid ""
-"%1$d of %3$d recent products expose price, currency and availability through "
-"the local WooCommerce truth adapter; %2$d of %3$d expose at least one SKU, "
+"%1$d of %3$d recent products expose price, currency and availability through"
+" the local WooCommerce truth adapter; %2$d of %3$d expose at least one SKU, "
 "WooCommerce global unique ID or MPN."
 msgstr ""
 "%1$d із %3$d останніх товарів надають ціну, валюту й наявність через "
@@ -128,8 +129,8 @@ msgid ""
 "%1$d of the latest %2$d image attachments have empty alt text. Decorative "
 "images may be intentionally empty."
 msgstr ""
-"%1$d із останніх %2$d вкладень-зображень мають порожній альтернативний текст."
-" Для декоративних зображень він може бути навмисно порожнім."
+"%1$d із останніх %2$d вкладень-зображень мають порожній альтернативний "
+"текст. Для декоративних зображень він може бути навмисно порожнім."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:447
 msgid ""
@@ -152,7 +153,9 @@ msgid "%1$d text · %2$d image models"
 msgstr "%1$d текстових · %2$d моделей зображень"
 
 #: src/Admin/SeoEditorController.php:1490
-msgid "%1$d values copied, %2$d already matched, %3$d existing YSEO values preserved."
+msgid ""
+"%1$d values copied, %2$d already matched, %3$d existing YSEO values "
+"preserved."
 msgstr ""
 "Скопійовано %1$d значень, %2$d уже збігалися, %3$d наявних значень YSEO "
 "збережено."
@@ -170,8 +173,8 @@ msgstr "%1$s / %2$s проіндексовано у фоні"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:634
 msgid ""
-"%1$s impressions · %2$s CTR · position %3$s. Review snippet relevance before "
-"changing metadata."
+"%1$s impressions · %2$s CTR · position %3$s. Review snippet relevance before"
+" changing metadata."
 msgstr ""
 "%1$s показів · %2$s CTR · позиція %3$s. Перш ніж змінювати метадані, "
 "перевірте релевантність сніпета."
@@ -223,8 +226,8 @@ msgstr ""
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:114
 #, python-format
 msgid ""
-"%d eligible resources remain. Saved content is indexed in bounded background "
-"batches and on every future update."
+"%d eligible resources remain. Saved content is indexed in bounded background"
+" batches and on every future update."
 msgstr ""
 "Залишилося %d придатних ресурсів. Збережений вміст індексується обмеженими "
 "фоновими пакетами та після кожного майбутнього оновлення."
@@ -265,8 +268,8 @@ msgstr "%d заголовків сформульовано як прямі за�
 #: src/Analysis/ContentOptimizationAnalyzer.php:269
 #, python-format
 msgid ""
-"%d image alt text(s) contain the focus keyphrase. Only use the phrase when it"
-" genuinely describes the image."
+"%d image alt text(s) contain the focus keyphrase. Only use the phrase when "
+"it genuinely describes the image."
 msgstr ""
 "%d альтернативних текстів зображень містять фокусну ключову фразу. "
 "Використовуйте її лише тоді, коли вона справді описує зображення."
@@ -320,7 +323,9 @@ msgstr[2] "%d публічний тип"
 
 #: src/Diagnostics/SeoTaskList.php:39
 #, python-format
-msgid "%d published resource currently has no observed inbound link in saved content."
+msgid ""
+"%d published resource currently has no observed inbound link in saved "
+"content."
 msgid_plural ""
 "%d published resources currently have no observed inbound links in saved "
 "content."
@@ -381,11 +386,11 @@ msgstr "сер. %d дн."
 #: src/Admin/AdminController.php:1041
 #, python-format
 msgid ""
-"%s currently owns the live SEO surface. Yablonsky SEO is observing in Shadow "
-"mode."
+"%s currently owns the live SEO surface. Yablonsky SEO is observing in Shadow"
+" mode."
 msgstr ""
-"%s наразі керує активною SEO-поверхнею. Yablonsky SEO спостерігає в тіньовому"
-" режимі."
+"%s наразі керує активною SEO-поверхнею. Yablonsky SEO спостерігає в "
+"тіньовому режимі."
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:202
 msgid "Untitled"
@@ -520,13 +525,13 @@ msgstr "90 днів"
 
 #: src/SEO/Local/LocalSeoController.php:95
 msgid ""
-"A Location is a public page for a shop, office, restaurant, clinic, branch or"
-" other physical place. YSEO turns the saved address, contact details, "
+"A Location is a public page for a shop, office, restaurant, clinic, branch "
+"or other physical place. YSEO turns the saved address, contact details, "
 "coordinates and opening hours into LocalBusiness Schema and local discovery "
 "files."
 msgstr ""
-"Локація — це публічна сторінка магазину, офісу, ресторану, клініки, філії чи "
-"іншого фізичного місця. YSEO перетворює збережену адресу, контактні дані, "
+"Локація — це публічна сторінка магазину, офісу, ресторану, клініки, філії чи"
+" іншого фізичного місця. YSEO перетворює збережену адресу, контактні дані, "
 "координати й години роботи на LocalBusiness Schema та файли локального "
 "виявлення."
 
@@ -549,13 +554,13 @@ msgid ""
 "A cache-busted sitemap is correct but the canonical URL is stale. Purge "
 "sitemap caches, then test again."
 msgstr ""
-"Sitemap з обходом кешу правильний, але канонічний URL застарів. Очистьте кеші"
-" sitemap і перевірте знову."
+"Sitemap з обходом кешу правильний, але канонічний URL застарів. Очистьте "
+"кеші sitemap і перевірте знову."
 
 #: src/Admin/AdminController.php:685 src/Admin/SeoEditorController.php:785
 msgid ""
-"A cacheable XML discovery map points machines to bounded JSON-LD aggregation "
-"endpoints for each public post type. Canonical HTML remains the page-level "
+"A cacheable XML discovery map points machines to bounded JSON-LD aggregation"
+" endpoints for each public post type. Canonical HTML remains the page-level "
 "authority."
 msgstr ""
 "Кешована XML-карта виявлення спрямовує машини до обмежених кінцевих точок "
@@ -601,33 +606,38 @@ msgid ""
 "A match is only a review prompt. Context, quotations, legal terminology and "
 "the intended audience still require human judgment."
 msgstr ""
-"Збіг — лише сигнал для перевірки. Контекст, цитати, юридична термінологія та "
-"цільова аудиторія все одно потребують людського судження."
+"Збіг — лише сигнал для перевірки. Контекст, цитати, юридична термінологія та"
+" цільова аудиторія все одно потребують людського судження."
 
 #: src/Visibility/ReadinessAudit.php:35
 msgid ""
 "A physical robots.txt file can bypass WordPress filters. Filesystem "
-"robots.txt policy remains administrator-managed; review that file separately."
+"robots.txt policy remains administrator-managed; review that file "
+"separately."
 msgstr ""
-"Фізичний файл robots.txt може обходити фільтри WordPress. Політика robots.txt"
-" файлової системи лишається під контролем адміністратора; перевіряйте цей "
-"файл окремо."
+"Фізичний файл robots.txt може обходити фільтри WordPress. Політика "
+"robots.txt файлової системи лишається під контролем адміністратора; "
+"перевіряйте цей файл окремо."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:505
 msgid ""
 "A preferred Search/Social image is configured for Open Graph and structured-"
 "data image signals."
 msgstr ""
-"Для сигналів зображення Open Graph і структурованих даних налаштовано бажане "
-"зображення Search/Social."
+"Для сигналів зображення Open Graph і структурованих даних налаштовано бажане"
+" зображення Search/Social."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:397
-msgid "A product brand is available from the WooCommerce brand taxonomy or attribute."
+msgid ""
+"A product brand is available from the WooCommerce brand taxonomy or "
+"attribute."
 msgstr "Бренд товару доступний із таксономії бренду WooCommerce або атрибута."
 
 #: src/AI/Content/ContentAssistService.php:44
 msgid "A proven resource language is required before AI content assistance can run."
-msgstr "Перш ніж запускати AI-допомогу для вмісту, потрібна підтверджена мова ресурсу."
+msgstr ""
+"Перш ніж запускати AI-допомогу для вмісту, потрібна підтверджена мова "
+"ресурсу."
 
 #: src/Admin/SeoEditorController.php:431
 msgid ""
@@ -636,17 +646,17 @@ msgid ""
 "preferred signal while Google retains final thumbnail selection."
 msgstr ""
 "Репрезентативне зображення головної сторінки для відповідності Google "
-"Search/Discover і структурованих даних. Google автоматично вибирає мініатюри;"
-" сприймайте це як бажаний сигнал, а остаточний вибір мініатюри лишається за "
-"Google."
+"Search/Discover і структурованих даних. Google автоматично вибирає "
+"мініатюри; сприймайте це як бажаний сигнал, а остаточний вибір мініатюри "
+"лишається за Google."
 
 #: src/Visibility/ReadinessAudit.php:119
 msgid ""
 "A return-policy URL is configured. Add the Organization owner name so an "
 "Organization entity can carry MerchantReturnPolicy."
 msgstr ""
-"URL політики повернення налаштовано. Додайте ім’я власника Organization, щоб "
-"сутність Organization могла містити MerchantReturnPolicy."
+"URL політики повернення налаштовано. Додайте ім’я власника Organization, щоб"
+" сутність Organization могла містити MerchantReturnPolicy."
 
 #: src/Admin/SeoEditorController.php:761
 msgid "A rollback snapshot is available from the most recent settings import."
@@ -661,8 +671,8 @@ msgid ""
 "A server-rendered description is available through explicit settings or the "
 "site fallback."
 msgstr ""
-"Опис, відрендерений сервером, доступний через явні налаштування або резервне "
-"значення сайту."
+"Опис, відрендерений сервером, доступний через явні налаштування або резервне"
+" значення сайту."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:481
 msgid "A site-level owner entity is configured and can anchor this page."
@@ -698,8 +708,8 @@ msgid ""
 "AEO flags overly dense passages and shallow pages while favoring useful, "
 "naturally written content."
 msgstr ""
-"AEO позначає надто щільні фрагменти й поверхневі сторінки, віддаючи перевагу "
-"корисному, природно написаному вмісту."
+"AEO позначає надто щільні фрагменти й поверхневі сторінки, віддаючи перевагу"
+" корисному, природно написаному вмісту."
 
 #: src/Admin/SeoEditorController.php:1080
 msgid ""
@@ -719,8 +729,8 @@ msgid ""
 "visible content and preserves natural page formats."
 msgstr ""
 "Рекомендації AEO оцінюють перший змістовний абзац, структуру розділів, "
-"щільність, наявність підсумку та виявлюваність. Рекомендації працюють у межах"
-" видимого вмісту й зберігають природні формати сторінок."
+"щільність, наявність підсумку та виявлюваність. Рекомендації працюють у "
+"межах видимого вмісту й зберігають природні формати сторінок."
 
 #: src/Admin/AdminController.php:657
 msgid "AEO profile"
@@ -729,12 +739,12 @@ msgstr "Профіль AEO"
 #: src/Admin/AdminController.php:632
 msgid ""
 "AEO remains content-first, while global Settings hold transparent analysis "
-"defaults and guardrails. The goal is to make useful answers easy to identify "
-"and extract while keeping page formats natural."
+"defaults and guardrails. The goal is to make useful answers easy to identify"
+" and extract while keeping page formats natural."
 msgstr ""
-"AEO лишається орієнтованим на вміст, а глобальні Налаштування містять прозорі"
-" типові параметри аналізу та запобіжники. Мета — полегшити виявлення й "
-"вилучення корисних відповідей, зберігаючи природні формати сторінок."
+"AEO лишається орієнтованим на вміст, а глобальні Налаштування містять "
+"прозорі типові параметри аналізу та запобіжники. Мета — полегшити виявлення "
+"й вилучення корисних відповідей, зберігаючи природні формати сторінок."
 
 #: src/Admin/AdminController.php:510
 msgid "AGENT WEB READY"
@@ -832,8 +842,8 @@ msgstr "AI-чернетка · відкритий текст"
 #: src/Admin/Bulk/BulkSeoEditorController.php:51
 msgid "AI draft inserted into this unsaved page. Review it before Save this page."
 msgstr ""
-"AI-чернетку вставлено в цю незбережену сторінку. Перевірте її перед «Зберегти"
-" цю сторінку»."
+"AI-чернетку вставлено в цю незбережену сторінку. Перевірте її перед "
+"«Зберегти цю сторінку»."
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:159
 msgid "AI draft open fields on this page"
@@ -941,13 +951,13 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:744
 msgid ""
-"API keys, output authority, migration state, content metadata, redirects, 404"
-" evidence, account/workspace bindings and background jobs stay local and are "
-"excluded from exports."
+"API keys, output authority, migration state, content metadata, redirects, "
+"404 evidence, account/workspace bindings and background jobs stay local and "
+"are excluded from exports."
 msgstr ""
-"API-ключі, авторитет виводу, стан міграції, метадані вмісту, перенаправлення,"
-" докази 404, прив’язки облікового запису / робочого простору та фонові "
-"завдання лишаються локальними й виключені з експорту."
+"API-ключі, авторитет виводу, стан міграції, метадані вмісту, "
+"перенаправлення, докази 404, прив’язки облікового запису / робочого простору"
+" та фонові завдання лишаються локальними й виключені з експорту."
 
 #: src/Admin/AdminController.php:1107
 msgid "ATTENTION"
@@ -1044,8 +1054,8 @@ msgid ""
 "Add a concise homepage description so search and AI systems receive a "
 "reliable primary summary."
 msgstr ""
-"Додайте стислий опис головної сторінки, щоб пошукові та AI-системи отримували"
-" надійний основний підсумок."
+"Додайте стислий опис головної сторінки, щоб пошукові та AI-системи "
+"отримували надійний основний підсумок."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:420
 msgid "Add a meta description or excerpt that can act as a concise summary."
@@ -1090,8 +1100,8 @@ msgstr "Додати першу локацію"
 
 #: src/Visibility/ReadinessAudit.php:103
 msgid ""
-"Add independently maintained profile URLs for useful corroboration beyond the"
-" primary website."
+"Add independently maintained profile URLs for useful corroboration beyond "
+"the primary website."
 msgstr ""
 "Додайте URL незалежно підтримуваних профілів для корисного зовнішнього "
 "підтвердження поза основним сайтом."
@@ -1110,7 +1120,9 @@ msgstr ""
 
 #: src/Visibility/ReadinessAudit.php:93
 msgid "Add owner name and description to strengthen Organization/Person resolution."
-msgstr "Додайте ім’я та опис власника, щоб посилити розпізнавання Organization/Person."
+msgstr ""
+"Додайте ім’я та опис власника, щоб посилити розпізнавання "
+"Organization/Person."
 
 #: src/Diagnostics/SeoTaskList.php:28
 msgid ""
@@ -1122,20 +1134,20 @@ msgstr ""
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:483
 msgid ""
-"Add useful author description, role or external profile data when authorship "
-"matters."
+"Add useful author description, role or external profile data when authorship"
+" matters."
 msgstr ""
 "Коли авторство важливе, додайте корисний опис автора, роль або дані "
 "зовнішнього профілю."
 
 #: src/Admin/AdminController.php:617
 msgid ""
-"Add your account-scoped User API key in SEO Settings to enable on-demand and "
-"bounded remote metadata generation. Local analysis remains available "
+"Add your account-scoped User API key in SEO Settings to enable on-demand and"
+" bounded remote metadata generation. Local analysis remains available "
 "independently."
 msgstr ""
-"Додайте користувацький API-ключ рівня облікового запису в Налаштуваннях SEO, "
-"щоб увімкнути віддалене генерування метаданих на вимогу й у заданих межах. "
+"Додайте користувацький API-ключ рівня облікового запису в Налаштуваннях SEO,"
+" щоб увімкнути віддалене генерування метаданих на вимогу й у заданих межах. "
 "Локальний аналіз лишається доступним незалежно."
 
 #: src/Discovery/DiscoveryAdminController.php:165
@@ -1150,8 +1162,8 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:651
 msgid ""
-"Adds path-level orientation such as /product/llms.txt, /services/llms.txt or "
-"/category/example/llms.txt where YSEO can resolve a real public scope."
+"Adds path-level orientation such as /product/llms.txt, /services/llms.txt or"
+" /category/example/llms.txt where YSEO can resolve a real public scope."
 msgstr ""
 "Додає орієнтири на рівні шляху, як-от /product/llms.txt, /services/llms.txt "
 "або /category/example/llms.txt, де YSEO може визначити реальну публічну "
@@ -1268,7 +1280,8 @@ msgid ""
 "supporting placement in the title, description, opening or headings."
 msgstr ""
 "Усі %1$d пов’язаних ключових фраз присутні в поточному вмісті; %2$d також "
-"мають підтримувальне розміщення в заголовку, описі, вступі або підзаголовках."
+"мають підтримувальне розміщення в заголовку, описі, вступі або "
+"підзаголовках."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:518
 #, python-format
@@ -1292,12 +1305,12 @@ msgstr "Усі типи вмісту"
 
 #: src/Admin/SeoEditorController.php:467
 msgid ""
-"All controls are opt-in. Apply them to surfaces your site can safely retire; "
-"the WordPress REST API remains available."
+"All controls are opt-in. Apply them to surfaces your site can safely retire;"
+" the WordPress REST API remains available."
 msgstr ""
 "Усі елементи керування працюють за явною згодою. Застосовуйте їх до "
-"поверхонь, які сайт може безпечно вивести з використання; WordPress REST API "
-"лишається доступним."
+"поверхонь, які сайт може безпечно вивести з використання; WordPress REST API"
+" лишається доступним."
 
 #: src/Discovery/DiscoveryAdminController.php:46
 #: src/Discovery/DiscoveryAdminController.php:175
@@ -1384,13 +1397,13 @@ msgstr "Налаштовано явний meta description."
 
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:155
 msgid ""
-"An orphan is a published, indexable resource with zero observed inbound links"
-" in saved post content. Menus, widgets and runtime-generated links remain "
-"outside this inference."
+"An orphan is a published, indexable resource with zero observed inbound "
+"links in saved post content. Menus, widgets and runtime-generated links "
+"remain outside this inference."
 msgstr ""
-"Сирота — це опублікований індексований ресурс із нульовою кількістю виявлених"
-" вхідних посилань у збереженому вмісті записів. Меню, віджети та посилання, "
-"створені під час виконання, лишаються поза цією оцінкою."
+"Сирота — це опублікований індексований ресурс із нульовою кількістю "
+"виявлених вхідних посилань у збереженому вмісті записів. Меню, віджети та "
+"посилання, створені під час виконання, лишаються поза цією оцінкою."
 
 #: src/Admin/SeoEditorController.php:576
 msgid "Analysis guidance profile"
@@ -1405,8 +1418,8 @@ msgid ""
 "Analytics rows will appear here when data is available for this reporting "
 "window. Search Console evidence remains available independently."
 msgstr ""
-"Рядки Analytics з’являться тут, коли дані будуть доступні для цього звітного "
-"періоду. Дані Search Console лишаються доступними незалежно."
+"Рядки Analytics з’являться тут, коли дані будуть доступні для цього звітного"
+" періоду. Дані Search Console лишаються доступними незалежно."
 
 #: src/Admin/AdminController.php:1820
 msgid "Anchor:"
@@ -1430,8 +1443,8 @@ msgid ""
 "Another Yablonsky SEO migration step is already running. The job will retry "
 "instead of multiplying origin work."
 msgstr ""
-"Інший крок міграції Yablonsky SEO уже виконується. Завдання повторить спробу "
-"замість дублювання вихідної роботи."
+"Інший крок міграції Yablonsky SEO уже виконується. Завдання повторить спробу"
+" замість дублювання вихідної роботи."
 
 #: src/Admin/AdminController.php:1712 src/Admin/AdminController.php:1727
 #: src/Admin/AdminController.php:1742
@@ -1505,16 +1518,16 @@ msgstr "З’являється після публікації першого �
 
 #: src/Admin/SeoEditorController.php:1164
 msgid ""
-"Apple AI answer opt-out emits an Applebot-specific nosnippet directive while "
-"preserving page indexability unless separate robots settings change it. "
+"Apple AI answer opt-out emits an Applebot-specific nosnippet directive while"
+" preserving page indexability unless separate robots settings change it. "
 "Redirect targets are restricted to the same site. Indexability changes also "
 "affect sitemap membership when Yablonsky SEO owns authority."
 msgstr ""
-"Відмова від контексту відповідей Apple AI видає директиву nosnippet лише для "
-"Applebot, зберігаючи індексованість сторінки, якщо окремі налаштування robots"
-" її не змінюють. Цілі перенаправлення обмежені тим самим сайтом. Зміни "
-"індексованості також впливають на склад sitemap, коли Yablonsky SEO володіє "
-"авторитетом."
+"Відмова від контексту відповідей Apple AI видає директиву nosnippet лише для"
+" Applebot, зберігаючи індексованість сторінки, якщо окремі налаштування "
+"robots її не змінюють. Цілі перенаправлення обмежені тим самим сайтом. Зміни"
+" індексованості також впливають на склад sitemap, коли Yablonsky SEO володіє"
+" авторитетом."
 
 #: src/Visibility/ReadinessAudit.php:194
 msgid "Apple AI usage policy"
@@ -1540,9 +1553,10 @@ msgstr ""
 #: src/Admin/SeoEditorController.php:647
 msgid ""
 "Applebot follows the Search policy. Applebot-Extended follows the training "
-"policy and controls foundation-model data use while Apple Search eligibility "
-"remains unchanged. A page-level Apple AI answer-context opt-out is available "
-"in each content editor and emits an Applebot-specific nosnippet directive."
+"policy and controls foundation-model data use while Apple Search eligibility"
+" remains unchanged. A page-level Apple AI answer-context opt-out is "
+"available in each content editor and emits an Applebot-specific nosnippet "
+"directive."
 msgstr ""
 "Applebot дотримується політики Search. Applebot-Extended дотримується "
 "політики навчання й контролює використання даних для базових моделей, а "
@@ -1624,8 +1638,8 @@ msgid ""
 "while field point values remain separate."
 msgstr ""
 "Готовність оцінювання становить %1$d/100. Показаний бал обмежено %2$d/100, "
-"доки критична передумова нижче лишається відкритою; обмеження працює як шлюз,"
-" а бальні значення полів лишаються окремими."
+"доки критична передумова нижче лишається відкритою; обмеження працює як "
+"шлюз, а бальні значення полів лишаються окремими."
 
 #: src/Analysis/ReadabilityAnalyzer.php:152
 msgid "At least about 80 words are needed before YSEO shows a reading-ease estimate."
@@ -1720,22 +1734,22 @@ msgstr "Авто"
 #: src/SEO/Sitemap/SitemapsAdminController.php:129
 msgid ""
 "Auto follows the YSEO recommendation shown in the previous column. Always "
-"include / Always exclude are explicit overrides. A family can be effectively "
-"included but absent from the published list until it has at least one public "
-"URL."
+"include / Always exclude are explicit overrides. A family can be effectively"
+" included but absent from the published list until it has at least one "
+"public URL."
 msgstr ""
-"Авто дотримується рекомендації YSEO з попереднього стовпця. «Завжди включати»"
-" / «Завжди виключати» — явні перевизначення. Сімейство може фактично бути "
-"включеним, але відсутнім у опублікованому списку, доки не матиме хоча б "
-"одного публічного URL."
+"Авто дотримується рекомендації YSEO з попереднього стовпця. «Завжди "
+"включати» / «Завжди виключати» — явні перевизначення. Сімейство може "
+"фактично бути включеним, але відсутнім у опублікованому списку, доки не "
+"матиме хоча б одного публічного URL."
 
 #: src/Admin/SeoEditorController.php:712
 msgid ""
 "Auto models keep their native temperature. With a manual model, this value "
 "becomes an explicit generation target."
 msgstr ""
-"Автоматичні моделі зберігають свою природну температуру. Для вручну вибраної "
-"моделі це значення стає явною ціллю генерації."
+"Автоматичні моделі зберігають свою природну температуру. Для вручну вибраної"
+" моделі це значення стає явною ціллю генерації."
 
 #: src/Admin/SeoEditorController.php:711
 msgid "Auto · first available image model"
@@ -1766,7 +1780,9 @@ msgid "Automatic protection ON"
 msgstr "Автоматичний захист УВІМКНЕНО"
 
 #: src/Admin/SeoEditorController.php:708
-msgid "Availability depends on the selected text model. Auto lets the service choose."
+msgid ""
+"Availability depends on the selected text model. Auto lets the service "
+"choose."
 msgstr ""
 "Доступність залежить від вибраної текстової моделі. Auto дозволяє сервісу "
 "обрати."
@@ -1884,7 +1900,9 @@ msgid "Benelux marketplace; partner catalog/API rules apply."
 msgstr "Маркетплейс Бенілюксу; застосовуються правила партнерського каталогу/API."
 
 #: data/commerce-platforms.php:287
-msgid "Benelux technology price comparison; shop data integration uses its own rules."
+msgid ""
+"Benelux technology price comparison; shop data integration uses its own "
+"rules."
 msgstr ""
 "Порівняння цін на технології в Бенілюксі; інтеграція даних магазину "
 "використовує власні правила."
@@ -1903,7 +1921,9 @@ msgstr ""
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:250
 msgid "Bounded AI batch ready for review. Nothing was saved automatically."
-msgstr "Обмежений AI-пакет готовий до перевірки. Нічого не було збережено автоматично."
+msgstr ""
+"Обмежений AI-пакет готовий до перевірки. Нічого не було збережено "
+"автоматично."
 
 #: src/Admin/AdminController.php:781
 msgid "Bounded background index"
@@ -1930,8 +1950,8 @@ msgid ""
 "Bring verified explicit SEO fields into YSEO while authority remains "
 "unchanged."
 msgstr ""
-"Перенесіть перевірені явні SEO-поля в YSEO, зберігаючи поточний авторитет без"
-" змін."
+"Перенесіть перевірені явні SEO-поля в YSEO, зберігаючи поточний авторитет "
+"без змін."
 
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:149
 msgid ""
@@ -1949,8 +1969,8 @@ msgstr "Створення обмеженого плану вмісту…"
 #: data/commerce-platforms.php:422
 msgid "Bulgarian comparison channel in the Heureka Group; local feed rules apply."
 msgstr ""
-"Болгарський канал порівняння в Heureka Group; застосовуються локальні правила"
-" фіда."
+"Болгарський канал порівняння в Heureka Group; застосовуються локальні "
+"правила фіда."
 
 #: src/SEO/NotFound/NotFoundAdminController.php:302
 #, python-format
@@ -1987,8 +2007,8 @@ msgid ""
 "Bulk actions operate on at most 100 selected resources. Content rewriting "
 "remains editor-controlled."
 msgstr ""
-"Масові дії працюють максимум зі 100 вибраними ресурсами. Переписування вмісту"
-" лишається під контролем редактора."
+"Масові дії працюють максимум зі 100 вибраними ресурсами. Переписування "
+"вмісту лишається під контролем редактора."
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:142
 msgid "Bulk editor filters"
@@ -2014,8 +2034,8 @@ msgstr "Вбудовано й завершено"
 
 #: src/Admin/SeoEditorController.php:787
 msgid ""
-"Bundled developer docs cover REST, PHP Surfaces, metadata projection, schema,"
-" social templates, language, analysis adapters and sitemap examples."
+"Bundled developer docs cover REST, PHP Surfaces, metadata projection, "
+"schema, social templates, language, analysis adapters and sitemap examples."
 msgstr ""
 "Вбудована документація для розробників охоплює REST, PHP Surfaces, проєкцію "
 "метаданих, schema, соціальні шаблони, мову, адаптери аналізу та приклади "
@@ -2029,8 +2049,8 @@ msgid ""
 msgstr ""
 "Вбудовані докази локальні та версійовані. Ідентичності пошукового "
 "індексування, отримання за вказівкою користувача та навчання "
-"моделей/використання даних залишаються окремими, навіть коли належать одному "
-"оператору."
+"моделей/використання даних залишаються окремими, навіть коли належать одному"
+" оператору."
 
 #: src/SEO/Local/LocalSeoController.php:366
 msgid "Business / location name"
@@ -2105,8 +2125,8 @@ msgstr "Канонічна публічна сторінка"
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:40
 msgid ""
-"Canonical runtime is yablonsky-seo; an old inactive folder is only a cleanup "
-"item."
+"Canonical runtime is yablonsky-seo; an old inactive folder is only a cleanup"
+" item."
 msgstr ""
 "Канонічний каталог виконання — yablonsky-seo; стара неактивна папка — лише "
 "елемент очищення."
@@ -2121,8 +2141,8 @@ msgstr ""
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:512
 msgid ""
-"Canonical sitemap entries can advertise their Markdown alternate and covering"
-" llms.txt through the experimental namespaced agent extension."
+"Canonical sitemap entries can advertise their Markdown alternate and "
+"covering llms.txt through the experimental namespaced agent extension."
 msgstr ""
 "Канонічні записи sitemap можуть оголошувати свою Markdown-альтернативу та "
 "відповідний llms.txt через експериментальне namespaced-розширення для "
@@ -2165,8 +2185,9 @@ msgid ""
 "Choose a Yablonsky SEO settings JSON file. Before applying portable fields, "
 "YSEO stores one local rollback snapshot of the current configuration."
 msgstr ""
-"Виберіть JSON-файл налаштувань Yablonsky SEO. Перед застосуванням переносимих"
-" полів YSEO зберігає один локальний знімок поточної конфігурації для відкату."
+"Виберіть JSON-файл налаштувань Yablonsky SEO. Перед застосуванням "
+"переносимих полів YSEO зберігає один локальний знімок поточної конфігурації "
+"для відкату."
 
 #: src/AI/Content/ContentPlannerService.php:32
 msgid "Choose a valid target language for the content plan."
@@ -2250,19 +2271,6 @@ msgstr "Закрити SEO-інспектор"
 msgid "Cloudflare crawler interoperability"
 msgstr "Сумісність краулерів Cloudflare"
 
-#: src/Admin/SeoEditorController.php:616
-msgid ""
-"Cloudflare edge evidence is visible on this admin request. When Search is "
-"allowed and Training is disallowed, use Cloudflare Disallow AI Training. On "
-"pages with ads, Training=Block or Block can also block mixed-use Googlebot, "
-"Bingbot and Applebot and affect ordinary search crawling."
-msgstr ""
-"На цьому адміністративному запиті видно edge-докази Cloudflare. Якщо Search "
-"дозволено, а Training заборонено, використовуйте Cloudflare Disallow AI "
-"Training. На сторінках із рекламою Training=Block або Block також можуть "
-"блокувати змішані Googlebot, Bingbot і Applebot та впливати на звичайне "
-"пошукове сканування."
-
 #: src/Visibility/ReadinessAudit.php:215
 msgid ""
 "Cloudflare is visible on this request. YSEO can audit local intent, but "
@@ -2270,8 +2278,8 @@ msgid ""
 "there."
 msgstr ""
 "Cloudflare видно в цьому запиті. YSEO може аудитувати локальний намір, але "
-"політика зони Cloudflare залишається зовнішнім авторитетом і має перевірятися"
-" там."
+"політика зони Cloudflare залишається зовнішнім авторитетом і має "
+"перевірятися там."
 
 #: src/Admin/SeoEditorController.php:616
 msgid "Cloudflare mixed-use crawler guard"
@@ -2326,17 +2334,17 @@ msgstr "Рекомендації щодо компактної структур�
 #: src/Integrations/SiteKit/SearchPerformanceController.php:737
 msgid ""
 "Compact visual ranking from the same bounded Search Console sample shown "
-"below. Bars are relative inside each card, and each card keeps its metric on "
-"a separate scale."
+"below. Bars are relative inside each card, and each card keeps its metric on"
+" a separate scale."
 msgstr ""
-"Компактне візуальне ранжування з тієї самої обмеженої вибірки Search Console,"
-" показаної нижче. Смуги відносні в межах кожної картки, і кожна картка "
-"зберігає свою метрику на окремій шкалі."
+"Компактне візуальне ранжування з тієї самої обмеженої вибірки Search "
+"Console, показаної нижче. Смуги відносні в межах кожної картки, і кожна "
+"картка зберігає свою метрику на окремій шкалі."
 
 #: data/commerce-platforms.php:224
 msgid ""
-"Comparison channel in the UK and Nordics; validate its current merchant feed "
-"contract."
+"Comparison channel in the UK and Nordics; validate its current merchant feed"
+" contract."
 msgstr ""
 "Канал порівняння у Великій Британії та Північних країнах; перевірте чинний "
 "контракт фіда продавців."
@@ -2401,8 +2409,8 @@ msgid ""
 "Conflicts: %1$d · imported %2$d · verified %3$d · public takeover remains "
 "locked."
 msgstr ""
-"Конфлікти: %1$d · імпортовано %2$d · перевірено %3$d · публічне перехоплення "
-"залишається заблокованим."
+"Конфлікти: %1$d · імпортовано %2$d · перевірено %3$d · публічне перехоплення"
+" залишається заблокованим."
 
 #: src/Admin/AdminController.php:617
 msgid "Connect Yablonsky AI"
@@ -2418,16 +2426,16 @@ msgid ""
 "Connect a Yablonsky AI User API key in Yablonsky SEO Settings before "
 "requesting remote compute."
 msgstr ""
-"Підключіть користувацький API-ключ Yablonsky AI в Налаштуваннях Yablonsky SEO"
-" перед запитом віддалених обчислень."
+"Підключіть користувацький API-ключ Yablonsky AI в Налаштуваннях Yablonsky "
+"SEO перед запитом віддалених обчислень."
 
 #: src/AI/Content/ContentAssistService.php:31
 msgid ""
 "Connect a Yablonsky AI User API key in Yablonsky SEO Settings before "
 "requesting remote content assistance."
 msgstr ""
-"Підключіть користувацький API-ключ Yablonsky AI в Налаштуваннях Yablonsky SEO"
-" перед запитом віддаленої допомоги з вмістом."
+"Підключіть користувацький API-ключ Yablonsky AI в Налаштуваннях Yablonsky "
+"SEO перед запитом віддаленої допомоги з вмістом."
 
 #: src/Admin/SeoEditorController.php:663
 msgid "Connect account"
@@ -2553,11 +2561,11 @@ msgstr ""
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:221
 msgid ""
-"Consider using the focus keyphrase naturally in the meta description when it "
-"accurately reflects the page."
+"Consider using the focus keyphrase naturally in the meta description when it"
+" accurately reflects the page."
 msgstr ""
-"Розгляньте природне використання фокусної ключової фрази в meta description, "
-"коли вона точно відображає сторінку."
+"Розгляньте природне використання фокусної ключової фрази в meta description,"
+" коли вона точно відображає сторінку."
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:200
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:190
@@ -2601,8 +2609,8 @@ msgstr "Готовність до оптимізації вмісту"
 #: src/Admin/AdminController.php:338 src/Admin/AdminController.php:1449
 msgid "Content plan ready for human review. Publishing remains editor-controlled."
 msgstr ""
-"План вмісту готовий до перевірки людиною. Публікація лишається під контролем "
-"редактора."
+"План вмісту готовий до перевірки людиною. Публікація лишається під контролем"
+" редактора."
 
 #: src/Admin/AdminController.php:1779
 msgid "Content scanned:"
@@ -2635,19 +2643,19 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:529
 msgid ""
-"Control the title, description and image used when the homepage is shared on "
-"Facebook, X and other Open Graph consumers."
+"Control the title, description and image used when the homepage is shared on"
+" Facebook, X and other Open Graph consumers."
 msgstr ""
 "Керуйте заголовком, описом і зображенням, що використовуються під час "
 "поширення головної сторінки у Facebook, X та інших споживачах Open Graph."
 
 #: src/Admin/SeoEditorController.php:512
 msgid ""
-"Controls the human-visible title for WordPress post-format archives when the "
-"theme exposes them."
+"Controls the human-visible title for WordPress post-format archives when the"
+" theme exposes them."
 msgstr ""
-"Керує видимим для людини заголовком архівів форматів записів WordPress, коли "
-"тема їх надає."
+"Керує видимим для людини заголовком архівів форматів записів WordPress, коли"
+" тема їх надає."
 
 #: src/Discovery/DiscoveryAdminController.php:45
 msgid "Copied"
@@ -2717,8 +2725,8 @@ msgstr "Основний fallback · членство таксономії"
 
 #: src/Discovery/DiscoveryAdminController.php:163
 msgid ""
-"Core fields required by the canonical preset stay locked. Optional fields can"
-" be removed to keep the feed smaller."
+"Core fields required by the canonical preset stay locked. Optional fields "
+"can be removed to keep the feed smaller."
 msgstr ""
 "Основні поля, потрібні канонічним пресетом, залишаються заблокованими. "
 "Необов’язкові поля можна видалити, щоб зменшити фід."
@@ -2767,8 +2775,8 @@ msgid ""
 "access and orientation. Search engines retain authority over sitemap "
 "namespace support, citations, rankings and model inclusion."
 msgstr ""
-"Керування crawler-ами, Markdown-альтернативи та виявлення sitemap покращують "
-"машинний доступ і орієнтацію. Пошукові системи зберігають контроль над "
+"Керування crawler-ами, Markdown-альтернативи та виявлення sitemap покращують"
+" машинний доступ і орієнтацію. Пошукові системи зберігають контроль над "
 "підтримкою просторів імен sitemap, цитуванням, ранжуванням і включенням до "
 "моделей."
 
@@ -2788,12 +2796,12 @@ msgstr ""
 
 #: src/Admin/AdminController.php:757
 msgid ""
-"Create plain or REGEX redirects, choose 301/302/307/410/451, import or export"
-" Yoast-compatible CSV, and keep automatically created move redirects in one "
-"indexed inventory."
+"Create plain or REGEX redirects, choose 301/302/307/410/451, import or "
+"export Yoast-compatible CSV, and keep automatically created move redirects "
+"in one indexed inventory."
 msgstr ""
-"Створюйте звичайні або REGEX-перенаправлення, вибирайте 301/302/307/410/451, "
-"імпортуйте чи експортуйте сумісний із Yoast CSV і зберігайте автоматично "
+"Створюйте звичайні або REGEX-перенаправлення, вибирайте 301/302/307/410/451,"
+" імпортуйте чи експортуйте сумісний із Yoast CSV і зберігайте автоматично "
 "створені перенаправлення переміщень в одному індексованому реєстрі."
 
 #: src/SEO/NotFound/NotFoundAdminController.php:217
@@ -2884,8 +2892,8 @@ msgstr ""
 
 #: src/Admin/AdminController.php:1223
 msgid ""
-"Current step: review the result, then choose whether to take over public SEO "
-"authority."
+"Current step: review the result, then choose whether to take over public SEO"
+" authority."
 msgstr ""
 "Поточний крок: перевірити результат, а потім вирішити, чи перебирати "
 "публічний SEO-авторитет."
@@ -2931,8 +2939,8 @@ msgid ""
 "Daily Search Console evidence. Each chart uses its own scale so movement "
 "stays readable without mixing unlike units."
 msgstr ""
-"Щоденні дані Search Console. Кожен графік використовує власну шкалу, щоб рух "
-"залишався читабельним без змішування різних одиниць."
+"Щоденні дані Search Console. Кожен графік використовує власну шкалу, щоб рух"
+" залишався читабельним без змішування різних одиниць."
 
 #: src/Admin/AdminController.php:187 src/Admin/AdminController.php:200
 #: src/Admin/Bulk/BulkSeoEditorController.php:137
@@ -2965,8 +2973,8 @@ msgstr "Заявлено"
 
 #: src/Admin/AdminController.php:587
 msgid ""
-"Dedicated titles, descriptions and image URLs are available per resource with"
-" safe fallbacks."
+"Dedicated titles, descriptions and image URLs are available per resource "
+"with safe fallbacks."
 msgstr ""
 "Для кожного ресурсу доступні окремі заголовки, описи та URL зображень із "
 "безпечними резервними значеннями."
@@ -3111,13 +3119,13 @@ msgstr "Очікування"
 
 #: src/Admin/SeoEditorController.php:609
 msgid ""
-"Starts inactive. Existing named robots.txt blocks retain priority; Yablonsky "
-"SEO preserves them and leaves external provider/CDN settings under their "
+"Starts inactive. Existing named robots.txt blocks retain priority; Yablonsky"
+" SEO preserves them and leaves external provider/CDN settings under their "
 "existing authority."
 msgstr ""
-"Починається в неактивному стані. Наявні іменовані блоки robots.txt зберігають"
-" пріоритет; Yablonsky SEO зберігає їх і лишає налаштування зовнішнього "
-"провайдера / CDN під їхнім чинним контролем."
+"Починається в неактивному стані. Наявні іменовані блоки robots.txt "
+"зберігають пріоритет; Yablonsky SEO зберігає їх і лишає налаштування "
+"зовнішнього провайдера / CDN під їхнім чинним контролем."
 
 #: src/Admin/SeoEditorController.php:611 src/Admin/SeoEditorController.php:613
 #: src/Admin/SeoEditorController.php:614
@@ -3174,21 +3182,21 @@ msgstr "Створити чернетку SEO-заголовка з Yablonsky AI
 
 #: src/Admin/SeoEditorController.php:351
 msgid ""
-"Draft identity fields that are ready for completion from saved site evidence."
-" Suggestions stay in this form until you review and save them."
+"Draft identity fields that are ready for completion from saved site "
+"evidence. Suggestions stay in this form until you review and save them."
 msgstr ""
 "Створіть чернетки полів ідентичності, готових до заповнення зі збережених "
-"даних сайту. Пропозиції лишаються в цій формі, доки ви їх не перевірите й не "
-"збережете."
+"даних сайту. Пропозиції лишаються в цій формі, доки ви їх не перевірите й не"
+" збережете."
 
 #: src/Admin/SeoEditorController.php:119
 msgid ""
 "Draft reusable social template text where fields are ready for completion? "
 "This can use several Yablonsky AI requests. Existing text is preserved."
 msgstr ""
-"Створити чернетки тексту багаторазових соціальних шаблонів для полів, готових"
-" до заповнення? Це може використати кілька запитів Yablonsky AI. Наявний "
-"текст зберігається."
+"Створити чернетки тексту багаторазових соціальних шаблонів для полів, "
+"готових до заповнення? Це може використати кілька запитів Yablonsky AI. "
+"Наявний текст зберігається."
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:202
 msgid "Draft focus keyphrase with Yablonsky AI"
@@ -3200,8 +3208,8 @@ msgstr "Створити чернетку meta description з Yablonsky AI"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:158
 msgid ""
-"Draft metadata for fields ready for completion on the visible page in bounded"
-" batches of five. Saving remains editor-controlled."
+"Draft metadata for fields ready for completion on the visible page in "
+"bounded batches of five. Saving remains editor-controlled."
 msgstr ""
 "Створити чернетки метаданих для полів, готових до заповнення, на видимій "
 "сторінці обмеженими пакетами по п’ять. Збереження залишається під контролем "
@@ -3466,8 +3474,9 @@ msgid ""
 "upstream cache, rewrite or alternate sitemap handler may be serving the URL "
 "before YSEO."
 msgstr ""
-"Навіть запит з обходом кешу не містить транспортного маркера YSEO. Вищий кеш,"
-" rewrite або альтернативний обробник sitemap може обслуговувати URL до YSEO."
+"Навіть запит з обходом кешу не містить транспортного маркера YSEO. Вищий "
+"кеш, rewrite або альтернативний обробник sitemap може обслуговувати URL до "
+"YSEO."
 
 #: src/Discovery/CommerceFeedSnapshot.php:27
 #: src/Discovery/DiscoveryAdminController.php:159
@@ -3501,8 +3510,8 @@ msgstr "Перегляд доказів · переспрямування окр
 #: src/Analysis/ContentOptimizationAnalyzer.php:246
 #, python-format
 msgid ""
-"Exact keyphrase evidence: %1$d occurrence(s), about %2$s%% of content words. "
-"Treat this as a topical and repetition guardrail; ranking outcomes remain "
+"Exact keyphrase evidence: %1$d occurrence(s), about %2$s%% of content words."
+" Treat this as a topical and repetition guardrail; ranking outcomes remain "
 "external."
 msgstr ""
 "Доказ точної ключової фрази: %1$d входжень, близько %2$s%% слів вмісту. "
@@ -3531,8 +3540,8 @@ msgstr "Виключити з sitemap Google News"
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:128
 msgid ""
-"Exclude low-value archives while robots indexability stays unchanged. System "
-"and service routes remain hard-excluded before this layer."
+"Exclude low-value archives while robots indexability stays unchanged. System"
+" and service routes remain hard-excluded before this layer."
 msgstr ""
 "Виключайте малоцінні архіви, зберігаючи індексованість robots без змін. "
 "Системні та службові маршрути жорстко виключаються ще до цього рівня."
@@ -3695,8 +3704,8 @@ msgid ""
 "eligible authoritative government and health sites."
 msgstr ""
 "FAQPage явно вибрано й відповідає видимому FAQ-вмісту. Залиште його заради "
-"семантичної точності; видимість розширених результатів Google Search обмежена"
-" придатними авторитетними урядовими та медичними сайтами."
+"семантичної точності; видимість розширених результатів Google Search "
+"обмежена придатними авторитетними урядовими та медичними сайтами."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:460
 msgid ""
@@ -3860,8 +3869,8 @@ msgstr ""
 
 #: src/Analysis/ReadabilityAnalyzer.php:143
 msgid ""
-"For longer content, consider headings and lists where they genuinely improve "
-"scanning. Keep them purposeful and reader-led."
+"For longer content, consider headings and lists where they genuinely improve"
+" scanning. Keep them purposeful and reader-led."
 msgstr ""
 "Для довшого вмісту використовуйте заголовки та списки там, де вони справді "
 "покращують перегляд. Нехай вони залишаються доречними й орієнтованими на "
@@ -3870,9 +3879,9 @@ msgstr ""
 #: src/SEO/Redirects/RedirectAdminController.php:184
 msgid ""
 "Format: Origin,Target,Type,Format,Language. Language is optional on import "
-"and defaults to any for backward compatibility. Compatible status codes: 301,"
-" 302, 307, 410, 451. Import is bounded to 1000 rows per operation; export "
-"includes the complete redirect inventory."
+"and defaults to any for backward compatibility. Compatible status codes: "
+"301, 302, 307, 410, 451. Import is bounded to 1000 rows per operation; "
+"export includes the complete redirect inventory."
 msgstr ""
 "Формат: Origin,Target,Type,Format,Language. Language під час імпорту "
 "необов’язкове й за замовчуванням має any для зворотної сумісності. Сумісні "
@@ -3946,12 +3955,12 @@ msgstr "GEO"
 #: src/Admin/SeoEditorController.php:1085
 msgid ""
 "GEO checks identity, structured context, evidence paths, image semantics, "
-"machine-readable alternates and discoverability. Citation and indexing status"
-" remain external evidence."
+"machine-readable alternates and discoverability. Citation and indexing "
+"status remain external evidence."
 msgstr ""
-"GEO перевіряє ідентичність, структурований контекст, шляхи доказів, семантику"
-" зображень, машиночитні альтернативи та доступність для виявлення. Статус "
-"цитування й індексації залишається зовнішнім доказом."
+"GEO перевіряє ідентичність, структурований контекст, шляхи доказів, "
+"семантику зображень, машиночитні альтернативи та доступність для виявлення. "
+"Статус цитування й індексації залишається зовнішнім доказом."
 
 #: src/Discovery/DiscoveryAdminController.php:173
 msgid "GEO compatibility"
@@ -3968,12 +3977,12 @@ msgstr "Генерувати"
 #: src/Admin/SeoEditorController.php:1074
 msgid ""
 "Generate a concise summary or practical optimization guidance in the proven "
-"resource language. Results remain review-only; WordPress content changes only"
-" after editor action."
+"resource language. Results remain review-only; WordPress content changes "
+"only after editor action."
 msgstr ""
 "Створити стислий підсумок або практичні рекомендації з оптимізації "
-"підтвердженою мовою ресурсу. Результати залишаються лише для перевірки; вміст"
-" WordPress змінюється тільки після дії редактора."
+"підтвердженою мовою ресурсу. Результати залишаються лише для перевірки; "
+"вміст WordPress змінюється тільки після дії редактора."
 
 #: src/Admin/SeoEditorController.php:1094
 msgid "Generate a page image with Yablonsky AI"
@@ -4105,11 +4114,11 @@ msgstr "Бажані джерела Google"
 
 #: src/Admin/SeoEditorController.php:1134
 msgid ""
-"Google Search rich results are limited to eligible well-known government and "
-"health sites."
+"Google Search rich results are limited to eligible well-known government and"
+" health sites."
 msgstr ""
-"Розширені результати Google Search обмежені придатними відомими урядовими та "
-"медичними сайтами."
+"Розширені результати Google Search обмежені придатними відомими урядовими та"
+" медичними сайтами."
 
 #: src/Admin/SeoEditorController.php:1133
 msgid "Google Search: phasing out · Fact Check Explorer: supported"
@@ -4129,11 +4138,12 @@ msgstr "ПЕРЕПИСУВАННЯ HEADER"
 
 #: src/Visibility/ReadinessAudit.php:165
 msgid ""
-"HTML remains the canonical machine-readable page. Enable Markdown alternates "
-"only if you want an additional agent-oriented representation."
+"HTML remains the canonical machine-readable page. Enable Markdown alternates"
+" only if you want an additional agent-oriented representation."
 msgstr ""
 "HTML залишається канонічною машиночитаною сторінкою. Увімкніть "
-"Markdown-альтернативи лише якщо потрібне додаткове представлення для агентів."
+"Markdown-альтернативи лише якщо потрібне додаткове представлення для "
+"агентів."
 
 #: src/Admin/AdminController.php:1091
 msgid "HTTP probe failed"
@@ -4161,8 +4171,8 @@ msgstr "Структура заголовків"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:539
 msgid ""
-"Headings, short paragraphs, lists and tables can make visible content easier "
-"to parse without changing its meaning."
+"Headings, short paragraphs, lists and tables can make visible content easier"
+" to parse without changing its meaning."
 msgstr ""
 "Заголовки, короткі абзаци, списки й таблиці можуть зробити видимий вміст "
 "простішим для аналізу без зміни його змісту."
@@ -4189,7 +4199,9 @@ msgstr "Heureka вимагає власної схеми XML-фіда SHOP/SHOPI
 
 #: src/Admin/SeoEditorController.php:471
 msgid "Hides REST discovery links/headers; the REST API itself continues to work."
-msgstr "Приховує посилання/заголовки виявлення REST; сам REST API продовжує працювати."
+msgstr ""
+"Приховує посилання/заголовки виявлення REST; сам REST API продовжує "
+"працювати."
 
 #: src/Admin/SeoEditorController.php:708
 msgid "High"
@@ -4311,8 +4323,8 @@ msgstr "Ідентичність"
 
 #: src/SEO/Local/LocalSeoController.php:96
 msgid ""
-"Customer-facing physical locations use this section. Other sites can leave it"
-" empty while ordinary site SEO remains complete."
+"Customer-facing physical locations use this section. Other sites can leave "
+"it empty while ordinary site SEO remains complete."
 msgstr ""
 "Цей розділ призначений для фізичних локацій, доступних клієнтам. Інші сайти "
 "можуть залишити його порожнім, зберігаючи повноцінне звичайне SEO сайту."
@@ -4335,8 +4347,8 @@ msgstr "Завдання для зображення"
 
 #: src/Admin/SeoEditorController.php:1375
 msgid ""
-"Image generated and copied into the WordPress Media Library. Review it, then "
-"Update the post to save it as the preferred image."
+"Image generated and copied into the WordPress Media Library. Review it, then"
+" Update the post to save it as the preferred image."
 msgstr ""
 "Зображення згенеровано й скопійовано до медіатеки WordPress. Перегляньте "
 "його, а потім оновіть запис, щоб зберегти його як бажане зображення."
@@ -4447,8 +4459,8 @@ msgstr "Включити"
 
 #: src/Admin/SeoEditorController.php:580
 msgid ""
-"Include direct-question headings as an optional positive AEO signal when they"
-" fit the content naturally."
+"Include direct-question headings as an optional positive AEO signal when "
+"they fit the content naturally."
 msgstr ""
 "Включайте заголовки у формі прямих запитань як необов’язковий позитивний "
 "сигнал AEO, коли вони природно пасують до вмісту."
@@ -4638,21 +4650,22 @@ msgid ""
 "Keep Search discovery, AI answers, user-directed agents and model training "
 "separate instead of treating every automated use as one switch."
 msgstr ""
-"Розділяйте пошукове виявлення, відповіді AI, керованих користувачем агентів і"
-" навчання моделей замість того, щоб зводити всі автоматизовані сценарії до "
+"Розділяйте пошукове виявлення, відповіді AI, керованих користувачем агентів "
+"і навчання моделей замість того, щоб зводити всі автоматизовані сценарії до "
 "одного перемикача."
 
 #: src/Admin/AdminController.php:879
 msgid ""
 "Keep Yoast active through metadata mirror, dry-run, rollback backup and "
-"shadow import. After the safety gates pass, WordPress.org policy requires the"
-" administrator to deactivate Yoast manually in Plugins before YSEO can become"
-" public authority."
+"shadow import. After the safety gates pass, WordPress.org policy requires "
+"the administrator to deactivate Yoast manually in Plugins before YSEO can "
+"become public authority."
 msgstr ""
 "Залишайте Yoast активним під час дзеркалювання метаданих, пробного запуску, "
-"резервної копії для відкату та тіньового імпорту. Після проходження захисних "
-"перевірок політика WordPress.org вимагає, щоб адміністратор вручну "
-"деактивував Yoast у Plugins, перш ніж YSEO зможе стати публічним авторитетом."
+"резервної копії для відкату та тіньового імпорту. Після проходження захисних"
+" перевірок політика WordPress.org вимагає, щоб адміністратор вручну "
+"деактивував Yoast у Plugins, перш ніж YSEO зможе стати публічним "
+"авторитетом."
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:147
 msgid "Keep crawler output lean"
@@ -4660,8 +4673,8 @@ msgstr "Зберігати компактний вивід краулерів"
 
 #: src/Admin/SeoEditorController.php:382
 msgid ""
-"Keep stable store-level policies attached to the Organization entity instead "
-"of repeating them across every product."
+"Keep stable store-level policies attached to the Organization entity instead"
+" of repeating them across every product."
 msgstr ""
 "Зберігайте стабільні політики рівня магазину прив’язаними до сутності "
 "Organization, а не повторюйте їх для кожного товару."
@@ -4676,11 +4689,11 @@ msgstr ""
 
 #: src/Admin/AdminController.php:1156
 msgid ""
-"Keep this page open. YSEO is exporting and independently verifying a private "
-"rollback anchor."
+"Keep this page open. YSEO is exporting and independently verifying a private"
+" rollback anchor."
 msgstr ""
-"Залиште цю сторінку відкритою. YSEO експортує та незалежно перевіряє приватну"
-" точку відновлення."
+"Залиште цю сторінку відкритою. YSEO експортує та незалежно перевіряє "
+"приватну точку відновлення."
 
 #: src/Admin/AdminController.php:725
 msgid "Key saved · verify"
@@ -4780,8 +4793,8 @@ msgstr "Редакційна перевірка з урахуванням мов
 #: src/SEO/Redirects/RedirectAdminController.php:179
 msgid ""
 "Language-specific rules are used only when a multilingual request-language "
-"authority proves the current request language. Otherwise YSEO fails closed to"
-" Any language rules."
+"authority proves the current request language. Otherwise YSEO fails closed "
+"to Any language rules."
 msgstr ""
 "Правила для конкретної мови використовуються лише тоді, коли авторитет "
 "визначення мови багатомовного запиту підтверджує мову поточного запиту. "
@@ -4793,16 +4806,17 @@ msgstr "Мови"
 
 #: data/commerce-platforms.php:779
 msgid ""
-"Large marketplace with a separate listings/catalog integration contract; use "
-"its dedicated integration instead of this Google XML URL."
+"Large marketplace with a separate listings/catalog integration contract; use"
+" its dedicated integration instead of this Google XML URL."
 msgstr ""
 "Великий маркетплейс з окремим контрактом інтеграції списків/каталогу; "
-"використовуйте його спеціальну інтеграцію замість цієї Google XML URL-адреси."
+"використовуйте його спеціальну інтеграцію замість цієї Google XML "
+"URL-адреси."
 
 #: data/commerce-platforms.php:328
 msgid ""
-"Large regional marketplace; listing/catalog APIs and integrators are separate"
-" from Google XML."
+"Large regional marketplace; listing/catalog APIs and integrators are "
+"separate from Google XML."
 msgstr ""
 "Великий регіональний маркетплейс; API оголошень/каталогу та інтегратори "
 "відокремлені від Google XML."
@@ -4884,8 +4898,8 @@ msgid ""
 "can override Open Graph and X images."
 msgstr ""
 "Порожні поля заголовка або опису використовують безпечний резервний варіант "
-"WordPress/сайту. Бажане зображення відрізняється від логотипа організації та "
-"favicon; Social може перевизначати зображення Open Graph і X."
+"WordPress/сайту. Бажане зображення відрізняється від логотипа організації та"
+" favicon; Social може перевизначати зображення Open Graph і X."
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:40
 msgid "Legacy plugin folder"
@@ -4925,16 +4939,16 @@ msgid ""
 "Lithuanian comparison channel known to accept Google Merchant / Meta-style "
 "XML feeds."
 msgstr ""
-"Литовський канал порівняння, який, як відомо, приймає XML-фіди у стилі Google"
-" Merchant / Meta."
+"Литовський канал порівняння, який, як відомо, приймає XML-фіди у стилі "
+"Google Merchant / Meta."
 
 #: data/commerce-platforms.php:489
 msgid ""
 "Lithuanian comparison channel with a separate XML schema; dedicated "
 "adapter/plugin remains appropriate."
 msgstr ""
-"Литовський канал порівняння з окремою XML-схемою; спеціальний адаптер/плагін "
-"залишається доречним."
+"Литовський канал порівняння з окремою XML-схемою; спеціальний адаптер/плагін"
+" залишається доречним."
 
 #: src/Admin/SeoEditorController.php:1007
 msgid ""
@@ -5001,12 +5015,12 @@ msgstr "Локальні перевірки відповідей"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:152
 msgid ""
-"Local daily aggregates are retained for up to 180 days. Choose a preset or an"
-" exact date range above; raw visitor logs stay outside this storage model."
+"Local daily aggregates are retained for up to 180 days. Choose a preset or "
+"an exact date range above; raw visitor logs stay outside this storage model."
 msgstr ""
 "Локальні щоденні агрегати зберігаються до 180 днів. Виберіть готовий період "
-"або точний діапазон дат вище; сирі журнали відвідувачів залишаються поза цією"
-" моделлю зберігання."
+"або точний діапазон дат вище; сирі журнали відвідувачів залишаються поза "
+"цією моделлю зберігання."
 
 #: src/Admin/SeoEditorController.php:588
 msgid "Local evidence"
@@ -5030,9 +5044,10 @@ msgid ""
 "because they have a WordPress resource ID. External search query samples "
 "receive a language when an authoritative resource mapping is available."
 msgstr ""
-"Локальні рядки цільових сторінок можуть показувати підтверджену або визначену"
-" мову вмісту, оскільки мають ID ресурсу WordPress. Зовнішні вибірки пошукових"
-" запитів отримують мову, коли доступне авторитетне зіставлення з ресурсом."
+"Локальні рядки цільових сторінок можуть показувати підтверджену або "
+"визначену мову вмісту, оскільки мають ID ресурсу WordPress. Зовнішні вибірки"
+" пошукових запитів отримують мову, коли доступне авторитетне зіставлення з "
+"ресурсом."
 
 #: src/SEO/InternalLinks/InternalLinkAdminController.php:102
 msgid ""
@@ -5044,8 +5059,8 @@ msgstr ""
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:90
 msgid ""
-"Local organic trends first; external search-engine metrics when an authorized"
-" connector is available."
+"Local organic trends first; external search-engine metrics when an "
+"authorized connector is available."
 msgstr ""
 "Спочатку локальні органічні тенденції; зовнішні метрики пошукових систем — "
 "коли доступний авторизований конектор."
@@ -5076,8 +5091,8 @@ msgstr "Schema сімейства LocalBusiness додається через с
 
 #: src/Admin/AdminController.php:864
 msgid ""
-"Locally sampled at most once every five minutes to avoid a database write on "
-"every crawler request."
+"Locally sampled at most once every five minutes to avoid a database write on"
+" every crawler request."
 msgstr ""
 "Локальна вибірка виконується не частіше одного разу на п’ять хвилин, щоб "
 "уникнути запису в базу даних на кожен запит краулера."
@@ -5134,10 +5149,10 @@ msgstr "Низька цінність"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:158
 msgid ""
-"Low-value scanner churn expires automatically. If non-SEO storage crosses the"
-" soft cap, YSEO trims old low-value rows. A separate hard ceiling runs during"
-" live scanner traffic even when WP-Cron is delayed. SEO candidates remain "
-"protected by both guards."
+"Low-value scanner churn expires automatically. If non-SEO storage crosses "
+"the soft cap, YSEO trims old low-value rows. A separate hard ceiling runs "
+"during live scanner traffic even when WP-Cron is delayed. SEO candidates "
+"remain protected by both guards."
 msgstr ""
 "Малоцінний шум сканерів видаляється автоматично. Якщо обсяг не-SEO даних "
 "перевищує м’який ліміт, YSEO очищає старі малоцінні рядки. Окрема жорстка "
@@ -5157,8 +5172,8 @@ msgid ""
 "Machine-readable endpoint and extension-contract inventory for integrations "
 "and deployment checks."
 msgstr ""
-"Машиночитний інвентар кінцевих точок і контрактів розширень для інтеграцій та"
-" перевірок розгортання."
+"Машиночитний інвентар кінцевих точок і контрактів розширень для інтеграцій "
+"та перевірок розгортання."
 
 #: src/Admin/AdminController.php:709
 msgid "Machine-readable foundations · evidence-based signals only"
@@ -5366,8 +5381,8 @@ msgstr "Відповідність метаопису відображенню"
 #: src/Analysis/ContentOptimizationAnalyzer.php:204
 #, python-format
 msgid ""
-"Meta description is %d characters. Google adapts snippet length to the device"
-" and may truncate the displayed text."
+"Meta description is %d characters. Google adapts snippet length to the "
+"device and may truncate the displayed text."
 msgstr ""
 "Метаопис містить %d символів. Google адаптує довжину сніпета до пристрою й "
 "може скорочувати показаний текст."
@@ -5581,23 +5596,23 @@ msgstr "Нативні органічні сигнали посадкових с
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:137
 msgid ""
-"Native organic landing signals above continue to work independently of Google"
-" Site Kit. Connect an authorized provider to add search-engine-side "
+"Native organic landing signals above continue to work independently of "
+"Google Site Kit. Connect an authorized provider to add search-engine-side "
 "impressions, queries, CTR and average position. Site Kit is supported today "
 "as a convenience bridge; the Search Performance architecture is provider-"
 "independent."
 msgstr ""
-"Наведені вище нативні сигнали органічних цільових сторінок працюють незалежно"
-" від Google Site Kit. Підключіть авторизованого провайдера, щоб додати "
-"покази, запити, CTR і середню позицію з боку пошукової системи. Site Kit "
-"сьогодні підтримується як зручний міст; архітектура Search Performance не "
-"залежить від провайдера."
+"Наведені вище нативні сигнали органічних цільових сторінок працюють "
+"незалежно від Google Site Kit. Підключіть авторизованого провайдера, щоб "
+"додати покази, запити, CTR і середню позицію з боку пошукової системи. Site "
+"Kit сьогодні підтримується як зручний міст; архітектура Search Performance "
+"не залежить від провайдера."
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:348
 msgid ""
 "Native search signals start accumulating after this release observes real "
-"organic landing entrances. Historical Search Console evidence remains in its "
-"existing source and the local counter starts from observed traffic."
+"organic landing entrances. Historical Search Console evidence remains in its"
+" existing source and the local counter starts from observed traffic."
 msgstr ""
 "Нативні пошукові сигнали починають накопичуватися після того, як цей реліз "
 "зафіксує реальні органічні входи на цільові сторінки. Історичні дані Search "
@@ -5659,8 +5674,8 @@ msgid ""
 "Add a WordPress Site Icon to strengthen stable square source recognition in "
 "search surfaces."
 msgstr ""
-"Додайте WordPress Site Icon, щоб посилити стабільне розпізнавання джерела за "
-"квадратним зображенням у пошукових поверхнях."
+"Додайте WordPress Site Icon, щоб посилити стабільне розпізнавання джерела за"
+" квадратним зображенням у пошукових поверхнях."
 
 #: src/Admin/AdminController.php:937
 msgid "Yoast migration source ready for detection"
@@ -5691,11 +5706,11 @@ msgstr ""
 
 #: src/Analysis/InclusiveLanguageAnalyzer.php:76
 msgid ""
-"Inclusive-language analysis supports the bundled resource-language lexicons. "
-"This resource language currently reports its unsupported state explicitly."
+"Inclusive-language analysis supports the bundled resource-language lexicons."
+" This resource language currently reports its unsupported state explicitly."
 msgstr ""
-"Аналіз інклюзивної мови підтримує вбудовані лексикони мов ресурсів. Для цієї "
-"мови ресурсу зараз явно повідомляється її непідтримуваний стан."
+"Аналіз інклюзивної мови підтримує вбудовані лексикони мов ресурсів. Для цієї"
+" мови ресурсу зараз явно повідомляється її непідтримуваний стан."
 
 #: src/Discovery/DiscoveryAdminController.php:176
 #: src/Discovery/DiscoveryAdminController.php:177
@@ -5703,9 +5718,9 @@ msgid ""
 "Global channels remain available for this market under their own market "
 "rules. A country-specific channel will appear here when recorded."
 msgstr ""
-"Глобальні канали залишаються доступними для цього ринку за власними ринковими"
-" правилами. Коли буде зафіксовано канал для конкретної країни, він з’явиться "
-"тут."
+"Глобальні канали залишаються доступними для цього ринку за власними "
+"ринковими правилами. Коли буде зафіксовано канал для конкретної країни, він "
+"з’явиться тут."
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:674
 msgid "Daily trend rows will appear when the reporting window returns data."
@@ -5759,12 +5774,12 @@ msgstr ""
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:435
 msgid ""
-"Native local search signals remain active independently. Connect an external "
-"search provider when additional search-engine evidence is useful."
+"Native local search signals remain active independently. Connect an external"
+" search provider when additional search-engine evidence is useful."
 msgstr ""
-"Нативні локальні пошукові сигнали залишаються активними незалежно. Підключіть"
-" зовнішнього пошукового провайдера, коли корисні додаткові докази з боку "
-"пошукової системи."
+"Нативні локальні пошукові сигнали залишаються активними незалежно. "
+"Підключіть зовнішнього пошукового провайдера, коли корисні додаткові докази "
+"з боку пошукової системи."
 
 #: src/Discovery/DiscoveryAdminController.php:181
 msgid "Feed publication events will appear here after the first publication event."
@@ -5772,8 +5787,8 @@ msgstr "Події публікації feed з’являться тут піс
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:434
 msgid ""
-"A direct-question heading is optional. Use one for answer-oriented resources "
-"when it reads naturally."
+"A direct-question heading is optional. Use one for answer-oriented resources"
+" when it reads naturally."
 msgstr ""
 "Заголовок у формі прямого запитання необов’язковий. Використовуйте його для "
 "ресурсів, орієнтованих на відповіді, коли це звучить природно."
@@ -5787,19 +5802,21 @@ msgid ""
 "The bounded local candidate set is clear of high-confidence unused internal "
 "targets."
 msgstr ""
-"Обмежений локальний набір кандидатів має чистий результат щодо невикористаних"
-" внутрішніх цілей високої впевненості."
+"Обмежений локальний набір кандидатів має чистий результат щодо "
+"невикористаних внутрішніх цілей високої впевненості."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:502
 msgid ""
-"Inline content images are optional. Add them where they genuinely improve the"
-" page."
+"Inline content images are optional. Add them where they genuinely improve "
+"the page."
 msgstr ""
 "Вбудовані зображення у вмісті необов’язкові. Додавайте їх там, де вони "
 "справді покращують сторінку."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:316
-msgid "Add internal links where they genuinely help readers navigate related content."
+msgid ""
+"Add internal links where they genuinely help readers navigate related "
+"content."
 msgstr ""
 "Додавайте внутрішні посилання там, де вони справді допомагають читачам "
 "переходити до пов’язаного вмісту."
@@ -5939,8 +5956,8 @@ msgstr "Поточна операція залишається локально�
 
 #: src/Admin/SeoEditorController.php:677
 msgid ""
-"Activation, dashboard load, frontend rendering, sitemap generation, migration"
-" mirror and local content analysis stay local."
+"Activation, dashboard load, frontend rendering, sitemap generation, "
+"migration mirror and local content analysis stay local."
 msgstr ""
 "Активація, завантаження панелі, frontend-рендеринг, генерація sitemap, "
 "дзеркало міграції та локальний аналіз вмісту виконуються локально."
@@ -5979,8 +5996,8 @@ msgid ""
 "Settings-import rollback snapshot ready after the first import snapshot is "
 "created."
 msgstr ""
-"Знімок rollback для імпорту налаштувань буде готовий після створення першого "
-"знімка імпорту."
+"Знімок rollback для імпорту налаштувань буде готовий після створення першого"
+" знімка імпорту."
 
 #: src/Admin/AdminController.php:327 src/Admin/AdminController.php:1784
 msgid "Site-wide AI metadata job ready to start."
@@ -6007,8 +6024,8 @@ msgid ""
 "The conservative local review lexicon found a clear result. Treat this as a "
 "bounded wording check; broader inclusive-language review remains human-led."
 msgstr ""
-"Консервативний локальний лексикон перевірки дав чистий результат. Сприймайте "
-"це як обмежену перевірку формулювань; ширший аналіз інклюзивної мови "
+"Консервативний локальний лексикон перевірки дав чистий результат. Сприймайте"
+" це як обмежену перевірку формулювань; ширший аналіз інклюзивної мови "
 "залишається під контролем людини."
 
 #: src/SEO/NotFound/NotFoundAdminController.php:211
@@ -6146,7 +6163,8 @@ msgstr "У поточному стеку провайдерів міграція
 msgid "Notify IndexNow when public resources materially change"
 msgstr "Сповіщати IndexNow, коли публічні ресурси суттєво змінюються"
 
-#: src/Admin/AdminController.php:718 src/Discovery/DiscoveryAdminController.php:145
+#: src/Admin/AdminController.php:718
+#: src/Discovery/DiscoveryAdminController.php:145
 msgid "OFF"
 msgstr "ВИМК."
 
@@ -6202,14 +6220,14 @@ msgid ""
 "Official Kelkoo documentation supports reusing an existing Google Shopping "
 "feed, ideally as XML."
 msgstr ""
-"Офіційна документація Kelkoo дозволяє повторно використовувати наявний Google"
-" Shopping feed, бажано у форматі XML."
+"Офіційна документація Kelkoo дозволяє повторно використовувати наявний "
+"Google Shopping feed, бажано у форматі XML."
 
 #: data/commerce-platforms.php:105
 msgid "Official developer docs directly support Google Merchant Product XML."
 msgstr ""
-"Офіційна документація для розробників прямо підтримує Google Merchant Product"
-" XML."
+"Офіційна документація для розробників прямо підтримує Google Merchant "
+"Product XML."
 
 #: src/Admin/SeoEditorController.php:641
 msgid "Official source"
@@ -6217,13 +6235,13 @@ msgstr "Офіційне джерело"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:181
 msgid ""
-"Older stored paths are being reclassified in bounded background batches. New "
-"requests already use the current policy. Continue normal operation while the "
-"background pass completes."
+"Older stored paths are being reclassified in bounded background batches. New"
+" requests already use the current policy. Continue normal operation while "
+"the background pass completes."
 msgstr ""
-"Старі збережені шляхи перекласифіковуються обмеженими фоновими пакетами. Нові"
-" запити вже використовують поточну політику. Продовжуйте звичайну роботу, "
-"поки фоновий прохід завершується."
+"Старі збережені шляхи перекласифіковуються обмеженими фоновими пакетами. "
+"Нові запити вже використовують поточну політику. Продовжуйте звичайну "
+"роботу, поки фоновий прохід завершується."
 
 #: src/SEO/NotFound/NotFoundAdminController.php:203
 msgid "Oldest"
@@ -6236,13 +6254,13 @@ msgstr "Найдавніше змінені"
 #: src/Admin/AdminController.php:622
 msgid ""
 "On explicit request, YSEO sends a bounded sample of recent titles/excerpts "
-"plus site identity to Yablonsky AI. It returns up to eight ideas for review; "
-"draft creation and publishing remain editor-controlled."
+"plus site identity to Yablonsky AI. It returns up to eight ideas for review;"
+" draft creation and publishing remain editor-controlled."
 msgstr ""
 "За явним запитом YSEO надсилає до Yablonsky AI обмежену вибірку нещодавніх "
-"заголовків/уривків разом з ідентичністю сайту. Сервіс повертає до восьми ідей"
-" для перевірки; створення чернеток і публікація залишаються під контролем "
-"редактора."
+"заголовків/уривків разом з ідентичністю сайту. Сервіс повертає до восьми "
+"ідей для перевірки; створення чернеток і публікація залишаються під "
+"контролем редактора."
 
 #: src/SEO/Local/LocalSeoController.php:379
 msgid ""
@@ -6264,8 +6282,8 @@ msgstr "Одна модель наміру, адаптери для кожног
 
 #: src/Migration/Diagnostics/MigrationConflictInspector.php:53
 msgid ""
-"One or more bounded migration conflicts have field-level evidence. Review the"
-" listed locators before retrying shadow import."
+"One or more bounded migration conflicts have field-level evidence. Review "
+"the listed locators before retrying shadow import."
 msgstr ""
 "Один або кілька обмежених конфліктів міграції мають докази на рівні полів. "
 "Перегляньте вказані локатори перед повторним shadow import."
@@ -6288,8 +6306,8 @@ msgstr "Налаштовано лише кореневий орієнтацій�
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:511
 msgid ""
-"Only the root llms.txt orientation is configured. Scoped indexes are optional"
-" for larger or strongly segmented sites."
+"Only the root llms.txt orientation is configured. Scoped indexes are "
+"optional for larger or strongly segmented sites."
 msgstr ""
 "Налаштовано лише кореневий llms.txt. Індекси за областями необов’язкові для "
 "більших або чітко сегментованих сайтів."
@@ -6299,8 +6317,8 @@ msgid ""
 "Only visible form values are saved. Clearing a value removes the "
 "corresponding Yablonsky SEO override."
 msgstr ""
-"Зберігаються лише видимі значення форми. Очищення значення видаляє відповідне"
-" перевизначення Yablonsky SEO."
+"Зберігаються лише видимі значення форми. Очищення значення видаляє "
+"відповідне перевизначення Yablonsky SEO."
 
 #: src/Admin/SeoEditorController.php:706
 msgid "Only workspaces returned for this account are available."
@@ -6417,8 +6435,8 @@ msgid ""
 "Open any family to review or override its Open Graph and X defaults. AI "
 "drafts remain unsaved until you review and save this Settings form."
 msgstr ""
-"Відкрийте будь-яку групу, щоб переглянути або змінити її типові Open Graph і "
-"X. AI-чернетки не зберігаються, доки ви не переглянете й не збережете цю "
+"Відкрийте будь-яку групу, щоб переглянути або змінити її типові Open Graph і"
+" X. AI-чернетки не зберігаються, доки ви не переглянете й не збережете цю "
 "форму Settings."
 
 #: src/Admin/AdminController.php:743
@@ -6428,8 +6446,8 @@ msgid ""
 "specific resource."
 msgstr ""
 "Відкрийте будь-який запис, сторінку або товар, щоб переглянути контекст "
-"сутності, підтвердження, посилання на докази, семантику зображень, структуру "
-"та discoverability цього ресурсу."
+"сутності, підтвердження, посилання на докази, семантику зображень, структуру"
+" та discoverability цього ресурсу."
 
 #: src/Admin/SeoEditorController.php:784
 msgid "Open capabilities"
@@ -6481,8 +6499,9 @@ msgstr "Початкове вікно відповіді"
 
 #: src/Admin/AdminController.php:503
 msgid ""
-"Opening clarity, answerable sections, question structure, concise paragraphs,"
-" lists and tables. AEO works primarily inside each piece of content."
+"Opening clarity, answerable sections, question structure, concise "
+"paragraphs, lists and tables. AEO works primarily inside each piece of "
+"content."
 msgstr ""
 "Початкова ясність, секції з відповідями, структура запитань, стислі абзаци, "
 "списки й таблиці. AEO працює насамперед усередині кожного матеріалу."
@@ -6517,8 +6536,8 @@ msgstr "Необов’язково"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:510
 msgid ""
-"Optional Markdown alternates are inactive. HTML remains fully usable; enable "
-"them when you want a dedicated agent-readable representation."
+"Optional Markdown alternates are inactive. HTML remains fully usable; enable"
+" them when you want a dedicated agent-readable representation."
 msgstr ""
 "Необов’язкові Markdown-альтернативи неактивні. HTML залишається повністю "
 "придатним до використання; увімкніть їх, коли потрібне окреме представлення "
@@ -6526,8 +6545,8 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:524
 msgid ""
-"Optional attributes: label for custom link text and class for one additional "
-"CSS class. Selection is completed by the reader on Google; ranking, Top "
+"Optional attributes: label for custom link text and class for one additional"
+" CSS class. Selection is completed by the reader on Google; ranking, Top "
 "Stories inclusion and AI visibility remain under external platform control."
 msgstr ""
 "Необов’язкові атрибути: label для власного тексту посилання та class для "
@@ -6538,8 +6557,8 @@ msgstr ""
 #: src/Admin/SeoEditorController.php:517
 #, python-format
 msgid ""
-"Optional attribution. Supported: %%POSTLINK%%, %%BLOGLINK%%, %%AUTHORLINK%%, "
-"%%BLOGDESCLINK%%."
+"Optional attribution. Supported: %%POSTLINK%%, %%BLOGLINK%%, %%AUTHORLINK%%,"
+" %%BLOGDESCLINK%%."
 msgstr ""
 "Необов’язкова атрибуція. Підтримується: %%POSTLINK%%, %%BLOGLINK%%, "
 "%%AUTHORLINK%%, %%BLOGDESCLINK%%."
@@ -6570,10 +6589,10 @@ msgid ""
 "page from Organization-level MerchantReturnPolicy structured data. Product-"
 "level exceptions and Merchant Center remain separate authorities."
 msgstr ""
-"Необов’язково. Якщо сайт представляє Organization, YSEO може посилатися на цю"
-" сторінку зі структурованих даних MerchantReturnPolicy на рівні Organization."
-" Винятки на рівні товару та Merchant Center залишаються окремими джерелами "
-"правил."
+"Необов’язково. Якщо сайт представляє Organization, YSEO може посилатися на "
+"цю сторінку зі структурованих даних MerchantReturnPolicy на рівні "
+"Organization. Винятки на рівні товару та Merchant Center залишаються "
+"окремими джерелами правил."
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:104
 #: src/Integrations/SiteKit/SearchPerformanceController.php:351
@@ -6582,8 +6601,8 @@ msgstr "Органічні входи"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:102
 msgid ""
-"Organic entrances, search-engine mix and landing-page demand for the selected"
-" period."
+"Organic entrances, search-engine mix and landing-page demand for the "
+"selected period."
 msgstr ""
 "Органічні входи, розподіл за пошуковими системами та попит на landing pages "
 "за вибраний період."
@@ -6697,7 +6716,8 @@ msgid ""
 "Review is explicit; content changes remain editor-controlled."
 msgstr ""
 "Вибрані власником cornerstone-ресурси залишаються без змін щонайменше шість "
-"місяців. Перевірка є явною; зміни вмісту залишаються під контролем редактора."
+"місяців. Перевірка є явною; зміни вмісту залишаються під контролем "
+"редактора."
 
 #: src/Admin/AdminController.php:1121
 msgid "Owner/entity description"
@@ -6807,9 +6827,9 @@ msgid ""
 "Paste a key, save settings, then return here to test the connection. Saving "
 "stays local; remote verification runs only when you test."
 msgstr ""
-"Вставте ключ, збережіть налаштування, а потім поверніться сюди для перевірки "
-"з’єднання. Збереження виконується локально; віддалена перевірка запускається "
-"лише під час тесту."
+"Вставте ключ, збережіть налаштування, а потім поверніться сюди для перевірки"
+" з’єднання. Збереження виконується локально; віддалена перевірка "
+"запускається лише під час тесту."
 
 #: src/SEO/NotFound/NotFoundAdminController.php:82
 #: src/SEO/NotFound/NotFoundAdminController.php:210
@@ -6818,8 +6838,8 @@ msgstr "Шлях"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:511
 msgid ""
-"Path-level llms.txt indexes can guide agents into resolvable site sections in"
-" addition to the root orientation file."
+"Path-level llms.txt indexes can guide agents into resolvable site sections "
+"in addition to the root orientation file."
 msgstr ""
 "Індекси llms.txt на рівні шляху можуть спрямовувати агентів у доступні для "
 "розв’язання розділи сайту на додачу до кореневого орієнтаційного файлу."
@@ -6886,13 +6906,13 @@ msgstr "Особа · Організація · Сервіс · SoftwareApplicat
 msgid ""
 "Person, Service and SoftwareApplication primary entities are optional. Mark "
 "access restricted only when the whole page is genuinely behind a paywall, "
-"meter or subscription; YSEO then emits page-level isAccessibleForFree=false. "
-"Entity data should match visible page content."
+"meter or subscription; YSEO then emits page-level isAccessibleForFree=false."
+" Entity data should match visible page content."
 msgstr ""
 "Основні сутності Person, Service і SoftwareApplication необов’язкові. "
 "Позначайте доступ як обмежений лише коли вся сторінка справді за paywall, "
-"meter або subscription; тоді YSEO виводить isAccessibleForFree=false на рівні"
-" сторінки. Дані сутності мають відповідати видимому вмісту сторінки."
+"meter або subscription; тоді YSEO виводить isAccessibleForFree=false на "
+"рівні сторінки. Дані сутності мають відповідати видимому вмісту сторінки."
 
 #: src/Admin/AdminController.php:236
 msgid "Phase"
@@ -7006,11 +7026,11 @@ msgstr "Портативні налаштування імпортовано. З
 
 #: data/commerce-platforms.php:444
 msgid ""
-"Portuguese comparison/marketplace channel; merchant integration uses its own "
-"contract."
+"Portuguese comparison/marketplace channel; merchant integration uses its own"
+" contract."
 msgstr ""
-"Португальський канал порівняння/marketplace; merchant-інтеграція використовує"
-" власний контракт."
+"Португальський канал порівняння/marketplace; merchant-інтеграція "
+"використовує власний контракт."
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:769
 msgid "Position"
@@ -7079,13 +7099,13 @@ msgstr "Проскановано записів:"
 
 #: src/Admin/AdminController.php:597
 msgid ""
-"Posts, pages and products get a familiar Search Preview plus Search, Answer, "
-"AI, Social, Schema and Advanced workspaces. Search/AEO/GEO readiness uses "
+"Posts, pages and products get a familiar Search Preview plus Search, Answer,"
+" AI, Social, Schema and Advanced workspaces. Search/AEO/GEO readiness uses "
 "local red/amber/green checks with explicit reasons; taxonomies and author "
 "archives retain dedicated SEO controls."
 msgstr ""
-"Записи, сторінки й товари отримують звичний Search Preview та робочі області "
-"Search, Answer, AI, Social, Schema і Advanced. Готовність Search/AEO/GEO "
+"Записи, сторінки й товари отримують звичний Search Preview та робочі області"
+" Search, Answer, AI, Social, Schema і Advanced. Готовність Search/AEO/GEO "
 "використовує локальні червоні/жовті/зелені перевірки з явними причинами; "
 "таксономії й архіви авторів зберігають окремі SEO-контроли."
 
@@ -7106,8 +7126,8 @@ msgid ""
 "Practical display-fit target: 30–60 characters. Google adapts title display "
 "to device width and may truncate the visible text."
 msgstr ""
-"Практична ціль для відповідності відображенню: 30–60 символів. Google адаптує"
-" показ заголовка до ширини пристрою й може скорочувати видимий текст."
+"Практична ціль для відповідності відображенню: 30–60 символів. Google "
+"адаптує показ заголовка до ширини пристрою й може скорочувати видимий текст."
 
 #: src/Admin/SeoEditorController.php:1857
 msgid ""
@@ -7162,8 +7182,8 @@ msgstr "Основне пошукове зображення"
 
 #: src/Admin/AdminController.php:259
 msgid ""
-"Prepare the verified handoff? WordPress.org requires you to deactivate Yoast "
-"SEO manually on the Plugins screen."
+"Prepare the verified handoff? WordPress.org requires you to deactivate Yoast"
+" SEO manually on the Plugins screen."
 msgstr ""
 "Підготувати перевірену передачу? Політика WordPress.org вимагає вручну "
 "деактивувати Yoast SEO на екрані Plugins."
@@ -7200,11 +7220,11 @@ msgstr "Красиві постійні посилання"
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:35
 msgid ""
-"Pretty permalinks provide the expected canonical route surface for production"
-" SEO."
+"Pretty permalinks provide the expected canonical route surface for "
+"production SEO."
 msgstr ""
-"Красиві постійні посилання забезпечують очікувану canonical route surface для"
-" production SEO."
+"Красиві постійні посилання забезпечують очікувану canonical route surface "
+"для production SEO."
 
 #: src/Admin/SeoEditorController.php:488
 msgid "Prevents crawler expansion through feed variants of internal search."
@@ -7246,11 +7266,11 @@ msgstr ""
 
 #: src/Discovery/DiscoveryAdminController.php:159
 msgid ""
-"Price, stock and product changes are queued automatically; this schedule only"
-" catches changes made by importers that bypass normal WooCommerce hooks."
+"Price, stock and product changes are queued automatically; this schedule "
+"only catches changes made by importers that bypass normal WooCommerce hooks."
 msgstr ""
-"Зміни ціни, запасу й товару ставляться в чергу автоматично; цей розклад лише "
-"підхоплює зміни імпортерів, що обходять звичайні WooCommerce hooks."
+"Зміни ціни, запасу й товару ставляться в чергу автоматично; цей розклад лише"
+" підхоплює зміни імпортерів, що обходять звичайні WooCommerce hooks."
 
 #: src/Admin/SeoEditorController.php:1667
 msgid "Primary entity"
@@ -7265,11 +7285,11 @@ msgstr "Лише основна (рекомендовано)"
 #: src/Admin/SeoEditorController.php:1514
 #, python-format
 msgid ""
-"Primary provider billing was unavailable, so YSEO used the enabled alternate "
-"model %s for this draft."
+"Primary provider billing was unavailable, so YSEO used the enabled alternate"
+" model %s for this draft."
 msgstr ""
-"Billing основного провайдера був недоступний, тому YSEO використав увімкнену "
-"альтернативну модель %s для цієї чернетки."
+"Billing основного провайдера був недоступний, тому YSEO використав увімкнену"
+" альтернативну модель %s для цієї чернетки."
 
 #: src/Admin/SeoEditorController.php:1682
 msgid "Primary video URL"
@@ -7277,8 +7297,8 @@ msgstr "Основна URL-адреса відео"
 
 #: src/Admin/AdminController.php:524
 msgid ""
-"Prioritized from local YSEO evidence only. Remote ranking, Search Console and"
-" citation data stay outside this inference."
+"Prioritized from local YSEO evidence only. Remote ranking, Search Console "
+"and citation data stay outside this inference."
 msgstr ""
 "Пріоритет визначається лише за локальними доказами YSEO. Віддалене "
 "ранжування, Search Console та дані цитувань залишаються поза цим висновком."
@@ -7392,9 +7412,9 @@ msgid ""
 "Profiles tune transparent local heuristics only. Content changes, hidden-"
 "answer behavior and ranking/citation outcomes remain outside these profiles."
 msgstr ""
-"Профілі налаштовують лише прозорі локальні евристики. Зміни вмісту, поведінка"
-" прихованих відповідей і результати ранжування/цитування залишаються поза "
-"цими профілями."
+"Профілі налаштовують лише прозорі локальні евристики. Зміни вмісту, "
+"поведінка прихованих відповідей і результати ранжування/цитування "
+"залишаються поза цими профілями."
 
 #: src/Admin/AdminController.php:1794
 msgid "Progress:"
@@ -7406,8 +7426,8 @@ msgid ""
 "Protection maintenance completed; %d expired or pressure-trimmed aggregates "
 "were removed."
 msgstr ""
-"Обслуговування захисту завершено; видалено %d прострочених або обрізаних під "
-"тиском агрегатів."
+"Обслуговування захисту завершено; видалено %d прострочених або обрізаних під"
+" тиском агрегатів."
 
 #: src/Admin/SeoEditorController.php:612
 msgid "Provider-managed / inherit"
@@ -7420,8 +7440,8 @@ msgstr "Належить провайдеру"
 #: src/SEO/NotFound/NotFoundAdminController.php:167
 #, python-format
 msgid ""
-"Provider: %s. Live observations and bounded history can be consumed while IP,"
-" user-agent, referrer and query-string data stay private."
+"Provider: %s. Live observations and bounded history can be consumed while "
+"IP, user-agent, referrer and query-string data stay private."
 msgstr ""
 "Провайдер: %s. Живі спостереження та обмежена історія можуть "
 "використовуватися, тоді як IP, user-agent, referrer і дані query-string "
@@ -7485,12 +7505,12 @@ msgstr "Публічний takeover доступний"
 
 #: src/Admin/AdminController.php:691
 msgid ""
-"Public, read-only SEO projection exposes canonical metadata and the same YSEO"
-" schema graph for decoupled WordPress frontends using direct internal "
+"Public, read-only SEO projection exposes canonical metadata and the same "
+"YSEO schema graph for decoupled WordPress frontends using direct internal "
 "projection instead of self-HTTP rendering."
 msgstr ""
-"Публічна SEO-проєкція лише для читання надає canonical-метадані та той самий "
-"граф схеми YSEO для decoupled WordPress frontend через пряму внутрішню "
+"Публічна SEO-проєкція лише для читання надає canonical-метадані та той самий"
+" граф схеми YSEO для decoupled WordPress frontend через пряму внутрішню "
 "проєкцію замість self-HTTP рендерингу."
 
 #: src/Admin/SeoEditorController.php:648
@@ -7502,8 +7522,8 @@ msgid ""
 "Publish content first; per-resource AEO guidance remains available in the "
 "editor."
 msgstr ""
-"Спочатку опублікуйте вміст; AEO-підказки для ресурсу залишаються доступними в"
-" редакторі."
+"Спочатку опублікуйте вміст; AEO-підказки для ресурсу залишаються доступними "
+"в редакторі."
 
 #: src/Discovery/DiscoveryAdminController.php:137
 msgid ""
@@ -7515,8 +7535,8 @@ msgstr ""
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:88
 msgid ""
-"Publish only intentional search inventory, keep XML lean, and copy or inspect"
-" every live sitemap from one workspace."
+"Publish only intentional search inventory, keep XML lean, and copy or "
+"inspect every live sitemap from one workspace."
 msgstr ""
 "Публікуйте лише навмисний search inventory, тримайте XML компактним і "
 "копіюйте або перевіряйте кожен live sitemap з однієї робочої області."
@@ -7531,8 +7551,8 @@ msgstr "Опубліковані URL"
 
 #: src/Discovery/DiscoveryAdminController.php:142
 msgid ""
-"Published commerce XML validation failed. Regenerate the feed and review the "
-"activity journal."
+"Published commerce XML validation failed. Regenerate the feed and review the"
+" activity journal."
 msgstr ""
 "Перевірка опублікованого commerce XML не пройшла. Перегенеруйте feed і "
 "перегляньте журнал активності."
@@ -7577,11 +7597,13 @@ msgstr "Секції з запитаннями"
 
 #: src/Admin/AdminController.php:644
 msgid ""
-"Question-oriented headings, useful sections and compact list/table structures"
-" make individual facts and procedures easier to retrieve as answers."
+"Question-oriented headings, useful sections and compact list/table "
+"structures make individual facts and procedures easier to retrieve as "
+"answers."
 msgstr ""
 "Заголовки у формі запитань, корисні секції й компактні структури "
-"списків/таблиць полегшують отримання окремих фактів і процедур як відповідей."
+"списків/таблиць полегшують отримання окремих фактів і процедур як "
+"відповідей."
 
 #: src/Admin/AdminController.php:643
 msgid "Questions, sections, lists & tables"
@@ -7636,15 +7658,15 @@ msgstr "ВИКОНУЄТЬСЯ"
 
 #: src/Admin/AdminController.php:899
 msgid ""
-"Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO and SureRank"
-" can expose a verified preserve-only portability surface. YSEO reads "
-"documented or runtime-verified storage, copies values into available YSEO "
+"Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO and "
+"SureRank can expose a verified preserve-only portability surface. YSEO reads"
+" documented or runtime-verified storage, copies values into available YSEO "
 "shadow fields, preserves the source provider and keeps public authority "
-"unchanged. Full automatic takeover activates only after a separate parity and"
-" rollback contract is verified."
+"unchanged. Full automatic takeover activates only after a separate parity "
+"and rollback contract is verified."
 msgstr ""
-"Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO та SureRank "
-"можуть надавати перевірену preserve-only поверхню переносності. YSEO читає "
+"Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO та SureRank"
+" можуть надавати перевірену preserve-only поверхню переносності. YSEO читає "
 "документоване або перевірене під час виконання сховище, копіює значення в "
 "доступні shadow-поля YSEO, зберігає вихідного провайдера та не змінює "
 "публічне керування. Повний автоматичний takeover активується лише після "
@@ -7656,12 +7678,13 @@ msgstr "Повторно активувати Yoast SEO й повернути Ya
 
 #: src/Admin/SeoEditorController.php:775
 msgid ""
-"Read SEO metadata headlessly through public read-only REST, PHP Surfaces and "
-"versioned extension hooks. Public metadata reads use credential-free access."
+"Read SEO metadata headlessly through public read-only REST, PHP Surfaces and"
+" versioned extension hooks. Public metadata reads use credential-free "
+"access."
 msgstr ""
 "Читайте SEO-метадані headless через публічний REST лише для читання, PHP "
-"Surfaces і версійні extension hooks. Публічне читання метаданих використовує "
-"доступ без облікових даних."
+"Surfaces і версійні extension hooks. Публічне читання метаданих використовує"
+" доступ без облікових даних."
 
 #: src/Admin/ContentListSignalsController.php:47
 #: src/Admin/ContentListSignalsController.php:57
@@ -7797,8 +7820,8 @@ msgid ""
 "Redirects public GET/HEAD URLs after removing common UTM and ad-click "
 "identifiers while preserving functional query parameters."
 msgstr ""
-"Перенаправляє публічні GET/HEAD URL після видалення поширених UTM і ad-click "
-"identifiers, зберігаючи функціональні query parameters."
+"Перенаправляє публічні GET/HEAD URL після видалення поширених UTM і ad-click"
+" identifiers, зберігаючи функціональні query parameters."
 
 #: src/Admin/SeoEditorController.php:467
 msgid "Reduce low-value WordPress crawl surfaces"
@@ -7903,8 +7926,8 @@ msgid ""
 "Remove current access-like, technical and probe-like aggregates with up to "
 "two hits while preserving SEO candidates and stronger repeated signals?"
 msgstr ""
-"Видалити поточні access-like, technical та probe-like агрегати з кількістю до"
-" двох hits, зберігши SEO-кандидатів і сильніші повторювані сигнали?"
+"Видалити поточні access-like, technical та probe-like агрегати з кількістю "
+"до двох hits, зберігши SEO-кандидатів і сильніші повторювані сигнали?"
 
 #: src/Admin/SeoEditorController.php:474
 msgid "Remove generator metadata"
@@ -7930,7 +7953,9 @@ msgstr "Видалити shortlink discovery"
 msgid ""
 "Removes WordPress generator output from frontend metadata/feed generator "
 "fields."
-msgstr "Видаляє WordPress generator output із frontend metadata/feed generator fields."
+msgstr ""
+"Видаляє WordPress generator output із frontend metadata/feed generator "
+"fields."
 
 #: src/Admin/SeoEditorController.php:470
 msgid "Removes duplicate ?p= shortlink hints from normal frontend responses."
@@ -7954,16 +7979,16 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:476
 msgid ""
-"Removes the PHP technology disclosure header when the server allows WordPress"
-" to remove it."
+"Removes the PHP technology disclosure header when the server allows "
+"WordPress to remove it."
 msgstr ""
-"Видаляє PHP technology disclosure header, якщо сервер дозволяє WordPress його"
-" прибрати."
+"Видаляє PHP technology disclosure header, якщо сервер дозволяє WordPress "
+"його прибрати."
 
 #: src/Admin/AdminController.php:336
 msgid ""
-"Generate site-wide AI values for existing YSEO Search metadata? Yoast source "
-"data remains unchanged; active YSEO output may change."
+"Generate site-wide AI values for existing YSEO Search metadata? Yoast source"
+" data remains unchanged; active YSEO output may change."
 msgstr ""
 "Згенерувати загальносайтові AI-значення для наявних Search-метаданих YSEO? "
 "Вихідні дані Yoast залишаться без змін; активний вивід YSEO може змінитися."
@@ -8024,8 +8049,8 @@ msgstr "Скидання: %s"
 
 #: src/Visibility/ReadinessAudit.php:168
 msgid ""
-"Resolvable sections can publish their own llms.txt orientation files, and the"
-" most specific scope can describe pages beneath it."
+"Resolvable sections can publish their own llms.txt orientation files, and "
+"the most specific scope can describe pages beneath it."
 msgstr ""
 "Доступні для розв’язання секції можуть публікувати власні орієнтаційні "
 "llms.txt, а найспецифічніша область може описувати сторінки під нею."
@@ -8047,8 +8072,8 @@ msgid ""
 "Resource-level canonical URLs, noindex, nofollow and advanced robots "
 "directives are supported."
 msgstr ""
-"Підтримуються canonical URLs на рівні ресурсу, noindex, nofollow і розширені "
-"robots directives."
+"Підтримуються canonical URLs на рівні ресурсу, noindex, nofollow і розширені"
+" robots directives."
 
 #: src/Admin/AdminController.php:1801
 msgid "Resources failed:"
@@ -8089,8 +8114,8 @@ msgstr "Продовжити portability job"
 
 #: data/commerce-platforms.php:70
 msgid ""
-"Retail catalogs support XML RSS 2.0 / Atom data sources with Google-like core"
-" fields."
+"Retail catalogs support XML RSS 2.0 / Atom data sources with Google-like "
+"core fields."
 msgstr ""
 "Retail-каталоги підтримують джерела даних XML RSS 2.0 / Atom із "
 "Google-подібними основними полями."
@@ -8150,8 +8175,8 @@ msgid ""
 "Returns status, prefabricated head markup and rich JSON metadata for a same-"
 "origin URL that YSEO can resolve directly."
 msgstr ""
-"Повертає статус, готову head markup і насичені JSON metadata для same-origin "
-"URL, який YSEO може визначити безпосередньо."
+"Повертає статус, готову head markup і насичені JSON metadata для same-origin"
+" URL, який YSEO може визначити безпосередньо."
 
 #: src/Integrations/WordPress/AbilitiesController.php:44
 msgid ""
@@ -8245,8 +8270,8 @@ msgid ""
 "Rollback protection is verified. Importing source values into YSEO shadow "
 "storage now. Yoast remains live."
 msgstr ""
-"Rollback protection перевірено. Імпортуємо вихідні значення в shadow storage "
-"YSEO. Yoast залишається live."
+"Rollback protection перевірено. Імпортуємо вихідні значення в shadow storage"
+" YSEO. Yoast залишається live."
 
 #: data/commerce-platforms.php:402
 msgid ""
@@ -8299,8 +8324,8 @@ msgstr "Запуск малого Writer compute canary…"
 
 #: src/Admin/AdminController.php:942
 msgid ""
-"Runs fresh dry-run → verified rollback backup → shadow import. Yoast remains "
-"live. Public takeover requires explicit approval."
+"Runs fresh dry-run → verified rollback backup → shadow import. Yoast remains"
+" live. Public takeover requires explicit approval."
 msgstr ""
 "Виконує свіжий dry-run → перевірений rollback backup → shadow import. Yoast "
 "залишається активним. Публічний takeover потребує явного схвалення."
@@ -8325,7 +8350,8 @@ msgstr "SEO"
 msgid "SEO AEO GEO visibility model"
 msgstr "Модель видимості SEO AEO GEO"
 
-#: src/Admin/AdminController.php:453 src/Admin/ContentListSignalsController.php:142
+#: src/Admin/AdminController.php:453
+#: src/Admin/ContentListSignalsController.php:142
 msgid "SEO Settings"
 msgstr "Налаштування SEO"
 
@@ -8355,13 +8381,13 @@ msgstr "SEO-кандидати"
 
 #: src/SEO/NotFound/NotFoundAdminController.php:148
 msgid ""
-"SEO candidates are work for you. Scanner and infrastructure noise is work for"
-" YSEO and the security layer. Automatic protection stays active independently"
-" of this screen."
+"SEO candidates are work for you. Scanner and infrastructure noise is work "
+"for YSEO and the security layer. Automatic protection stays active "
+"independently of this screen."
 msgstr ""
 "SEO-кандидати — це робота для вас. Шум сканерів та інфраструктури — робота "
-"для YSEO і security layer. Автоматичний захист залишається активним незалежно"
-" від цього екрана."
+"для YSEO і security layer. Автоматичний захист залишається активним "
+"незалежно від цього екрана."
 
 #: src/Admin/AdminController.php:599
 msgid "SEO editor active"
@@ -8531,18 +8557,19 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:463
 msgid ""
-"Saves only local canonical URLs to a deduplicated queue. A later WP-Cron job "
-"sends bounded URL-only batches to the official IndexNow endpoint; opening or "
-"saving Settings remains local."
+"Saves only local canonical URLs to a deduplicated queue. A later WP-Cron job"
+" sends bounded URL-only batches to the official IndexNow endpoint; opening "
+"or saving Settings remains local."
 msgstr ""
-"Зберігає в дедуплікованій черзі лише локальні canonical URL. Пізніше завдання"
-" WP-Cron надсилає обмежені пакети лише URL до офіційного endpoint IndexNow; "
-"відкриття або збереження Settings залишається локальним."
+"Зберігає в дедуплікованій черзі лише локальні canonical URL. Пізніше "
+"завдання WP-Cron надсилає обмежені пакети лише URL до офіційного endpoint "
+"IndexNow; відкриття або збереження Settings залишається локальним."
 
 #: src/Admin/SeoEditorController.php:723
 msgid ""
-"Saving is local. IndexNow runs later only after content changes when enabled;"
-" remote AI requests still require an explicit test or generation action."
+"Saving is local. IndexNow runs later only after content changes when "
+"enabled; remote AI requests still require an explicit test or generation "
+"action."
 msgstr ""
 "Збереження локальне. IndexNow запускається пізніше лише після змін вмісту, "
 "якщо ввімкнено; віддалені AI-запити все одно потребують явного test або "
@@ -8826,12 +8853,12 @@ msgstr "Керування пошуком, архівами, медіа й RSS"
 
 #: src/Admin/AdminController.php:732
 msgid ""
-"Search, user-directed retrieval and training are purpose-separated. Existing "
-"named robots.txt rules take precedence over generated directives."
+"Search, user-directed retrieval and training are purpose-separated. Existing"
+" named robots.txt rules take precedence over generated directives."
 msgstr ""
-"Пошук, кероване користувачем отримання та навчання розділені за призначенням."
-" Наявні іменовані правила robots.txt мають пріоритет над згенерованими "
-"директивами."
+"Пошук, кероване користувачем отримання та навчання розділені за "
+"призначенням. Наявні іменовані правила robots.txt мають пріоритет над "
+"згенерованими директивами."
 
 #: src/SEO/Breadcrumbs/BreadcrumbsController.php:92
 #, python-format
@@ -8891,9 +8918,9 @@ msgstr "Вибрати зображення"
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:165
 msgid ""
-"Select one, several or all resource languages. YSEO inventories the scope in "
-"bounded batches, checkpoints every step and can resume after browser closure,"
-" PHP timeout or a transient provider error."
+"Select one, several or all resource languages. YSEO inventories the scope in"
+" bounded batches, checkpoints every step and can resume after browser "
+"closure, PHP timeout or a transient provider error."
 msgstr ""
 "Виберіть одну, кілька або всі мови ресурсів. YSEO інвентаризує область "
 "обмеженими пакетами, зберігає checkpoint на кожному кроці й може продовжити "
@@ -8995,23 +9022,23 @@ msgstr ""
 #: src/Admin/SeoEditorController.php:564
 #, python-format
 msgid ""
-"Set reusable Open Graph and X defaults for public content types and archives."
-" Per-resource Social fields still win. Template variables such as %%title%%, "
-"%%sitename%% and taxonomy variables use the same local resolver as Search "
-"metadata."
+"Set reusable Open Graph and X defaults for public content types and "
+"archives. Per-resource Social fields still win. Template variables such as "
+"%%title%%, %%sitename%% and taxonomy variables use the same local resolver "
+"as Search metadata."
 msgstr ""
 "Задайте повторно використовувані типові Open Graph і X для публічних типів "
-"вмісту й архівів. Social-поля ресурсу мають пріоритет. Template variables на "
-"кшталт %%title%%, %%sitename%% і taxonomy variables використовують той самий "
-"локальний resolver, що й Search metadata."
+"вмісту й архівів. Social-поля ресурсу мають пріоритет. Template variables на"
+" кшталт %%title%%, %%sitename%% і taxonomy variables використовують той "
+"самий локальний resolver, що й Search metadata."
 
 #: src/Admin/SeoEditorController.php:425
 msgid ""
 "Set the homepage title and description while seeing the resulting search "
 "presentation beside the fields."
 msgstr ""
-"Задайте заголовок і опис головної сторінки, одночасно переглядаючи результат "
-"у пошуку поруч із полями."
+"Задайте заголовок і опис головної сторінки, одночасно переглядаючи результат"
+" у пошуку поруч із полями."
 
 #: src/Admin/SeoEditorController.php:235
 msgid "Settings"
@@ -9054,8 +9081,8 @@ msgid ""
 "Shadow data parity passed. Yoast is still live; public takeover remains a "
 "separate explicit action."
 msgstr ""
-"Parity shadow data пройдено. Yoast усе ще live; публічний takeover лишається "
-"окремою явною дією."
+"Parity shadow data пройдено. Yoast усе ще live; публічний takeover лишається"
+" окремою явною дією."
 
 #: src/Admin/AdminController.php:1877
 msgid "Shadow data parity:"
@@ -9071,8 +9098,8 @@ msgstr "Блокери shadow import:"
 
 #: src/Admin/AdminController.php:1475
 msgid ""
-"Shadow import is locked until the provider adapter is verified, a successful "
-"lossless dry-run exists, and a durable backup/export anchor is ready."
+"Shadow import is locked until the provider adapter is verified, a successful"
+" lossless dry-run exists, and a durable backup/export anchor is ready."
 msgstr ""
 "Shadow import заблоковано, доки adapter провайдера не перевірено, не існує "
 "успішного lossless dry-run і не готовий durable backup/export anchor."
@@ -9123,8 +9150,8 @@ msgstr "Окремий вміст"
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:461
 msgid ""
-"Site Kit Analytics: setup required. Search Console evidence remains available"
-" independently."
+"Site Kit Analytics: setup required. Search Console evidence remains "
+"available independently."
 msgstr ""
 "Site Kit Analytics: потрібне налаштування. Дані Search Console залишаються "
 "доступними незалежно."
@@ -9250,7 +9277,8 @@ msgstr ""
 "Налаштування sitemap збережено. Membership rebuild поставлено в чергу, якщо "
 "це потрібно."
 
-#: src/Admin/AdminController.php:205 src/SEO/Sitemap/SitemapsAdminController.php:30
+#: src/Admin/AdminController.php:205
+#: src/SEO/Sitemap/SitemapsAdminController.php:30
 #: src/SEO/Sitemap/SitemapsAdminController.php:31
 #: src/SEO/Sitemap/SitemapsAdminController.php:88
 msgid "Sitemaps"
@@ -9300,8 +9328,8 @@ msgid ""
 "Source coverage and the private rollback anchor are ready. Shadow import is "
 "the next safe step."
 msgstr ""
-"Покриття джерела й приватна rollback anchor готові. Наступний безпечний крок "
-"— shadow import."
+"Покриття джерела й приватна rollback anchor готові. Наступний безпечний крок"
+" — shadow import."
 
 #: src/Admin/AdminController.php:299
 msgid ""
@@ -9337,8 +9365,8 @@ msgstr ""
 
 #: data/commerce-platforms.php:579
 msgid ""
-"Southeast Asian price-comparison network; merchant feed integration should be"
-" validated."
+"Southeast Asian price-comparison network; merchant feed integration should "
+"be validated."
 msgstr ""
 "Мережа порівняння цін Південно-Східної Азії; merchant feed integration слід "
 "перевірити."
@@ -9395,7 +9423,8 @@ msgstr "Запустити кампанію для всього сайту"
 msgid "State"
 msgstr "Стан"
 
-#: src/Admin/AdminController.php:235 src/Admin/Bulk/BulkSeoEditorController.php:147
+#: src/Admin/AdminController.php:235
+#: src/Admin/Bulk/BulkSeoEditorController.php:147
 #: src/SEO/Redirects/RedirectAdminController.php:178
 #: src/SEO/Redirects/RedirectAdminController.php:204
 msgid "Status"
@@ -9496,7 +9525,9 @@ msgstr "Підтримується: %%archive%%, %%sitename%%, %%sitedesc%%, %%s
 
 #: src/Admin/SeoEditorController.php:508
 #, python-format
-msgid "Supported: %%searchphrase%%, %%sitename%%, %%sitedesc%%, %%sep%% and %%page%%."
+msgid ""
+"Supported: %%searchphrase%%, %%sitename%%, %%sitedesc%%, %%sep%% and "
+"%%page%%."
 msgstr ""
 "Підтримується: %%searchphrase%%, %%sitename%%, %%sitedesc%%, %%sep%% і "
 "%%page%%."
@@ -9506,8 +9537,8 @@ msgid ""
 "Supports scheduled XML RSS / Atom feeds and Google Merchant Center catalog "
 "import."
 msgstr ""
-"Підтримує заплановані XML RSS / Atom feeds та імпорт каталогу Google Merchant"
-" Center."
+"Підтримує заплановані XML RSS / Atom feeds та імпорт каталогу Google "
+"Merchant Center."
 
 #: data/commerce-platforms.php:181
 msgid ""
@@ -9609,8 +9640,9 @@ msgid ""
 "Test the saved key to load the permitted workspace, plan, credits and "
 "selectable models. Model controls stay hidden until verification succeeds."
 msgstr ""
-"Перевірте збережений ключ, щоб завантажити дозволені workspace, plan, credits"
-" і доступні models. Керування моделями приховане до успішної перевірки."
+"Перевірте збережений ключ, щоб завантажити дозволені workspace, plan, "
+"credits і доступні models. Керування моделями приховане до успішної "
+"перевірки."
 
 #: src/Admin/AdminController.php:847
 #: src/SEO/Sitemap/SitemapsAdminController.php:158
@@ -9627,8 +9659,8 @@ msgstr "Текстова модель"
 
 #: src/Admin/SeoEditorController.php:672
 msgid ""
-"The API key authenticates optional paid remote compute. Local SEO, AEO, GEO, "
-"schema and migration features remain available independently."
+"The API key authenticates optional paid remote compute. Local SEO, AEO, GEO,"
+" schema and migration features remain available independently."
 msgstr ""
 "API-ключ автентифікує необов’язкові платні віддалені обчислення. Локальні "
 "SEO, AEO, GEO, schema та migration функції залишаються доступними незалежно."
@@ -9639,32 +9671,32 @@ msgid ""
 "permission model now and will emit a standardized directive when the "
 "interoperable syntax is sufficiently mature."
 msgstr ""
-"Робота IETF AI Preferences ще розвивається. YSEO вже підтримує vendor-neutral"
-" модель дозволів і додасть стандартизовану директиву, коли сумісний синтаксис"
-" стане достатньо зрілим."
+"Робота IETF AI Preferences ще розвивається. YSEO вже підтримує vendor-"
+"neutral модель дозволів і додасть стандартизовану директиву, коли сумісний "
+"синтаксис стане достатньо зрілим."
 
 #: src/Admin/SeoEditorController.php:743
 msgid ""
-"The JSON contains global SEO, AEO, GEO and crawl settings, the native Search "
-"Performance signal toggle, and non-secret AI generation preferences."
+"The JSON contains global SEO, AEO, GEO and crawl settings, the native Search"
+" Performance signal toggle, and non-secret AI generation preferences."
 msgstr ""
 "JSON містить глобальні налаштування SEO, AEO, GEO і crawl, перемикач native "
 "Search Performance signal та несекретні налаштування AI generation."
 
 #: src/Visibility/ReadinessAudit.php:121
 msgid ""
-"The Organization graph can reference the standard return-policy page through "
-"MerchantReturnPolicy. Product-specific exceptions and Merchant Center remain "
-"separate authorities."
+"The Organization graph can reference the standard return-policy page through"
+" MerchantReturnPolicy. Product-specific exceptions and Merchant Center "
+"remain separate authorities."
 msgstr ""
-"Граф Organization може посилатися на стандартну сторінку політики повернення "
-"через MerchantReturnPolicy. Винятки для окремих товарів і Merchant Center "
+"Граф Organization може посилатися на стандартну сторінку політики повернення"
+" через MerchantReturnPolicy. Винятки для окремих товарів і Merchant Center "
 "залишаються окремими authority."
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:148
 msgid ""
-"The URL is mandatory. Last-modified and image discovery are optional machine "
-"data. Output remains pure XML."
+"The URL is mandatory. Last-modified and image discovery are optional machine"
+" data. Output remains pure XML."
 msgstr ""
 "URL є обов’язковим. Дані last-modified та виявлення зображень є "
 "необов’язковими машинними даними. Вивід залишається чистим XML."
@@ -9672,11 +9704,11 @@ msgstr ""
 #: src/Admin/AdminController.php:721
 msgid ""
 "The XML sitemap keeps canonical HTML in <loc>. When enabled, a custom "
-"namespace advertises agent alternates; standard consumers keep normal sitemap"
-" semantics while compatible consumers can also read the extension."
+"namespace advertises agent alternates; standard consumers keep normal "
+"sitemap semantics while compatible consumers can also read the extension."
 msgstr ""
-"XML sitemap зберігає canonical HTML у <loc>. Коли функцію ввімкнено, власний "
-"namespace оголошує агентні альтернативи; стандартні споживачі зберігають "
+"XML sitemap зберігає canonical HTML у <loc>. Коли функцію ввімкнено, власний"
+" namespace оголошує агентні альтернативи; стандартні споживачі зберігають "
 "звичайну семантику sitemap, а сумісні також можуть читати розширення."
 
 #: src/Admin/AdminController.php:550
@@ -9692,8 +9724,8 @@ msgid ""
 "The active profile changes editor heuristics only. A bounded recent-content "
 "sample provides scoped operational evidence for those heuristics."
 msgstr ""
-"Активний профіль змінює лише евристики редактора. Обмежена вибірка недавнього"
-" вмісту надає локалізовані операційні докази для цих евристик."
+"Активний профіль змінює лише евристики редактора. Обмежена вибірка "
+"недавнього вмісту надає локалізовані операційні докази для цих евристик."
 
 #: src/Admin/AdminController.php:748
 msgid ""
@@ -9714,10 +9746,10 @@ msgid ""
 "alternate discoverable from the page, the applicable llms.txt scope and "
 "optionally the XML sitemap agent extension."
 msgstr ""
-"Canonical HTML залишається authority. Коли Agent-readable Markdown увімкнено "
-"і YSEO володіє authority, ресурс також отримує чистий .md alternate, видимий "
-"зі сторінки, відповідного llms.txt scope і, за бажанням, XML sitemap agent "
-"extension."
+"Canonical HTML залишається authority. Коли Agent-readable Markdown увімкнено"
+" і YSEO володіє authority, ресурс також отримує чистий .md alternate, "
+"видимий зі сторінки, відповідного llms.txt scope і, за бажанням, XML sitemap"
+" agent extension."
 
 #: src/Admin/AdminController.php:1101
 msgid ""
@@ -9756,8 +9788,8 @@ msgstr ""
 
 #: src/Admin/AdminController.php:639
 msgid ""
-"The editor checks whether the saved opening gives enough context and whether "
-"a concise summary can be extracted directly from it."
+"The editor checks whether the saved opening gives enough context and whether"
+" a concise summary can be extracted directly from it."
 msgstr ""
 "Редактор перевіряє, чи дає збережений вступ достатній контекст і чи можна "
 "безпосередньо витягти з нього стислий підсумок."
@@ -9769,8 +9801,8 @@ msgid ""
 "Scores are derived locally as readiness guidance."
 msgstr ""
 "Редактор зберігає знайомий шаблон ключової фрази, заголовка, опису, preview "
-"та traffic-light, водночас розділяючи готовність Search, Answer і AI. Оцінки "
-"обчислюються локально як орієнтир готовності."
+"та traffic-light, водночас розділяючи готовність Search, Answer і AI. Оцінки"
+" обчислюються локально як орієнтир готовності."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:512
 msgid ""
@@ -9793,8 +9825,8 @@ msgid ""
 "The first meaningful paragraph contains about %1$d words under the %2$s AEO "
 "guidance profile."
 msgstr ""
-"Перший змістовний абзац містить приблизно %1$d слів за профілем рекомендацій "
-"AEO %2$s."
+"Перший змістовний абзац містить приблизно %1$d слів за профілем рекомендацій"
+" AEO %2$s."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:227
 msgid "The focus keyphrase appears early in the content."
@@ -9806,11 +9838,11 @@ msgstr "Focus keyphrase з’являється на початку rendered SEO
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:176
 msgid ""
-"The focus keyphrase appears in the SEO title, but moving it earlier may make "
-"the topic clearer to searchers."
+"The focus keyphrase appears in the SEO title, but moving it earlier may make"
+" the topic clearer to searchers."
 msgstr ""
-"Focus keyphrase є в SEO title, але якщо перенести її ближче до початку, тема "
-"може бути зрозумілішою для користувачів пошуку."
+"Focus keyphrase є в SEO title, але якщо перенести її ближче до початку, тема"
+" може бути зрозумілішою для користувачів пошуку."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:170
 msgid ""
@@ -9822,8 +9854,8 @@ msgstr ""
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:218
 msgid ""
-"The focus keyphrase appears multiple times in the meta description. Keep the "
-"snippet natural and avoid repetition."
+"The focus keyphrase appears multiple times in the meta description. Keep the"
+" snippet natural and avoid repetition."
 msgstr ""
 "Focus keyphrase кілька разів з’являється в meta description. Зберігайте "
 "природний snippet і уникайте повторів."
@@ -9852,8 +9884,8 @@ msgstr "Focus topic чітко зазначена в першому змісто
 #: src/Admin/AdminController.php:617
 msgid ""
 "The key is stored. Verification is pending for account, workspace and model "
-"capabilities. Open SEO Settings and run Test / refresh connection before bulk"
-" generation."
+"capabilities. Open SEO Settings and run Test / refresh connection before "
+"bulk generation."
 msgstr ""
 "Ключ збережено. Очікується перевірка облікового запису, workspace і "
 "можливостей моделей. Відкрийте SEO Settings і запустіть Test / refresh "
@@ -9886,8 +9918,8 @@ msgstr ""
 
 #: src/Admin/AdminController.php:1309
 msgid ""
-"The migration workspace is collecting or validating the gates required before"
-" any shadow import."
+"The migration workspace is collecting or validating the gates required "
+"before any shadow import."
 msgstr ""
 "Migration workspace збирає або перевіряє gates, потрібні перед будь-яким "
 "shadow import."
@@ -9899,8 +9931,8 @@ msgid ""
 "delivery."
 msgstr ""
 "Останній IndexNow batch був відхилений remote endpoint. Нові зміни все ще "
-"можуть ставати в queue; перевірте збережений status, перш ніж покладатися на "
-"push delivery."
+"можуть ставати в queue; перевірте збережений status, перш ніж покладатися на"
+" push delivery."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:227
 msgid ""
@@ -9919,31 +9951,34 @@ msgid "The operation stopped safely. Public SEO output remains unchanged."
 msgstr "Операцію безпечно зупинено. Публічний SEO-вивід залишається без змін."
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:37
-msgid "The packaged SHA256 manifest should be present for support/release provenance."
+msgid ""
+"The packaged SHA256 manifest should be present for support/release "
+"provenance."
 msgstr "Packaged SHA256 manifest має бути присутнім для support/release provenance."
 
 #: src/Admin/SeoEditorController.php:1069
 msgid ""
 "The preview uses your explicit title/description when present and safe "
 "WordPress fallbacks otherwise. The focus keyphrase guides analysis while "
-"output follows current SEO metadata standards. Content-body checks follow the"
-" current editor draft and confirm again after Update."
+"output follows current SEO metadata standards. Content-body checks follow "
+"the current editor draft and confirm again after Update."
 msgstr ""
 "Preview використовує ваш явний заголовок/опис, коли вони задані, а інакше — "
-"безпечні резервні значення WordPress. Фокусна ключова фраза спрямовує аналіз,"
-" тоді як вивід відповідає поточним стандартам SEO-метаданих. Перевірки тіла "
-"вмісту слідують поточній чернетці редактора й підтверджуються знову після "
-"Update."
+"безпечні резервні значення WordPress. Фокусна ключова фраза спрямовує "
+"аналіз, тоді як вивід відповідає поточним стандартам SEO-метаданих. "
+"Перевірки тіла вмісту слідують поточній чернетці редактора й підтверджуються"
+" знову після Update."
 
 #: src/Admin/AdminController.php:919
 msgid ""
 "The previous stopped run is preserved for diagnosis. Start the safe "
 "preparation again; YSEO will run a fresh dry-run, seal a fresh rollback "
-"backup and retry shadow import while preserving current public SEO authority."
+"backup and retry shadow import while preserving current public SEO "
+"authority."
 msgstr ""
 "Попередній зупинений запуск збережено для діагностики. Запустіть безпечну "
-"підготовку знову; YSEO виконає новий dry-run, зафіксує новий rollback backup "
-"і повторить shadow import, зберігаючи поточне публічне SEO-керування."
+"підготовку знову; YSEO виконає новий dry-run, зафіксує новий rollback backup"
+" і повторить shadow import, зберігаючи поточне публічне SEO-керування."
 
 #: src/Admin/SeoEditorController.php:1959
 msgid ""
@@ -10001,8 +10036,8 @@ msgid ""
 "Consider aligning the resource URL with the focus keyphrase when the "
 "editorial benefit justifies the redirect."
 msgstr ""
-"Розгляньте узгодження URL ресурсу з фокусною ключовою фразою, коли редакційна"
-" користь виправдовує переспрямування."
+"Розгляньте узгодження URL ресурсу з фокусною ключовою фразою, коли "
+"редакційна користь виправдовує переспрямування."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:465
 msgid "The resource is eligible for normal search discovery."
@@ -10043,8 +10078,8 @@ msgid ""
 "The portability job stopped because the source provider became inactive. "
 "Public authority remains unchanged."
 msgstr ""
-"Завдання переносності зупинено, оскільки вихідний провайдер став неактивним. "
-"Публічне керування залишається без змін."
+"Завдання переносності зупинено, оскільки вихідний провайдер став неактивним."
+" Публічне керування залишається без змін."
 
 #: src/Admin/AdminController.php:1244
 msgid ""
@@ -10072,17 +10107,17 @@ msgstr ""
 
 #: src/Visibility/ReadinessAudit.php:82
 msgid ""
-"The static front page includes the local YSEO Preferred Sources link helper. "
-"Selection remains a user decision in Google."
+"The static front page includes the local YSEO Preferred Sources link helper."
+" Selection remains a user decision in Google."
 msgstr ""
-"Static front page містить локальний helper посилання YSEO Preferred Sources. "
-"Вибір у Google залишається рішенням користувача."
+"Static front page містить локальний helper посилання YSEO Preferred Sources."
+" Вибір у Google залишається рішенням користувача."
 
 #: src/Migration/Diagnostics/MigrationConflictInspector.php:50
 msgid ""
-"The stopped 2.70.0 import matches the partial-global-shadow merge regression "
-"fixed in 2.70.1. Existing mirrored global keys match Yoast; only additional "
-"verified keys were missing."
+"The stopped 2.70.0 import matches the partial-global-shadow merge regression"
+" fixed in 2.70.1. Existing mirrored global keys match Yoast; only additional"
+" verified keys were missing."
 msgstr ""
 "Зупинений import 2.70.0 відповідає регресії partial-global-shadow merge, "
 "виправленій у 2.70.1. Наявні mirrored global keys збігаються з Yoast; "
@@ -10090,13 +10125,13 @@ msgstr ""
 
 #: src/Admin/AdminController.php:854
 msgid ""
-"The test stores only bounded HTTP evidence: status, MIME type, YSEO transport"
-" marker, XML body shape and known cache headers. The sitemap body stays "
-"outside stored evidence."
+"The test stores only bounded HTTP evidence: status, MIME type, YSEO "
+"transport marker, XML body shape and known cache headers. The sitemap body "
+"stays outside stored evidence."
 msgstr ""
 "Тест зберігає лише обмежені HTTP-докази: статус, MIME type, транспортний "
-"маркер YSEO, форму XML body та відомі cache headers. Тіло sitemap залишається"
-" поза збереженими доказами."
+"маркер YSEO, форму XML body та відомі cache headers. Тіло sitemap "
+"залишається поза збереженими доказами."
 
 #: src/Admin/SeoEditorController.php:782
 msgid ""
@@ -10122,8 +10157,8 @@ msgid ""
 "signal and shows its status here so Search, Social and Schema remain "
 "consistent."
 msgstr ""
-"Ці поля представляють різні сигнали. YSEO зберігає одного відповідального для"
-" кожного сигналу й показує його статус тут, щоб Search, Social і Schema "
+"Ці поля представляють різні сигнали. YSEO зберігає одного відповідального "
+"для кожного сигналу й показує його статус тут, щоб Search, Social і Schema "
 "залишалися узгодженими."
 
 #: src/Admin/AdminController.php:801
@@ -10138,8 +10173,8 @@ msgstr ""
 
 #: src/Admin/AdminController.php:710
 msgid ""
-"These checks report local configuration and Yablonsky SEO contract evidence. "
-"Rankings, citations, crawler visits and remote index coverage require "
+"These checks report local configuration and Yablonsky SEO contract evidence."
+" Rankings, citations, crawler visits and remote index coverage require "
 "external evidence."
 msgstr ""
 "Ці перевірки повідомляють про локальну конфігурацію та контрактні докази "
@@ -10150,8 +10185,8 @@ msgstr ""
 msgid ""
 "These controls reduce duplicate or unused WordPress surfaces. They start in "
 "Standby. Keep every feed, REST or discovery surface that real users or "
-"integrations depend on; ranking outcomes remain determined by external search"
-" systems."
+"integrations depend on; ranking outcomes remain determined by external "
+"search systems."
 msgstr ""
 "Ці елементи керування зменшують дубльовані або невикористані поверхні "
 "WordPress. Вони стартують у Standby. Зберігайте кожен feed, REST або "
@@ -10163,8 +10198,8 @@ msgid ""
 "These preferences affect only explicit Yablonsky AI generation. Local SEO, "
 "AEO and GEO analysis remains unchanged."
 msgstr ""
-"Ці preferences впливають лише на explicit Yablonsky AI generation. Local SEO,"
-" AEO і GEO analysis не змінюється."
+"Ці preferences впливають лише на explicit Yablonsky AI generation. Local "
+"SEO, AEO і GEO analysis не змінюється."
 
 #: src/Discovery/DiscoverySettings.php:247
 msgid ""
@@ -10179,9 +10214,9 @@ msgid ""
 "This catalog is large enough that cache/origin delivery matters. Yablonsky "
 "Performance can add acceleration, while Commerce Feeds works independently."
 msgstr ""
-"Цей каталог достатньо великий, щоб доставка через cache/origin мала значення."
-" Yablonsky Performance може додати прискорення, тоді як Commerce Feeds працює"
-" незалежно."
+"Цей каталог достатньо великий, щоб доставка через cache/origin мала "
+"значення. Yablonsky Performance може додати прискорення, тоді як Commerce "
+"Feeds працює незалежно."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:341
 msgid ""
@@ -10206,45 +10241,45 @@ msgstr "Цей feed навмисно вимкнено."
 #: src/SEO/NotFound/NotFoundAdminController.php:193
 msgid ""
 "This is YSEO’s local deterministic path triage policy for SEO, access-like, "
-"technical and probe-like 404s. The historical inventory is current and every "
-"new 404 is classified immediately when recorded. Security verdicts remain "
+"technical and probe-like 404s. The historical inventory is current and every"
+" new 404 is classified immediately when recorded. Security verdicts remain "
 "with the security layer."
 msgstr ""
 "Це локальна детермінована політика YSEO для triage шляхів SEO, access-like, "
-"technical і probe-like 404. Історичний інвентар актуальний, а кожен новий 404"
-" класифікується одразу під час запису. Security verdicts залишаються за "
+"technical і probe-like 404. Історичний інвентар актуальний, а кожен новий "
+"404 класифікується одразу під час запису. Security verdicts залишаються за "
 "security layer."
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:368
 msgid ""
-"This is a coarse referrer-engine breakdown of local organic entrances. Query "
-"and user-profile analytics remain outside this local view."
+"This is a coarse referrer-engine breakdown of local organic entrances. Query"
+" and user-profile analytics remain outside this local view."
 msgstr ""
-"Це грубий розподіл локальних органічних входів за referrer engine. Аналітика "
-"запитів і профілів користувачів залишається поза цим локальним "
+"Це грубий розподіл локальних органічних входів за referrer engine. Аналітика"
+" запитів і профілів користувачів залишається поза цим локальним "
 "представленням."
 
 #: src/Admin/AdminController.php:1006
 msgid ""
 "This local operational audit reports local readiness evidence. The "
 "downloadable JSON contains bounded diagnostics while sensitive API keys, "
-"content bodies, email addresses, raw SEO values and database credentials stay"
-" out of the export."
+"content bodies, email addresses, raw SEO values and database credentials "
+"stay out of the export."
 msgstr ""
 "Цей локальний операційний аудит повідомляє локальні докази готовності. "
-"Завантажуваний JSON містить обмежену діагностику, тоді як чутливі API-ключі, "
-"тіла вмісту, email-адреси, сирі SEO-значення та облікові дані бази "
+"Завантажуваний JSON містить обмежену діагностику, тоді як чутливі API-ключі,"
+" тіла вмісту, email-адреси, сирі SEO-значення та облікові дані бази "
 "залишаються поза експортом."
 
 #: src/Admin/AdminController.php:891
 msgid ""
-"This is intentionally separate from takeover evidence. It copies exact Yoast "
-"values only into empty YSEO shadow fields in bounded batches, preserves "
+"This is intentionally separate from takeover evidence. It copies exact Yoast"
+" values only into empty YSEO shadow fields in bounded batches, preserves "
 "existing YSEO edits and Yoast source data, and keeps public authority "
 "unchanged. Use it to compare both editors long before takeover."
 msgstr ""
-"Це навмисно відокремлено від доказів takeover. Функція копіює точні значення "
-"Yoast лише в порожні shadow-поля YSEO обмеженими пакетами, зберігає наявні "
+"Це навмисно відокремлено від доказів takeover. Функція копіює точні значення"
+" Yoast лише в порожні shadow-поля YSEO обмеженими пакетами, зберігає наявні "
 "редагування YSEO та вихідні дані Yoast і не змінює публічне керування. "
 "Використовуйте її для порівняння обох редакторів задовго до takeover."
 
@@ -10262,8 +10297,8 @@ msgid ""
 "consistent global keys individually. Use Prepare verified shadow import to "
 "rerun the safe proof chain."
 msgstr ""
-"Це whole-option comparison bug 2.70.0. У 2.70.1 source-consistent global keys"
-" об’єднуються окремо. Використайте Prepare verified shadow import, щоб "
+"Це whole-option comparison bug 2.70.0. У 2.70.1 source-consistent global "
+"keys об’єднуються окремо. Використайте Prepare verified shadow import, щоб "
 "повторити safe proof chain."
 
 #: src/Admin/SeoEditorController.php:1090
@@ -10285,19 +10320,19 @@ msgstr "Ця сторінка оголошує primary entity."
 #: src/Admin/SeoEditorController.php:1025
 msgid ""
 "This proposal was staged while source authority was protected. Loading it "
-"changes only the open form; nothing is saved until you review and Update the "
-"post."
+"changes only the open form; nothing is saved until you review and Update the"
+" post."
 msgstr ""
 "Цю proposal підготовлено, поки source authority була захищена. Завантаження "
-"змінює лише відкриту форму; нічого не зберігається, доки ви не переглянете й "
-"не натиснете Update."
+"змінює лише відкриту форму; нічого не зберігається, доки ви не переглянете й"
+" не натиснете Update."
 
 #: src/Visibility/ReadinessAudit.php:213
 msgid ""
-"This request shows Cloudflare edge evidence while local intent allows Search "
-"and disallows Training. Verify Cloudflare uses Disallow AI Training rather "
-"than Training=Block or Block on pages with ads, because those modes can also "
-"block mixed-use Googlebot, Bingbot and Applebot search crawling."
+"This request shows Cloudflare edge evidence while local intent allows Search"
+" and disallows Training. Verify Cloudflare uses Disallow AI Training rather "
+"than Training=Block or Block on pages with ads, because those modes can also"
+" block mixed-use Googlebot, Bingbot and Applebot search crawling."
 msgstr ""
 "Цей request показує Cloudflare edge evidence, тоді як local intent дозволяє "
 "Search і забороняє Training. Переконайтеся, що Cloudflare використовує "
@@ -10332,12 +10367,13 @@ msgstr "Ця родина соціальних шаблонів виведена
 
 #: src/Admin/AdminController.php:901
 msgid ""
-"This surface activates only when a supported competing provider is detected. "
-"Only verified explicit source storage is eligible for preserve-only "
+"This surface activates only when a supported competing provider is detected."
+" Only verified explicit source storage is eligible for preserve-only "
 "portability."
 msgstr ""
-"Ця surface активується лише коли виявлено підтримуваного competing provider. "
-"Для preserve-only portability придатне лише verified explicit source storage."
+"Ця surface активується лише коли виявлено підтримуваного competing provider."
+" Для preserve-only portability придатне лише verified explicit source "
+"storage."
 
 #: src/Admin/AdminController.php:450
 msgid ""
@@ -10350,18 +10386,18 @@ msgstr ""
 #: src/Admin/SeoEditorController.php:452
 msgid ""
 "Three separate sources serve different jobs: the preferred page image can "
-"influence search thumbnails, the Site Icon supplies favicon identity, and the"
-" Organization logo represents the publisher/entity."
+"influence search thumbnails, the Site Icon supplies favicon identity, and "
+"the Organization logo represents the publisher/entity."
 msgstr ""
-"Три окремі sources виконують різні задачі: preferred page image може впливати"
-" на search thumbnails, Site Icon надає favicon identity, а Organization logo "
-"представляє publisher/entity."
+"Три окремі sources виконують різні задачі: preferred page image може "
+"впливати на search thumbnails, Site Icon надає favicon identity, а "
+"Organization logo представляє publisher/entity."
 
 #: src/Admin/SeoEditorController.php:996
 msgid ""
-"Three working layers in one familiar editor: SEO for search presentation, AEO"
-" for answer extraction, and GEO for AI understanding and retrieval. Scores "
-"are transparent local readiness heuristics."
+"Three working layers in one familiar editor: SEO for search presentation, "
+"AEO for answer extraction, and GEO for AI understanding and retrieval. "
+"Scores are transparent local readiness heuristics."
 msgstr ""
 "Три робочі рівні в одному знайомому редакторі: SEO для пошукового "
 "представлення, AEO для вилучення відповідей і GEO для AI-розуміння та "
@@ -10381,8 +10417,8 @@ msgstr "Заголовки й описи"
 
 #: src/Admin/AdminController.php:497
 msgid ""
-"Titles, descriptions, canonical URLs, robots, social/search images, redirects"
-" and sitemaps. This is the classic search layer users already know."
+"Titles, descriptions, canonical URLs, robots, social/search images, "
+"redirects and sitemaps. This is the classic search layer users already know."
 msgstr ""
 "Заголовки, описи, canonical URLs, robots, social/search images, redirects і "
 "sitemaps. Це класичний search layer, який користувачі вже знають."
@@ -10444,8 +10480,8 @@ msgstr "Evidence transition words"
 
 #: src/Admin/SeoEditorController.php:407
 msgid ""
-"Translation coverage is release evidence. Yablonsky Multilingual remains the "
-"language and URL authority for public content."
+"Translation coverage is release evidence. Yablonsky Multilingual remains the"
+" language and URL authority for public content."
 msgstr ""
 "Покриття перекладів є доказом релізу. Yablonsky Multilingual залишається "
 "мовним і URL authority для публічного вмісту."
@@ -10560,8 +10596,8 @@ msgid ""
 "Up to 100 selected rows. Redirect/410 is limited to SEO candidates; non-SEO "
 "evidence can only be dismissed."
 msgstr ""
-"До 100 selected rows. Redirect/410 обмежено SEO candidates; non-SEO evidence "
-"можна лише dismiss."
+"До 100 selected rows. Redirect/410 обмежено SEO candidates; non-SEO evidence"
+" можна лише dismiss."
 
 #: src/Admin/Bulk/BulkSeoEditorController.php:186
 msgid "Update policy"
@@ -10591,15 +10627,16 @@ msgstr "Використовуйте AI в editors або bounded jobs."
 
 #: src/Admin/AdminController.php:614
 msgid ""
-"Use Bulk SEO Editor for every site-wide AI metadata campaign. That workspace "
-"makes the resource-language scope explicit, supports one/several/all "
-"languages, shows durable progress with elapsed time and ETA, and can pause or"
-" resume after browser closure, PHP timeout or a transient provider error."
+"Use Bulk SEO Editor for every site-wide AI metadata campaign. That workspace"
+" makes the resource-language scope explicit, supports one/several/all "
+"languages, shows durable progress with elapsed time and ETA, and can pause "
+"or resume after browser closure, PHP timeout or a transient provider error."
 msgstr ""
-"Для кожної site-wide AI metadata campaign використовуйте Bulk SEO Editor. Там"
-" явно задається resource-language scope, підтримуються одна/кілька/всі мови, "
-"показується durable progress з elapsed time та ETA, а job можна pause/resume "
-"після закриття браузера, PHP timeout або transient provider error."
+"Для кожної site-wide AI metadata campaign використовуйте Bulk SEO Editor. "
+"Там явно задається resource-language scope, підтримуються одна/кілька/всі "
+"мови, показується durable progress з elapsed time та ETA, а job можна "
+"pause/resume після закриття браузера, PHP timeout або transient provider "
+"error."
 
 #: src/Admin/SeoEditorController.php:462
 msgid ""
@@ -10644,8 +10681,8 @@ msgid ""
 "Use when your frontend operates independently of WordPress oEmbed discovery "
 "and host JavaScript."
 msgstr ""
-"Використовуйте, коли frontend працює незалежно від WordPress oEmbed discovery"
-" та host JavaScript."
+"Використовуйте, коли frontend працює незалежно від WordPress oEmbed "
+"discovery та host JavaScript."
 
 #: src/SEO/NotFound/NotFoundAdminController.php:187
 msgid ""
@@ -10666,8 +10703,8 @@ msgstr "Використовуйте shortcode там, де invitation доре�
 
 #: src/Admin/SeoEditorController.php:780
 msgid ""
-"Use typed resources for homepage, posts page, posts/products, terms, authors "
-"and post-type archives with explicit resource identity."
+"Use typed resources for homepage, posts page, posts/products, terms, authors"
+" and post-type archives with explicit resource identity."
 msgstr ""
 "Використовуйте typed resources для homepage, posts page, записів/товарів, "
 "термінів, авторів та архівів типів записів із явною ідентичністю ресурсу."
@@ -10680,8 +10717,8 @@ msgstr ""
 
 #: src/Admin/SeoEditorController.php:709
 msgid ""
-"Used for content planning, summaries and optimization guidance. Auto uses the"
-" workspace Writer model."
+"Used for content planning, summaries and optimization guidance. Auto uses "
+"the workspace Writer model."
 msgstr ""
 "Використовується для content planning, summaries та optimization guidance. "
 "Auto використовує workspace Writer model."
@@ -10702,8 +10739,9 @@ msgid ""
 "assistance."
 msgstr ""
 "Використовується лише для keyphrases, SEO titles, meta descriptions і site-"
-"setup drafts. Оберіть тут меншу capable model, щоб зменшити routine metadata "
-"compute cost, зберігши сильнішу модель для planning та long-form assistance."
+"setup drafts. Оберіть тут меншу capable model, щоб зменшити routine metadata"
+" compute cost, зберігши сильнішу модель для planning та long-form "
+"assistance."
 
 #: src/Admin/SeoEditorController.php:552
 msgid "Used when a public resource relies on the fallback social image."
@@ -10749,9 +10787,9 @@ msgid ""
 "alternate and covering llms.txt. Standard sitemap loc URLs stay canonical "
 "HTML."
 msgstr ""
-"Використовує namespaced sitemap extension, щоб прив’язати кожну canonical URL"
-" до її .md alternate і відповідного llms.txt. Стандартні sitemap loc URLs "
-"залишаються canonical HTML."
+"Використовує namespaced sitemap extension, щоб прив’язати кожну canonical "
+"URL до її .md alternate і відповідного llms.txt. Стандартні sitemap loc URLs"
+" залишаються canonical HTML."
 
 #: src/Admin/SeoEditorController.php:455
 msgid "Using the native WordPress Site Icon."
@@ -10778,7 +10816,9 @@ msgid ""
 msgstr "Завершіть структуру варіативного товару відмінними атрибутами варіацій."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:411
-msgid "Variation count and differentiating attributes are available from WooCommerce."
+msgid ""
+"Variation count and differentiating attributes are available from "
+"WooCommerce."
 msgstr "Variation count і differentiating attributes доступні з WooCommerce."
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:411
@@ -10811,11 +10851,11 @@ msgstr "Перевірений cutover завершено"
 #: src/Admin/AdminController.php:1296
 msgid ""
 "Verified explicit source fields can be mirrored preserve-only while the "
-"current provider remains public authority. Automatic takeover activates only "
-"after a full parity and rollback contract."
+"current provider remains public authority. Automatic takeover activates only"
+" after a full parity and rollback contract."
 msgstr ""
-"Перевірені явні поля джерела можна дзеркалювати в режимі preserve-only, поки "
-"поточний провайдер залишається публічним authority. Автоматичний takeover "
+"Перевірені явні поля джерела можна дзеркалювати в режимі preserve-only, поки"
+" поточний провайдер залишається публічним authority. Автоматичний takeover "
 "активується лише після повного контракту parity та rollback."
 
 #: src/Admin/AdminController.php:256
@@ -10864,10 +10904,10 @@ msgstr "Video & News SEO"
 
 #: src/Admin/SeoEditorController.php:1128
 msgid ""
-"Video SEO emits VideoObject and a dedicated video sitemap only when a usable "
-"video and thumbnail are available. News SEO includes only explicitly enabled,"
-" recent public posts with a proven resource language in the Google News "
-"sitemap."
+"Video SEO emits VideoObject and a dedicated video sitemap only when a usable"
+" video and thumbnail are available. News SEO includes only explicitly "
+"enabled, recent public posts with a proven resource language in the Google "
+"News sitemap."
 msgstr ""
 "Video SEO генерує VideoObject і dedicated video sitemap лише коли доступні "
 "usable video та thumbnail. News SEO включає до Google News sitemap лише "
@@ -10936,18 +10976,18 @@ msgid ""
 "content can add Article, Service or SoftwareApplication entities."
 msgstr ""
 "WebSite і WebPage генеруються, коли Yablonsky SEO володіє public authority. "
-"Owner identity може містити description, external sameAs і Person expertise; "
-"content може додавати Article, Service або SoftwareApplication entities."
+"Owner identity може містити description, external sameAs і Person expertise;"
+" content може додавати Article, Service або SoftwareApplication entities."
 
 #: src/Admin/SeoEditorController.php:1745
 msgid ""
-"Weighted readiness is %1$d/100, but the displayed score is capped at %2$d/100"
-" until the critical prerequisite below is fixed. The cap represents a "
-"readiness gate across prerequisites."
+"Weighted readiness is %1$d/100, but the displayed score is capped at "
+"%2$d/100 until the critical prerequisite below is fixed. The cap represents "
+"a readiness gate across prerequisites."
 msgstr ""
-"Зважена готовність становить %1$d/100, але показана оцінка обмежена %2$d/100,"
-" доки не виправлено критичну передумову нижче. Це обмеження відображає "
-"readiness gate для передумов."
+"Зважена готовність становить %1$d/100, але показана оцінка обмежена "
+"%2$d/100, доки не виправлено критичну передумову нижче. Це обмеження "
+"відображає readiness gate для передумов."
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:127
 msgid "What belongs in the sitemap?"
@@ -10968,14 +11008,14 @@ msgstr ""
 #: src/Admin/AdminController.php:808
 msgid ""
 "When Yablonsky SEO owns authority, membership is materialized locally and "
-"updated on content/meta events. In Shadow mode background sitemap indexing is"
-" paused. Old ready-state buckets stay cold; only affected buckets and the "
+"updated on content/meta events. In Shadow mode background sitemap indexing "
+"is paused. Old ready-state buckets stay cold; only affected buckets and the "
 "root manifest are invalidated."
 msgstr ""
-"Коли Yablonsky SEO володіє authority, membership матеріалізується локально й "
-"оновлюється на content/meta events. У Shadow mode background sitemap indexing"
-" призупинено. Старі ready-state buckets лишаються cold; invalidated лише "
-"affected buckets і root manifest."
+"Коли Yablonsky SEO володіє authority, membership матеріалізується локально й"
+" оновлюється на content/meta events. У Shadow mode background sitemap "
+"indexing призупинено. Старі ready-state buckets лишаються cold; invalidated "
+"лише affected buckets і root manifest."
 
 #: src/Admin/SeoEditorController.php:648
 msgid ""
@@ -10983,8 +11023,8 @@ msgid ""
 ".md alternates for public resources. HTML remains canonical and Markdown "
 "responses are noindex."
 msgstr ""
-"Коли Yablonsky SEO володіє public authority, відкривайте root /llms.txt плюс "
-"чисті .md alternates для public resources. HTML залишається canonical, а "
+"Коли Yablonsky SEO володіє public authority, відкривайте root /llms.txt плюс"
+" чисті .md alternates для public resources. HTML залишається canonical, а "
 "Markdown responses мають noindex."
 
 #: src/Admin/AdminController.php:763
@@ -10992,8 +11032,8 @@ msgid ""
 "When a published post/page/product or public taxonomy term moves to a new "
 "URL, YSEO records a 301 from the previous path to the new canonical URL."
 msgstr ""
-"Коли published post/page/product або public taxonomy term переходить на нову "
-"URL, YSEO записує 301 зі старого path на нову canonical URL."
+"Коли published post/page/product або public taxonomy term переходить на нову"
+" URL, YSEO записує 301 зі старого path на нову canonical URL."
 
 #: src/Admin/AdminController.php:668
 msgid "Where AEO lives"
@@ -11011,8 +11051,8 @@ msgstr "Де зосереджена search visibility"
 msgid ""
 "While Yoast remains public authority, bulk replacement stays locked. Fill-"
 "missing first preserves the existing indexed title or description by "
-"mirroring exact Yoast metadata. Replacement becomes available after verified "
-"takeover."
+"mirroring exact Yoast metadata. Replacement becomes available after verified"
+" takeover."
 msgstr ""
 "Поки Yoast залишається публічним authority, масова заміна заблокована. Fill-"
 "missing спочатку зберігає наявний індексований заголовок або опис, "
@@ -11032,7 +11072,9 @@ msgid "Within automatic operating range"
 msgstr "У межах automatic operating range"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:390
-msgid "WooCommerce exposes at least one stable product identifier (SKU, GTIN or MPN)."
+msgid ""
+"WooCommerce exposes at least one stable product identifier (SKU, GTIN or "
+"MPN)."
 msgstr ""
 "WooCommerce надає щонайменше один stable product identifier (SKU, GTIN або "
 "MPN)."
@@ -11045,13 +11087,13 @@ msgstr "Повна пропозиція товару WooCommerce потребу�
 
 #: src/Visibility/ReadinessAudit.php:115
 msgid ""
-"WooCommerce is present. Reference a public standard store return-policy page "
-"from the Organization entity when that policy is managed on-site instead of "
-"through Merchant Center."
+"WooCommerce is present. Reference a public standard store return-policy page"
+" from the Organization entity when that policy is managed on-site instead of"
+" through Merchant Center."
 msgstr ""
 "WooCommerce присутній. Посилайтеся з сутності Organization на публічну "
-"стандартну сторінку політики повернення магазину, коли ця політика керується "
-"на сайті, а не через Merchant Center."
+"стандартну сторінку політики повернення магазину, коли ця політика керується"
+" на сайті, а не через Merchant Center."
 
 #: src/Diagnostics/ReleaseReadinessAudit.php:19
 msgid "WordPress 6.8 or newer is required."
@@ -11083,11 +11125,11 @@ msgstr "Сумісність WordPress"
 
 #: src/Visibility/ReadinessAudit.php:45
 msgid ""
-"WordPress core sitemap remains the safe fallback until the materialized index"
-" is complete."
+"WordPress core sitemap remains the safe fallback until the materialized "
+"index is complete."
 msgstr ""
-"WordPress core sitemap залишається safe fallback, доки materialized index не "
-"завершено."
+"WordPress core sitemap залишається safe fallback, доки materialized index не"
+" завершено."
 
 #: src/Visibility/ReadinessAudit.php:26
 msgid "WordPress is configured to allow normal public indexing decisions."
@@ -11120,19 +11162,20 @@ msgstr "WordPress virtual"
 
 #: src/Admin/AdminController.php:117
 msgid ""
-"WordPress.org keeps plugin activation status and deletion under administrator"
-" control. Deactivate or delete the historical plugin manually from Plugins "
-"when you are ready; administrator action remains authoritative."
+"WordPress.org keeps plugin activation status and deletion under "
+"administrator control. Deactivate or delete the historical plugin manually "
+"from Plugins when you are ready; administrator action remains authoritative."
 msgstr ""
 "WordPress.org залишає статус активації плагіна та видалення під контролем "
-"адміністратора. Деактивуйте або видаліть історичний плагін вручну в Plugins, "
-"коли будете готові; дія адміністратора залишається авторитетною."
+"адміністратора. Деактивуйте або видаліть історичний плагін вручну в Plugins,"
+" коли будете готові; дія адміністратора залишається авторитетною."
 
 #: src/Admin/SeoEditorController.php:134
 msgid "Working…"
 msgstr "Виконується…"
 
-#: src/Admin/AdminController.php:367 src/Admin/Bulk/BulkSeoEditorController.php:136
+#: src/Admin/AdminController.php:367
+#: src/Admin/Bulk/BulkSeoEditorController.php:136
 #: src/Admin/SeoEditorController.php:686
 msgid "Workspace"
 msgstr "Workspace"
@@ -11143,13 +11186,13 @@ msgstr "Writer compute повернув неочікуваний canary payload.
 
 #: src/Admin/SeoEditorController.php:1246
 msgid ""
-"Writer compute verified through structured SSE recovery. The live stream did "
-"not expose the expected final document marker, but the complete JSON payload "
-"was recovered and validated without a second AI request."
+"Writer compute verified through structured SSE recovery. The live stream did"
+" not expose the expected final document marker, but the complete JSON "
+"payload was recovered and validated without a second AI request."
 msgstr ""
 "Writer compute перевірено через structured SSE recovery. Live stream не "
-"показав expected final document marker, але complete JSON payload відновлено "
-"й перевірено без другого AI request."
+"показав expected final document marker, але complete JSON payload відновлено"
+" й перевірено без другого AI request."
 
 #: src/Admin/SeoEditorController.php:110 src/Admin/SeoEditorController.php:1250
 msgid "Writer compute verified. Structured AI generation is ready."
@@ -11157,8 +11200,8 @@ msgstr "Writer compute перевірено. Structured AI generation готов
 
 #: src/Admin/SeoEditorController.php:1248
 msgid ""
-"Writer compute verified. The final document resource and structured JSON path"
-" both passed."
+"Writer compute verified. The final document resource and structured JSON "
+"path both passed."
 msgstr ""
 "Writer compute перевірено. Final document resource і structured JSON path "
 "пройшли перевірку."
@@ -11205,12 +11248,13 @@ msgid ""
 "want material public changes batched asynchronously to the IndexNow network."
 msgstr ""
 "Виявлення XML sitemap повністю працює самостійно. Увімкніть IndexNow push, "
-"коли хочете асинхронно пакетувати суттєві публічні зміни для мережі IndexNow."
+"коли хочете асинхронно пакетувати суттєві публічні зміни для мережі "
+"IndexNow."
 
 #: src/Admin/AdminController.php:1002
 msgid ""
-"YPS remains only as a legacy compatibility prefix for existing options, meta,"
-" hooks and migration state."
+"YPS remains only as a legacy compatibility prefix for existing options, "
+"meta, hooks and migration state."
 msgstr ""
 "YPS зберігається лише як legacy compatibility prefix для наявних options, "
 "meta, hooks і migration state."
@@ -11218,12 +11262,12 @@ msgstr ""
 #: src/Admin/AdminController.php:1271
 msgid ""
 "YSEO 2.70.0 compared the entire global shadow option after Stage 0 had "
-"intentionally mirrored only a subset. 2.70.1 merges verified missing keys per"
-" field and does not overwrite differing YSEO values."
+"intentionally mirrored only a subset. 2.70.1 merges verified missing keys "
+"per field and does not overwrite differing YSEO values."
 msgstr ""
 "YSEO 2.70.0 порівнював весь global shadow option після того, як Stage 0 "
-"навмисно mirror лише subset. 2.70.1 об’єднує verified missing keys по кожному"
-" field і не перезаписує відмінні YSEO values."
+"навмисно mirror лише subset. 2.70.1 об’єднує verified missing keys по "
+"кожному field і не перезаписує відмінні YSEO values."
 
 #: src/SEO/Inspector/FrontEndSeoInspector.php:33
 msgid "YSEO Inspector"
@@ -11240,13 +11284,13 @@ msgstr ""
 
 #: src/Integrations/SiteKit/SearchPerformanceController.php:149
 msgid ""
-"YSEO counts privacy-minimised organic landing entrances locally using cookie-"
-"free, IP-free local evidence. Search impressions, query text and average "
-"ranking position live on the search-engine side and therefore use an "
-"authorized connector such as Search Console or another future provider."
+"YSEO counts privacy-minimised organic landing entrances locally using "
+"cookie-free, IP-free local evidence. Search impressions, query text and "
+"average ranking position live on the search-engine side and therefore use an"
+" authorized connector such as Search Console or another future provider."
 msgstr ""
-"YSEO локально рахує органічні входи на цільові сторінки з мінімізацією даних:"
-" без cookie та IP. Покази в пошуку, текст запитів і середня позиція "
+"YSEO локально рахує органічні входи на цільові сторінки з мінімізацією "
+"даних: без cookie та IP. Покази в пошуку, текст запитів і середня позиція "
 "ранжування існують на стороні пошукової системи, тому використовують "
 "авторизований connector, наприклад Search Console або іншого майбутнього "
 "провайдера."
@@ -11264,22 +11308,22 @@ msgstr ""
 #: src/Admin/SeoEditorController.php:616
 msgid ""
 "External CDN/WAF policy remains an edge-layer source of truth. If this site "
-"uses Cloudflare and you want Search allowed while Training is refused, verify"
-" Cloudflare uses Disallow AI Training instead of Training=Block or Block on "
-"pages with ads."
+"uses Cloudflare and you want Search allowed while Training is refused, "
+"verify Cloudflare uses Disallow AI Training instead of Training=Block or "
+"Block on pages with ads."
 msgstr ""
 "Політика зовнішнього CDN/WAF залишається edge-layer джерелом істини. Якщо "
 "сайт використовує Cloudflare і ви хочете дозволити Search, відмовившись від "
-"Training, перевірте, що Cloudflare використовує Disallow AI Training замість "
-"Training=Block або Block на сторінках з рекламою."
+"Training, перевірте, що Cloudflare використовує Disallow AI Training замість"
+" Training=Block або Block на сторінках з рекламою."
 
 #: src/Admin/SeoEditorController.php:1137
 msgid ""
 "ClaimReview generation is reserved for genuine fact-check workflows where "
 "another consumer, such as Fact Check Explorer, still uses it."
 msgstr ""
-"Генерація ClaimReview зарезервована для справжніх fact-check workflow, де її "
-"досі використовує інший споживач, наприклад Fact Check Explorer."
+"Генерація ClaimReview зарезервована для справжніх fact-check workflow, де її"
+" досі використовує інший споживач, наприклад Fact Check Explorer."
 
 #: src/Admin/AdminController.php:768
 msgid ""
@@ -11292,9 +11336,9 @@ msgstr ""
 #: src/SEO/NotFound/NotFoundAdminController.php:164
 msgid ""
 "YSEO emits privacy-light non-SEO evidence for a security provider. A "
-"connected provider can consume new observations and historical batches, then "
-"assume evidence ownership locally. Blocking, CAPTCHA and rate limits remain "
-"security responsibilities."
+"connected provider can consume new observations and historical batches, then"
+" assume evidence ownership locally. Blocking, CAPTCHA and rate limits remain"
+" security responsibilities."
 msgstr ""
 "YSEO передає security provider мінімальні non-SEO докази. Підключений "
 "провайдер може споживати нові спостереження та історичні пакети, а потім "
@@ -11314,8 +11358,8 @@ msgid ""
 "YSEO evaluates sentence and paragraph structure for this language. Reading-"
 "ease scoring activates when a calibrated local formula is bundled."
 msgstr ""
-"YSEO оцінює структуру речень і абзаців для цієї мови. Оцінювання reading-ease"
-" активується, коли вбудовано калібровану локальну формулу."
+"YSEO оцінює структуру речень і абзаців для цієї мови. Оцінювання reading-"
+"ease активується, коли вбудовано калібровану локальну формулу."
 
 #: src/Admin/AdminController.php:323 src/Admin/AdminController.php:1275
 msgid "YSEO field"
@@ -11323,8 +11367,8 @@ msgstr "Поле YSEO"
 
 #: src/Admin/SeoEditorController.php:396
 msgid ""
-"YSEO follows your WordPress user language. Language selection remains aligned"
-" with WordPress."
+"YSEO follows your WordPress user language. Language selection remains "
+"aligned with WordPress."
 msgstr ""
 "YSEO використовує мову вашого користувача WordPress. Вибір мови залишається "
 "узгодженим із WordPress."
@@ -11340,15 +11384,15 @@ msgstr ""
 #: src/Admin/AdminController.php:781
 msgid ""
 "YSEO indexes links found in saved public post/page/product content, counts "
-"inbound and outbound relationships, surfaces orphaned resources and suggests "
-"unused contextual targets from shared taxonomy and title evidence. Link "
+"inbound and outbound relationships, surfaces orphaned resources and suggests"
+" unused contextual targets from shared taxonomy and title evidence. Link "
 "insertion remains editor-controlled."
 msgstr ""
 "YSEO індексує посилання, знайдені у збереженому публічному вмісті "
-"записів/сторінок/товарів, рахує вхідні та вихідні зв’язки, виявляє ізольовані"
-" ресурси й пропонує невикористані контекстні цілі на основі спільної "
-"таксономії та доказів із заголовків. Вставлення посилань залишається під "
-"контролем редактора."
+"записів/сторінок/товарів, рахує вхідні та вихідні зв’язки, виявляє "
+"ізольовані ресурси й пропонує невикористані контекстні цілі на основі "
+"спільної таксономії та доказів із заголовків. Вставлення посилань "
+"залишається під контролем редактора."
 
 #: src/Admin/AdminController.php:308
 msgid "YSEO is changing the public authority only after verified shadow parity."
@@ -11389,8 +11433,8 @@ msgid ""
 "remain external."
 msgstr ""
 "YSEO надає shortcode [yseo_preferred_source] як необов’язкове статичне "
-"посилання. Він використовує нуль Google JavaScript; результати ранжування та "
-"AI-видимості залишаються зовнішніми."
+"посилання. Він використовує нуль Google JavaScript; результати ранжування та"
+" AI-видимості залишаються зовнішніми."
 
 #: src/SEO/Sitemap/SitemapsAdminController.php:130
 msgid "YSEO recommendation"
@@ -11411,8 +11455,8 @@ msgstr ""
 #: src/Admin/SeoEditorController.php:608
 msgid ""
 "YSEO stores four separate policy intents. robots.txt tokens, provider "
-"consoles, meta/X-Robots controls, CDN/WAF policy and future standards can map"
-" onto those intents while the administrator-facing model remains stable."
+"consoles, meta/X-Robots controls, CDN/WAF policy and future standards can "
+"map onto those intents while the administrator-facing model remains stable."
 msgstr ""
 "YSEO зберігає чотири окремі policy intents. Токени robots.txt, консолі "
 "провайдерів, meta/X-Robots controls, політика CDN/WAF і майбутні стандарти "
@@ -11452,7 +11496,9 @@ msgid "Yablonsky AI connection steps"
 msgstr "Кроки підключення Yablonsky AI"
 
 #: src/Admin/SeoEditorController.php:1276
-msgid "Yablonsky AI connection verified. Account capabilities were refreshed locally."
+msgid ""
+"Yablonsky AI connection verified. Account capabilities were refreshed "
+"locally."
 msgstr "Підключення Yablonsky AI перевірено. Account capabilities оновлено локально."
 
 #: src/AI/Content/ContentAssistService.php:82
@@ -11480,8 +11526,8 @@ msgid ""
 "Yablonsky AI returned metadata for a different language than the current "
 "resource. Nothing was accepted."
 msgstr ""
-"Yablonsky AI повернув metadata іншою мовою, ніж поточний resource. Нічого не "
-"прийнято."
+"Yablonsky AI повернув metadata іншою мовою, ніж поточний resource. Нічого не"
+" прийнято."
 
 #: src/AI/Settings/SiteSettingsSuggestionService.php:136
 msgid "Yablonsky AI returned no evidence-safe site setup suggestions."
@@ -11505,8 +11551,8 @@ msgstr "Yablonsky AI не повернув valid SEO metadata fields."
 
 #: src/AI/Settings/SiteSettingsSuggestionService.php:119
 msgid ""
-"Yablonsky AI returned site setup suggestions in a different language. Nothing"
-" was accepted."
+"Yablonsky AI returned site setup suggestions in a different language. "
+"Nothing was accepted."
 msgstr "Yablonsky AI повернув site setup suggestions іншою мовою. Нічого не прийнято."
 
 #: src/AI/Settings/SocialTemplateSuggestionService.php:89
@@ -11543,8 +11589,8 @@ msgstr "Налаштування Yablonsky SEO"
 
 #: src/Analysis/ContentOptimizationAnalyzer.php:484
 msgid ""
-"Yablonsky SEO can emit a connected WebPage graph; explicit page/entity types "
-"add detail when appropriate."
+"Yablonsky SEO can emit a connected WebPage graph; explicit page/entity types"
+" add detail when appropriate."
 msgstr ""
 "Yablonsky SEO може генерувати connected WebPage graph; explicit page/entity "
 "types додають деталі за потреби."
@@ -11571,8 +11617,8 @@ msgstr "Індексація на рівні ресурсу залишаєтьс
 
 #: src/Visibility/ReadinessAudit.php:202
 msgid ""
-"Yablonsky SEO leaves existing crawler/content-use policy untouched until the "
-"administrator explicitly enables verified adapters."
+"Yablonsky SEO leaves existing crawler/content-use policy untouched until the"
+" administrator explicitly enables verified adapters."
 msgstr ""
 "Yablonsky SEO не змінює existing crawler/content-use policy, доки "
 "administrator явно не ввімкне verified adapters."
@@ -11594,8 +11640,8 @@ msgstr "Розділи налаштувань Yablonsky SEO"
 
 #: yablonsky-seo.php:89
 msgid ""
-"Yablonsky SEO trapped a boot-time error and paused part of its startup so the"
-" site stays reachable."
+"Yablonsky SEO trapped a boot-time error and paused part of its startup so "
+"the site stays reachable."
 msgstr ""
 "Yablonsky SEO перехопив boot-time error і призупинив частину startup, щоб "
 "сайт залишався доступним."
@@ -11608,14 +11654,14 @@ msgid ""
 "Security-side consumer when its bridge-compatible release is available."
 msgstr ""
 "Yablonsky Security %s активний. Підключення evidence bridge очікується для "
-"цієї встановленої збірки, тому YSEO зберігає обмежену локальну копію. Оновіть"
-" consumer на стороні Security, коли стане доступним його bridge-сумісний "
-"реліз."
+"цієї встановленої збірки, тому YSEO зберігає обмежену локальну копію. "
+"Оновіть consumer на стороні Security, коли стане доступним його "
+"bridge-сумісний реліз."
 
 #: src/SEO/NotFound/NotFoundAdminController.php:172
 msgid ""
-"Yablonsky Security: activation required. YSEO continues bounded local cleanup"
-" until security enforcement is delegated."
+"Yablonsky Security: activation required. YSEO continues bounded local "
+"cleanup until security enforcement is delegated."
 msgstr ""
 "Yablonsky Security: потрібна активація. YSEO продовжує обмежене локальне "
 "очищення, доки security enforcement не буде делеговано."
@@ -11629,8 +11675,8 @@ msgid ""
 "Yoast mirroring activates when Yoast SEO is active and provides live source "
 "metadata."
 msgstr ""
-"Дзеркалювання Yoast активується, коли Yoast SEO активний і надає живі вихідні"
-" метадані."
+"Дзеркалювання Yoast активується, коли Yoast SEO активний і надає живі "
+"вихідні метадані."
 
 #: src/Admin/AdminController.php:1462 src/Admin/AdminController.php:1496
 #: src/Admin/AdminController.php:1551 src/Admin/AdminController.php:1564
@@ -11639,8 +11685,8 @@ msgstr "Yoast SEO: потрібна активація для міграції �
 
 #: src/Admin/AdminController.php:1301
 msgid ""
-"Yoast is detected. Start with a bounded lossless dry-run; source data remains"
-" unchanged."
+"Yoast is detected. Start with a bounded lossless dry-run; source data "
+"remains unchanged."
 msgstr ""
 "Yoast виявлено. Почніть з обмеженого lossless dry-run; вихідні дані "
 "залишаться без змін."
@@ -12005,11 +12051,11 @@ msgstr "Migration state зник перед takeover."
 
 #: runtime-hardcode-audit
 msgid ""
-"Verified migration is ready. WordPress.org policy requires the administrator "
-"to deactivate Yoast SEO manually."
+"Verified migration is ready. WordPress.org policy requires the administrator"
+" to deactivate Yoast SEO manually."
 msgstr ""
-"Перевірена міграція готова. Політика WordPress.org вимагає, щоб адміністратор"
-" вимкнув Yoast SEO вручну."
+"Перевірена міграція готова. Політика WordPress.org вимагає, щоб "
+"адміністратор вимкнув Yoast SEO вручну."
 
 #: runtime-hardcode-audit
 msgid ""
@@ -12069,8 +12115,8 @@ msgstr ""
 
 #: runtime-hardcode-audit
 msgid ""
-"Copying only verified explicit source metadata into empty YSEO shadow fields."
-" Source data and public authority remain unchanged."
+"Copying only verified explicit source metadata into empty YSEO shadow "
+"fields. Source data and public authority remain unchanged."
 msgstr ""
 "Копіюються лише перевірені explicit source metadata у порожні YSEO shadow "
 "fields. Source data і public authority не змінюються."
@@ -12085,8 +12131,8 @@ msgstr "Збережений portability contract provider більше недо
 
 #: runtime-hardcode-audit
 msgid ""
-"Preserve-only metadata portability completed while preserving source provider"
-" authority and source storage."
+"Preserve-only metadata portability completed while preserving source "
+"provider authority and source storage."
 msgstr ""
 "Переносність метаданих у режимі preserve-only завершено зі збереженням "
 "authority вихідного провайдера та його сховища."
@@ -12097,16 +12143,16 @@ msgstr "Не вдалося зашифрувати API key Yablonsky AI."
 
 #: runtime-hardcode-audit
 msgid ""
-"This server does not provide a supported encryption primitive for storing the"
-" Yablonsky AI API key."
+"This server does not provide a supported encryption primitive for storing "
+"the Yablonsky AI API key."
 msgstr ""
 "Цей сервер не надає підтримуваного encryption primitive для зберігання API "
 "key Yablonsky AI."
 
 #: runtime-hardcode-audit
 msgid ""
-"WordPress security salts are unavailable; Yablonsky AI credentials cannot be "
-"stored safely."
+"WordPress security salts are unavailable; Yablonsky AI credentials cannot be"
+" stored safely."
 msgstr ""
 "WordPress security salts недоступні; credentials Yablonsky AI неможливо "
 "безпечно зберігати."
@@ -12116,7 +12162,9 @@ msgid "The requested WordPress content is not available for SEO image generation
 msgstr "Запитаний WordPress content недоступний для генерації SEO image."
 
 #: runtime-hardcode-audit
-msgid "Connect and verify a Yablonsky AI User API key before generating an SEO image."
+msgid ""
+"Connect and verify a Yablonsky AI User API key before generating an SEO "
+"image."
 msgstr "Підключіть і перевірте User API key Yablonsky AI перед генерацією SEO image."
 
 #: runtime-hardcode-audit
@@ -12128,8 +12176,8 @@ msgid ""
 "The generated image was copied locally but WordPress could not resolve its "
 "public URL."
 msgstr ""
-"Згенероване зображення скопійовано локально, але WordPress не зміг визначити "
-"його public URL."
+"Згенероване зображення скопійовано локально, але WordPress не зміг визначити"
+" його public URL."
 
 #: runtime-hardcode-audit
 msgid "The generated image URL was not a safe HTTPS URL."
@@ -12148,8 +12196,8 @@ msgid ""
 "The generated image download failed validation before entering the Media "
 "Library."
 msgstr ""
-"Завантаження згенерованого зображення не пройшло validation перед додаванням "
-"до Media Library."
+"Завантаження згенерованого зображення не пройшло validation перед додаванням"
+" до Media Library."
 
 #: runtime-hardcode-audit
 msgid "WordPress rejected the generated image while adding it to the Media Library."
@@ -12179,11 +12227,11 @@ msgstr "AI-кампанія: готово до запуску."
 
 #: runtime-hardcode-audit
 msgid ""
-"AI metadata campaign paused safely. Durable cursor and pending resources were"
-" preserved."
+"AI metadata campaign paused safely. Durable cursor and pending resources "
+"were preserved."
 msgstr ""
-"AI metadata campaign безпечно призупинено. Durable cursor і pending resources"
-" збережено."
+"AI metadata campaign безпечно призупинено. Durable cursor і pending "
+"resources збережено."
 
 #: runtime-hardcode-audit
 msgid "AI metadata campaign resumed from its durable cursor."
@@ -12199,19 +12247,19 @@ msgstr ""
 
 #: runtime-hardcode-audit
 msgid ""
-"Preparing multilingual scope in bounded batches. Content language is resolved"
-" per resource; administrator locale is ignored."
+"Preparing multilingual scope in bounded batches. Content language is "
+"resolved per resource; administrator locale is ignored."
 msgstr ""
 "Multilingual scope готується обмеженими batches. Content language "
 "визначається для кожного resource; administrator locale ігнорується."
 
 #: runtime-hardcode-audit
 msgid ""
-"Campaign checkpoint saved. Closing the browser or a PHP timeout between steps"
-" is safe; cron/browser resume continues from this cursor."
+"Campaign checkpoint saved. Closing the browser or a PHP timeout between "
+"steps is safe; cron/browser resume continues from this cursor."
 msgstr ""
-"Campaign checkpoint збережено. Закриття браузера або PHP timeout між кроками "
-"безпечні; cron/browser resume продовжить із цього cursor."
+"Campaign checkpoint збережено. Закриття браузера або PHP timeout між кроками"
+" безпечні; cron/browser resume продовжить із цього cursor."
 
 #: runtime-hardcode-audit
 msgid "Yablonsky AI account response did not contain a usable workspace."
@@ -12235,15 +12283,15 @@ msgstr "Workspace тексту: перевірити."
 
 #: runtime-hardcode-audit
 msgid ""
-"The upstream OpenAI provider has no API billing balance, while the Yablonsky "
-"AI workspace still reports spendable capacity. No alternate enabled text "
+"The upstream OpenAI provider has no API billing balance, while the Yablonsky"
+" AI workspace still reports spendable capacity. No alternate enabled text "
 "provider is available for automatic failover. Restore the OpenAI provider "
 "balance or enable another text provider. No SEO fields were changed."
 msgstr ""
-"Upstream OpenAI provider не має API billing balance, хоча workspace Yablonsky"
-" AI ще показує доступну ємність. Увімкненого alternate text provider для "
-"automatic failover немає. Відновіть баланс OpenAI або ввімкніть іншого text "
-"provider. SEO fields не змінено."
+"Upstream OpenAI provider не має API billing balance, хоча workspace "
+"Yablonsky AI ще показує доступну ємність. Увімкненого alternate text "
+"provider для automatic failover немає. Відновіть баланс OpenAI або ввімкніть"
+" іншого text provider. SEO fields не змінено."
 
 #: runtime-hardcode-audit
 msgid ""
@@ -12264,8 +12312,8 @@ msgid ""
 "workspace may still report credits."
 msgstr ""
 "Upstream OpenAI provider відхилив text compute, бо його API billing balance "
-"або spend allowance вичерпано, навіть якщо workspace Yablonsky AI ще показує "
-"credits."
+"або spend allowance вичерпано, навіть якщо workspace Yablonsky AI ще показує"
+" credits."
 
 #: runtime-hardcode-audit
 msgid "Yablonsky AI rate-limited this text-compute request."
@@ -12273,11 +12321,11 @@ msgstr "Yablonsky AI застосував rate limit до цього text-comput
 
 #: runtime-hardcode-audit
 msgid ""
-"Yablonsky AI blocked this text-compute request because the selected workspace"
-" reached a billing, credit, quota, or session-usage boundary."
+"Yablonsky AI blocked this text-compute request because the selected "
+"workspace reached a billing, credit, quota, or session-usage boundary."
 msgstr ""
-"Yablonsky AI заблокував цей text-compute request, бо вибраний workspace досяг"
-" billing, credit, quota або session-usage limit."
+"Yablonsky AI заблокував цей text-compute request, бо вибраний workspace "
+"досяг billing, credit, quota або session-usage limit."
 
 #: runtime-hardcode-audit
 msgid ""
@@ -12305,8 +12353,8 @@ msgstr ""
 
 #: runtime-hardcode-audit
 msgid ""
-"Yablonsky AI rejected the text-compute authorization or workspace permission."
-" Refresh the connection before retrying."
+"Yablonsky AI rejected the text-compute authorization or workspace "
+"permission. Refresh the connection before retrying."
 msgstr ""
 "Yablonsky AI відхилив authorization text-compute або permission workspace. "
 "Оновіть connection перед повторною спробою."
@@ -12460,4 +12508,17 @@ msgstr "Рекламний краулер ChatGPT"
 
 msgid "Independent OAI-AdsBot policy for advertisement landing-page validation."
 msgstr "Окрема політика OAI-AdsBot для перевірки цільових сторінок реклами."
+
+#: src/Admin/SeoEditorController.php:616
+msgid ""
+"Cloudflare edge identity is not verified by this local request. When Search "
+"is allowed and Training is disallowed, use Cloudflare Disallow AI Training. "
+"On pages with ads, Training=Block or Block can also block mixed-use "
+"Googlebot, Bingbot and Applebot and affect ordinary search crawling."
+msgstr ""
+"Цей локальний запит не підтверджує ідентичність периферійного вузла "
+"Cloudflare. Якщо Search дозволено, а Training заборонено, використовуйте "
+"Cloudflare Disallow AI Training. На сторінках із рекламою Training=Block або"
+" Block також можуть блокувати змішані Googlebot, Bingbot і Applebot та "
+"впливати на звичайне пошукове сканування."
 

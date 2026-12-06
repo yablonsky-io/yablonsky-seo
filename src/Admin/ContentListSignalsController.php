@@ -208,9 +208,9 @@ final class ContentListSignalsController {
     private function currentAdminPostId(): int {
         $screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
         if ( ! $screen || ! in_array( $screen->base, array( 'post', 'post-new' ), true ) ) { return 0; }
-        $postId = filter_input( INPUT_GET, 'post', FILTER_VALIDATE_INT );
-        if ( is_int( $postId ) && $postId > 0 ) { return $postId; }
+        // WordPress resolves the editor object; do not accept a separate request ID.
         global $post;
-        return $post instanceof \WP_Post ? (int) $post->ID : 0;
+        if ( ! $post instanceof \WP_Post || $post->ID <= 0 ) { return 0; }
+        return current_user_can( 'edit_post', $post->ID ) ? (int) $post->ID : 0;
     }
 }

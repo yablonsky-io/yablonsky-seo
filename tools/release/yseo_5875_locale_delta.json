@@ -1,0 +1,70 @@
+{
+  "baseline": "5.87.4",
+  "target": "5.87.5",
+  "old_msgid": "Cloudflare edge evidence is visible on this admin request. When Search is allowed and Training is disallowed, use Cloudflare Disallow AI Training. On pages with ads, Training=Block or Block can also block mixed-use Googlebot, Bingbot and Applebot and affect ordinary search crawling.",
+  "new_msgid": "Cloudflare edge identity is not verified by this local request. When Search is allowed and Training is disallowed, use Cloudflare Disallow AI Training. On pages with ads, Training=Block or Block can also block mixed-use Googlebot, Bingbot and Applebot and affect ordinary search crawling.",
+  "replacement_first_sentence": {
+    "ar": "لم يتم التحقق من هوية حافة Cloudflare في هذا الطلب المحلي.",
+    "bg_BG": "Тази локална заявка не потвърждава идентичността на периферния сървър на Cloudflare.",
+    "bn_BD": "এই স্থানীয় অনুরোধে Cloudflare edge-এর পরিচয় যাচাই করা হয়নি।",
+    "cs_CZ": "Tento místní požadavek neověřuje identitu okrajové vrstvy Cloudflare.",
+    "da_DK": "Cloudflares edge-identitet er ikke verificeret af denne lokale forespørgsel.",
+    "de_DE": "Die Cloudflare-Edge-Identität wird durch diese lokale Anfrage nicht verifiziert.",
+    "el": "Η ταυτότητα του δικτύου edge του Cloudflare δεν επαληθεύεται από αυτό το τοπικό αίτημα.",
+    "es_ES": "Esta solicitud local no verifica la identidad del edge de Cloudflare.",
+    "et_EE": "See kohalik päring ei kinnita Cloudflare’i servavõrgu identiteeti.",
+    "fi_FI": "Tämä paikallinen pyyntö ei vahvista Cloudflaren reunaverkon identiteettiä.",
+    "fr_FR": "Cette requête locale ne vérifie pas l’identité du réseau périphérique de Cloudflare.",
+    "ga": "Ní fhíoraítear aitheantas imeall Cloudflare leis an iarratas áitiúil seo.",
+    "hi_IN": "इस स्थानीय अनुरोध से Cloudflare edge की पहचान सत्यापित नहीं होती।",
+    "hr": "Ovaj lokalni zahtjev ne potvrđuje identitet rubnog sustava Cloudflare.",
+    "hu_HU": "Ez a helyi kérés nem ellenőrzi a Cloudflare peremhálózatának azonosságát.",
+    "id_ID": "Identitas edge Cloudflare tidak diverifikasi oleh permintaan lokal ini.",
+    "it_IT": "Questa richiesta locale non verifica l’identità della rete edge di Cloudflare.",
+    "ja": "このローカルリクエストでは Cloudflare エッジの識別情報は検証されません。",
+    "ko_KR": "이 로컬 요청으로는 Cloudflare 에지의 신원이 검증되지 않습니다.",
+    "lt_LT": "Ši vietinė užklausa nepatvirtina Cloudflare kraštinio tinklo tapatybės.",
+    "lv": "Šis lokālais pieprasījums neapstiprina Cloudflare perifērijas tīkla identitāti.",
+    "mlt": "L-identità tal-edge ta’ Cloudflare mhijiex ivverifikata minn din it-talba lokali.",
+    "nl_NL": "De identiteit van de Cloudflare-edge wordt niet geverifieerd door dit lokale verzoek.",
+    "pl_PL": "To lokalne żądanie nie weryfikuje tożsamości warstwy brzegowej Cloudflare.",
+    "pt_PT": "Este pedido local não verifica a identidade da rede edge da Cloudflare.",
+    "ro_RO": "Această solicitare locală nu verifică identitatea rețelei edge Cloudflare.",
+    "ru_RU": "Этот локальный запрос не подтверждает идентичность пограничного узла Cloudflare.",
+    "sk_SK": "Táto lokálna požiadavka neoveruje identitu okrajovej vrstvy Cloudflare.",
+    "sl_SI": "Ta lokalna zahteva ne preveri identitete robnega omrežja Cloudflare.",
+    "sv_SE": "Cloudflares edge-identitet verifieras inte av den här lokala begäran.",
+    "tr_TR": "Bu yerel istek Cloudflare uç ağının kimliğini doğrulamaz.",
+    "uk": "Цей локальний запит не підтверджує ідентичність периферійного вузла Cloudflare.",
+    "ur": "اس مقامی درخواست سے Cloudflare کے ایج نیٹ ورک کی شناخت کی تصدیق نہیں ہوتی۔",
+    "zh_CN": "此本地请求无法验证 Cloudflare 边缘节点的身份。",
+    "zh_TW": "此本機請求未驗證 Cloudflare 邊緣節點的身分。"
+  },
+  "replace_complete_suffix": {
+    "sl_SI": " Ko je iskanje dovoljeno, učenje pa prepovedano, uporabite možnost Cloudflare Disallow AI Training. Na straneh z oglasi lahko Training=Block ali Block blokira tudi večnamenske pajke Googlebot, Bingbot in Applebot ter vpliva na običajno iskanje."
+  },
+  "reconcile_pot_msgids": [
+    "ChatGPT ads crawler",
+    "Independent OAI-AdsBot policy for advertisement landing-page validation."
+  ],
+  "correct_existing_translations": {
+    "ga": [
+      "Craoltóir fógraí ChatGPT",
+      "Beartas neamhspleách OAI-AdsBot chun leathanaigh tuirlingthe fógraí a fhíorú."
+    ],
+    "mlt": [
+      "Crawler tar-reklami ta’ ChatGPT",
+      "Politika indipendenti ta’ OAI-AdsBot għall-verifika tal-paġni ta’ destinazzjoni tar-reklami."
+    ],
+    "sl_SI": [
+      "Pajek za oglase ChatGPT",
+      "Neodvisen pravilnik OAI-AdsBot za preverjanje ciljnih strani oglasov."
+    ],
+    "zh_TW": [
+      "ChatGPT 廣告檢索器",
+      "用於驗證廣告到達網頁的獨立 OAI-AdsBot 政策。"
+    ]
+  },
+  "expected_source_messages": 2387,
+  "notes": "Build-time translation delta. Apply to all 35 PO files, retain unrelated entries, compile MO files and validate catalog and runtime coverage before release. Not a runtime asset or completed release."
+}
