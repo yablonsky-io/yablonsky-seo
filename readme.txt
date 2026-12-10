@@ -2,9 +2,9 @@
 Contributors: yablonsky
 Tags: seo, aeo, geo, schema, woocommerce
 Requires at least: 6.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 5.87.7
+Stable tag: 5.87.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -190,6 +190,9 @@ Privacy: https://merchants.skroutz.gr/merchants/privacy
 The platform-directory `setup_url` and `docs_url` entries (such as Prisjakt and Skroutz) are documentation links presented to administrators who choose a marketplace. Merely opening an SEO or commerce page does not transmit site data to those documentation services. The administrator may follow a documentation link manually, at which point their browser communicates directly with that destination under its own policies. Commerce feeds and submissions require separately configured workflows.
 
 == Changelog ==
+
+= 5.87.8 =
+* Update the WordPress compatibility declaration to 7.2. No functional changes.
 
 = 5.87.7 =
 * Improve readability and wrapping in the Bulk SEO Editor AI assist panel without changing AI behavior.
