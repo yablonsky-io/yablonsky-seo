@@ -18,6 +18,18 @@ Make technical SEO easier to operate while preparing public content for search a
 
 **Yablonsky SEO — GEO & AEO** unifies SEO, structured content and AI discovery in WordPress. Core SEO works locally without an AI subscription; optional AI assistance is available when requested.
 
+= 36 interface languages =
+
+Yablonsky SEO includes English and 35 bundled translations for the WordPress admin interface. Translation coverage varies by language.
+
+English · 简体中文 · 繁體中文 · Español · हिन्दी · العربية · বাংলা · Português (Portugal) · Русский
+
+اردو · Bahasa Indonesia · Deutsch · 日本語 · Français · Türkçe · 한국어 · Italiano · Polski
+
+Українська · Nederlands · Română · Ελληνικά · Čeština · Svenska · Magyar · Български · Dansk
+
+Suomi · Slovenčina · Hrvatski · Lietuvių · Slovenščina · Latviešu · Eesti · Gaeilge · Malti
+
 = One plugin. Three complementary visibility layers. =
 
 * **SEO — Search Engine Optimization:** Control titles, descriptions, indexing, canonicals, sitemaps, structured data and technical discovery.
@@ -60,7 +72,6 @@ No plugin guarantees rankings, AI citations or placement in Google AI Overviews 
 * Work with WooCommerce product information, product discovery and commerce-feed tools.
 * Review product discovery compatibility.
 * Provide language-aware URL and `hreflang` behavior when an explicit compatible multilingual language provider is available.
-* Use the English reference interface and translated resources for 35 additional locale packages; language updates may also be distributed through WordPress.org.
 
 = Analytics, operations and safe migration =
 
