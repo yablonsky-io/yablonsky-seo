@@ -22,13 +22,7 @@ Make technical SEO easier to operate while preparing public content for search a
 
 Yablonsky SEO includes English and 35 bundled translations for the WordPress admin interface. Translation coverage varies by language.
 
-English · 简体中文 · 繁體中文 · Español · हिन्दी · العربية · বাংলা · Português (Portugal) · Русский
-
-اردو · Bahasa Indonesia · Deutsch · 日本語 · Français · Türkçe · 한국어 · Italiano · Polski
-
-Українська · Nederlands · Română · Ελληνικά · Čeština · Svenska · Magyar · Български · Dansk
-
-Suomi · Slovenčina · Hrvatski · Lietuvių · Slovenščina · Latviešu · Eesti · Gaeilge · Malti
+English · 简体中文 · 繁體中文 · Español · हिन्दी · العربية · বাংলা · Português (Portugal) · Русский · Bahasa Indonesia · اردو · Deutsch · 日本語 · Français · Türkçe · 한국어 · Italiano · Polski · Українська · Nederlands · Română · Ελληνικά · Čeština · Svenska · Magyar · Български · Dansk · Suomi · Slovenčina · Hrvatski · Lietuvių · Slovenščina · Latviešu · Eesti · Gaeilge · Malti
 
 = One plugin. Three complementary visibility layers. =
 
