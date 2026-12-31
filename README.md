@@ -6,11 +6,13 @@ Yablonsky SEO combines technical SEO, structured data, search visibility workflo
 
 **[Explore the Yablonsky SEO product page](https://yablonsky.io/seo/)** · **[Latest release and installer](https://github.com/yablonsky-io/yablonsky-seo/releases/latest)**
 
-## 36 interface languages
+## Multilingual interface
 
-Yablonsky SEO includes English and 35 bundled translations for the WordPress admin interface. Translation coverage varies by language.
+The WordPress admin interface is available in the following languages. Translation coverage varies by language.
 
 English · 简体中文 · 繁體中文 · Español · हिन्दी · العربية · বাংলা · Português (Portugal) · Русский · Bahasa Indonesia · اردو · Deutsch · 日本語 · Français · Türkçe · 한국어 · Italiano · Polski · Українська · Nederlands · Română · Ελληνικά · Čeština · Svenska · Magyar · Български · Dansk · Suomi · Slovenčina · Hrvatski · Lietuvių · Slovenščina · Latviešu · Eesti · Gaeilge · Malti
+
+[Help improve translations on WordPress.org](https://translate.wordpress.org/projects/wp-plugins/yablonsky-seo/).
 
 ## Search appearance and content optimization
 
@@ -25,6 +27,8 @@ Use XML sitemaps, Schema.org / JSON-LD, breadcrumbs, redirect management, 404 mo
 Review content structure and readiness for answer-oriented and AI-assisted discovery. Manage documented crawler preferences for search, AI use and model training where supported, including an independent `OAI-AdsBot` policy. These settings do not guarantee indexing, ranking, AI citations or inclusion in specific AI search experiences.
 
 ## WooCommerce, international SEO and Search Performance
+
+WooCommerce product SEO and commerce feeds are included for free. No paid add-on is required.
 
 Support product SEO, commerce discovery feeds, language-aware signals with compatible providers and locally aggregated search landing insights. For translating the underlying posts, pages, and products, explore the independent [Yablonsky Multilingual plugin for WordPress](https://yablonsky.io/multilingual/). An optional Google Site Kit bridge can show authorized Search Console evidence.
 
