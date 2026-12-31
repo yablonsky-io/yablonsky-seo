@@ -18,11 +18,13 @@ Make technical SEO easier to operate while preparing public content for search a
 
 **Yablonsky SEO — GEO & AEO** unifies SEO, structured content and AI discovery in WordPress. Core SEO works locally without an AI subscription; optional AI assistance is available when requested.
 
-= 36 interface languages =
+= Multilingual interface =
 
-Yablonsky SEO includes English and 35 bundled translations for the WordPress admin interface. Translation coverage varies by language.
+The WordPress admin interface is available in the following languages. Translation coverage varies by language.
 
 English · 简体中文 · 繁體中文 · Español · हिन्दी · العربية · বাংলা · Português (Portugal) · Русский · Bahasa Indonesia · اردو · Deutsch · 日本語 · Français · Türkçe · 한국어 · Italiano · Polski · Українська · Nederlands · Română · Ελληνικά · Čeština · Svenska · Magyar · Български · Dansk · Suomi · Slovenčina · Hrvatski · Lietuvių · Slovenščina · Latviešu · Eesti · Gaeilge · Malti
+
+[Help improve translations on WordPress.org](https://translate.wordpress.org/projects/wp-plugins/yablonsky-seo/).
 
 = One plugin. Three complementary visibility layers. =
 
@@ -63,9 +65,12 @@ No plugin guarantees rankings, AI citations or placement in Google AI Overviews 
 
 = WooCommerce and international SEO =
 
+WooCommerce product SEO and commerce feeds are included for free. No paid add-on is required.
+
 * Work with WooCommerce product information, product discovery and commerce-feed tools.
 * Review product discovery compatibility.
 * Provide language-aware URL and `hreflang` behavior when an explicit compatible multilingual language provider is available.
+* Use the bundled interface translations or English. Language updates may also be distributed through WordPress.org.
 
 = Analytics, operations and safe migration =
 
@@ -107,9 +112,9 @@ Supported migrations use a preservation-first workflow. Check provider compatibi
 
 No. Local processing describes work done inside your WordPress installation. YSEO supports international sites; geographic business information should reflect real-world facts.
 
-= Does YSEO include 36 interface languages? =
+= Does YSEO include interface translations? =
 
-English and 35 bundled translation packages are included. Native-speaker review varies.
+English and the translations listed above are included. Native-speaker review varies.
 
 = Where can I report a bug or read the source code? =
 
